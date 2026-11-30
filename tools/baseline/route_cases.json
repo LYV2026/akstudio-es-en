@@ -1,0 +1,42 @@
+{
+  "_about": "Route regression cases for akstudio.es. Expected values recorded from live production on 2026-11-29 (Netlify deploy 6aff9b58dd610c477867638e). 'h1' is a prefix check; 'no_meta_refresh' guards the Guanacaste fix of 2026-11-19.",
+  "guanacaste": [
+    {"path": "/guanacaste-inversion-boutique",            "status": 200, "h1": "Guanacaste: arquitectura boutique", "canonical": "https://akstudio.es/guanacaste-inversion-boutique/", "no_meta_refresh": true},
+    {"path": "/guanacaste-inversion-boutique/",           "status": 200, "h1": "Guanacaste: arquitectura boutique", "canonical": "https://akstudio.es/guanacaste-inversion-boutique/", "no_meta_refresh": true},
+    {"path": "/guanacaste-inversion-boutique.html",       "status": 200, "h1": "Guanacaste: arquitectura boutique", "canonical": "https://akstudio.es/guanacaste-inversion-boutique/", "no_meta_refresh": true},
+    {"path": "/guanacaste-inversion-boutique/index.html", "status": 200, "h1": "Guanacaste: arquitectura boutique", "canonical": "https://akstudio.es/guanacaste-inversion-boutique/", "no_meta_refresh": true},
+    {"path": "/en/guanacaste-inversion-boutique",         "status": 301, "location": "/en/guanacaste-inversion-boutique/"},
+    {"path": "/en/guanacaste-inversion-boutique/",        "status": 200, "h1": "Guanacaste: boutique architecture", "canonical": "https://akstudio.es/en/guanacaste-inversion-boutique/", "no_meta_refresh": true},
+    {"path": "/ru/guanacaste-inversion-boutique",         "status": 301, "location": "/ru/guanacaste-inversion-boutique/"},
+    {"path": "/ru/guanacaste-inversion-boutique/",        "status": 200, "h1": "Гуанакасте: бутик-архитектура", "canonical": "https://akstudio.es/ru/guanacaste-inversion-boutique/", "no_meta_refresh": true}
+  ],
+  "regional_trailing_slash": [
+    {"path": "/limon-inversion-boutique",          "status": 301, "location": "/limon-inversion-boutique/"},
+    {"path": "/en/limon-inversion-boutique",       "status": 301, "location": "/en/limon-inversion-boutique/"},
+    {"path": "/ru/limon-inversion-boutique",       "status": 301, "location": "/ru/limon-inversion-boutique/"},
+    {"path": "/puntarenas-inversion-boutique",     "status": 301, "location": "/puntarenas-inversion-boutique/"},
+    {"path": "/en/puntarenas-inversion-boutique",  "status": 301, "location": "/en/puntarenas-inversion-boutique/"},
+    {"path": "/ru/puntarenas-inversion-boutique",  "status": 301, "location": "/ru/puntarenas-inversion-boutique/"}
+  ],
+  "html_to_clean_301": [
+    {"path": "/index.html",       "status": 301, "location": "/"},
+    {"path": "/en/index.html",    "status": 301, "location": "/en/"},
+    {"path": "/ru/index.html",    "status": 301, "location": "/ru/"},
+    {"path": "/contacto.html",    "status": 301, "location": "/contacto"},
+    {"path": "/en/contacto.html", "status": 301, "location": "/en/contacto"},
+    {"path": "/ru/contacto.html", "status": 301, "location": "/ru/contacto"},
+    {"path": "/gracias.html",     "status": 301, "location": "/gracias"},
+    {"path": "/blog-list.html",   "status": 301, "location": "/blog-list"},
+    {"path": "/cfia-honorarios-arquitectonicos-costa-rica.html", "status": 301, "location": "/cfia-honorarios-arquitectonicos-costa-rica"},
+    {"path": "/comprar-lote-playa-airbnb-costa-rica.html",       "status": 301, "location": "/comprar-lote-playa-airbnb-costa-rica"}
+  ],
+  "not_found": [
+    {"path": "/blog", "status": 404},
+    {"path": "/this-route-does-not-exist", "status": 404}
+  ],
+  "forms": {
+    "pages": ["/", "/en/", "/ru/", "/contacto", "/en/contacto", "/ru/contacto"],
+    "name": "akstudio-contact",
+    "fields": ["form-name", "bot-field", "full-name", "email-address", "phone-whatsapp", "project-type", "message", "privacy-acknowledged"]
+  }
+}

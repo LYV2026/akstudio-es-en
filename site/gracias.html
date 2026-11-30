@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <!-- Google Analytics 4 — AK Studio -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ES3486Y57"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5ES3486Y57');
+  </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="thankYou.title">Thank You | AK Studio Arquitectos</title>
+    <meta
+      name="description"
+      data-i18n-attr="content:thankYou.description"
+      content="Thank you for contacting AK Studio Arquitectos. We have received your inquiry."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#07132b" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="translations.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="header-overlay"></div>
+      <div class="container nav-wrap">
+        <a href="/" class="brand" aria-label="AK Studio home">
+          <img src="assets/akstudio-logo-transparent.png" alt="AK Studio Arquitectos logo" />
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-i18n="nav.menu">
+          Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="/#about" data-i18n="nav.about">About</a>
+          <a href="/#services" data-i18n="nav.services">Services</a>
+          <a href="/#projects" data-i18n="nav.projects">Projects</a>
+          <a href="/#videos" data-i18n="nav.videos">Videos</a>
+          <a href="/#tools" data-i18n="nav.tools">Tools</a>
+          <a href="/blog-list" data-i18n="nav.blog">Blog</a>
+          <a href="/contacto" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section section-padding thank-you-page">
+        <div class="container thank-you-wrap">
+          <article class="thank-you-card reveal">
+            <div class="thank-you-icon" aria-hidden="true">✓</div>
+            <p class="eyebrow" data-i18n="thankYou.eyebrow">Inquiry received</p>
+            <h1 data-i18n="thankYou.h1">Thank you for contacting us</h1>
+            <p data-i18n="thankYou.body">
+              We have received your inquiry successfully. We will review your project information and get back to you shortly.
+            </p>
+            <div class="hero-actions thank-you-actions">
+              <a class="btn btn-gold" href="/" data-i18n="thankYou.backHome">Back to home</a>
+              <a class="btn btn-outline" href="/#projects" data-i18n="thankYou.projects">View projects</a>
+              <a class="btn btn-outline" href="https://wa.me/50662281550" target="_blank" rel="noopener noreferrer" data-i18n="thankYou.whatsapp">Contact us on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <img src="assets/akstudio-logo-transparent.png" alt="AK Studio Arquitectos logo" class="footer-logo" />
+        <p>© <span id="year"></span> AK Studio Arquitectos. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      </div>
+    </footer>
+  </body>
+</html>

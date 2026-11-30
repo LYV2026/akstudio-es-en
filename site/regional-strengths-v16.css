@@ -1,0 +1,23 @@
+/* AK Studio v16 — public regional rationale; private market scoring is not exposed */
+.ak-region-expanded{max-width:1180px;margin:26px auto 65px;padding:0 24px;color:#102944}.ak-region-expanded-heading{max-width:760px;margin-bottom:25px}.ak-region-expanded-heading .eyebrow{font-size:11px;letter-spacing:.2em;color:#ad8655}.ak-region-expanded-heading h3{font-family:Georgia,serif;font-size:clamp(30px,3.1vw,47px);font-weight:400;line-height:1.17;margin:12px 0;color:#102944}.ak-region-expanded-heading p,.ak-region-card-copy p{color:#526477;line-height:1.75}.ak-region-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.ak-region-card{background:#fff;box-shadow:0 10px 35px rgba(12,29,44,.07);min-width:0}.ak-region-card-image{display:block;overflow:hidden}.ak-region-card-image img{width:100%;height:205px;object-fit:cover;transition:transform .5s ease}.ak-region-card-image:hover img{transform:scale(1.035)}.ak-region-card-copy{padding:22px 22px 25px}.ak-region-card-copy h4{font:400 27px Georgia,serif;color:#102944;margin:0 0 8px}.ak-region-card-copy p{font-size:14px;min-height:78px;margin:0 0 15px}.ak-region-card-copy>a{font-size:13px;color:#94713e;font-weight:600;text-decoration:underline;text-underline-offset:4px}.ak-region-legal{font-size:12px;color:#687687;margin:18px 0 0;max-width:900px;line-height:1.6}
+.ak-location-strength{border-top:1px solid #d9c7aa;margin-top:18px;padding-top:14px}.ak-location-strength strong{display:block;color:#ad8452;letter-spacing:.025em;font-size:12px;margin-bottom:7px}.ak-location-strength p{margin:0;font-size:14px;line-height:1.7;color:#435a6d}
+.ak-infra-block{border-top:1px solid rgba(174,142,98,.38);margin-top:30px;padding-top:28px}.ak-infra-eyebrow{color:#a58050;font-size:11px;letter-spacing:.14em;font-weight:600}.ak-infra-block>h3{font:400 clamp(26px,3vw,38px) Georgia,serif;margin:13px 0;color:#102944}.ak-infra-block>p:not(.ak-infra-eyebrow){max-width:900px;line-height:1.75}.ak-infra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:24px}.ak-infra-item{background:#fff;padding:20px;border:1px solid #eadfce}.ak-infra-item h4{font:400 23px Georgia,serif;color:#102944;margin:0 0 11px}.ak-infra-item p{font-size:14px;color:#40576b;line-height:1.72}.ak-infra-item a{font-size:12px;color:#8d6c42;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.ak-region-card-grid,.ak-infra-grid{grid-template-columns:1fr}.ak-region-expanded{padding:0 18px}.ak-region-card-copy p{min-height:0}.ak-region-card-image img{height:215px}}
+/* AK Studio v17: legible local strengths and positive public-infrastructure presentation */
+.ak-location-strength{margin-top:20px!important;padding:17px 18px!important;border:1px solid #d9c4a4!important;border-left:4px solid #b89460!important;border-radius:5px;background:linear-gradient(135deg,#fffaf1,#f7f1e7)!important;box-shadow:0 4px 17px rgba(20,40,61,.035)}
+.ak-location-strength strong{display:block!important;color:#886437!important;font-size:12px!important;letter-spacing:.12em!important;line-height:1.4!important;margin-bottom:10px!important;text-transform:uppercase}
+.ak-location-strength p{font-size:15px!important;color:#243a4d!important;line-height:1.6!important;opacity:1!important}
+.ak-opportunities-v17{background:#f7f2e9!important;color:#142c46!important}
+.ak-opportunities-v17 .inner{max-width:1180px;margin:auto}
+.ak-opportunities-v17 .eyebrow{color:#a17d46!important;letter-spacing:.17em!important}
+.ak-opportunities-v17 h2{max-width:950px;color:#102b49!important;font:400 clamp(31px,4vw,52px)/1.15 Georgia,'Times New Roman',serif!important;margin:14px 0 16px!important}
+.ak-opportunities-intro{max-width:930px;color:#354d64!important;font-size:17px!important;line-height:1.75!important}
+.ak-opportunities-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin:30px 0 21px}
+.ak-opportunity{background:#fff;border:1px solid #e5d9c8;padding:25px 22px;box-shadow:0 8px 30px rgba(8,32,52,.045)}
+.ak-opportunity:before{content:'';display:block;width:33px;height:2px;background:#b6925e;margin-bottom:18px}
+.ak-opportunity h3{font:400 clamp(20px,2vw,26px)/1.2 Georgia,serif;color:#0e2c4c;margin:0 0 14px}
+.ak-opportunity p{font-size:15px;color:#354e63;line-height:1.7;margin:0}
+.ak-opportunities-note{font-size:12px!important;color:#607286!important;line-height:1.6!important;max-width:940px;margin:20px 0 12px}
+.ak-sources{display:flex;flex-wrap:wrap;gap:10px 22px}
+.ak-sources a{font-size:12px;color:#8f6b36;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.ak-opportunities-grid{grid-template-columns:1fr}.ak-opportunity{padding:20px}.ak-opportunities-v17 h2{font-size:clamp(29px,7vw,40px)!important}}

@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Local, Netlify-like static preview (LOCAL ONLY — never a deployment).
+Implements: _redirects (200 rewrites, 301, force '!'), pretty URLs (x -> x.html | x/index.html),
+404.html with HTTP 404, and the Netlify HTML post-processing emulation (pretty-URL link rewrite +
+form attribute stripping) so the preview serves the same bytes production serves.
+Usage: python3 -I netlify_like_server.py <site_root> [port]
+"""
+import http.server, sys, posixpath, mimetypes
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+sys.path.insert(0, str(Path(__file__).parent))
+from netlify_postprocess_emulator import emulate  # noqa: E402
+
+ROOT = Path(sys.argv[1]).resolve()
+PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8899
+
+RULES = []
+for line in (ROOT / '_redirects').read_text().splitlines():
+    parts = line.split()
+    if len(parts) >= 3 and not line.lstrip().startswith('#'):
+        status = parts[2]
+        RULES.append((parts[0], parts[1], int(status.rstrip('!')), status.endswith('!')))
+
+
+def static_file(path):
+    rel = unquote(path).lstrip('/')
+    cands = []
+    if path.endswith('/'):
+        cands.append(rel + 'index.html')
+    else:
+        cands += [rel, rel + '.html', rel + '/index.html']
+    for c in cands:
+        p = (ROOT / c).resolve()
+        if str(p).startswith(str(ROOT)) and p.is_file():
+            return p
+    return None
+
+
+class H(http.server.BaseHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+    def do_GET(self):
+        path = urlsplit(self.path).path
+        for frm, to, status, force in RULES:
+            if path == frm:
+                existing = static_file(path)
+                if existing and not force and status == 200:
+                    break  # Netlify: non-forced rules don't shadow existing files
+                if status in (301, 302):
+                    self.send_response(status); self.send_header('Location', to); self.end_headers(); return
+                path = to
+                break
+        f = static_file(path)
+        code = 200
+        if not f:
+            f, code = ROOT / '404.html', 404
+        body = f.read_bytes()
+        if f.suffix == '.html':
+            body = emulate(body.decode('utf-8'), f.relative_to(ROOT).as_posix()).encode('utf-8')
+        self.send_response(code)
+        self.send_header('Content-Type', (mimetypes.guess_type(f.name)[0] or 'application/octet-stream') + ('; charset=utf-8' if f.suffix in ('.html', '.css', '.js') else ''))
+        self.send_header('Content-Length', str(len(body)))
+        self.send_header('X-Robots-Tag', 'noindex')
+        self.end_headers()
+        self.wfile.write(body)
+
+
+if __name__ == '__main__':
+    http.server.ThreadingHTTPServer(('127.0.0.1', PORT), H).serve_forever()

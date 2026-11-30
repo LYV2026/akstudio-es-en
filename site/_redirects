@@ -1,0 +1,55 @@
+# AK Studio: direct Guanacaste routes. Avoid pretty-URL redirects and HTML meta-refresh.
+/guanacaste-inversion-boutique /guanacaste-inversion-boutique.html 200!
+/guanacaste-inversion-boutique/ /guanacaste-inversion-boutique.html 200!
+/index.html / 301!
+/cfia-honorarios-arquitectonicos-costa-rica.html /cfia-honorarios-arquitectonicos-costa-rica 301!
+/comprar-lote-playa-airbnb-costa-rica.html /comprar-lote-playa-airbnb-costa-rica 301!
+/blog-list.html /blog-list 301!
+/contacto.html /contacto 301!
+/gracias.html /gracias 301!
+/cfia-honorarios-arquitectonicos-costa-rica /cfia-honorarios-arquitectonicos-costa-rica.html 200
+/comprar-lote-playa-airbnb-costa-rica /comprar-lote-playa-airbnb-costa-rica.html 200
+/blog-list /blog-list.html 200
+/contacto /contacto.html 200
+/gracias /gracias.html 200
+/en/orientacion /en/orientacion.html 200
+/en/estudios-preliminares /en/estudios-preliminares.html 200
+/en/anteproyecto /en/anteproyecto.html 200
+/en/planos-constructivos /en/planos-constructivos.html 200
+/en/presupuesto /en/presupuesto.html 200
+/en/programacion /en/programacion.html 200
+/en/direccion-obra /en/direccion-obra.html 200
+/en/administracion /en/administracion.html 200
+/en/honorarios-costos /en/honorarios-costos.html 200
+/ru/orientacion /ru/orientacion.html 200
+/ru/estudios-preliminares /ru/estudios-preliminares.html 200
+/ru/anteproyecto /ru/anteproyecto.html 200
+/ru/planos-constructivos /ru/planos-constructivos.html 200
+/ru/presupuesto /ru/presupuesto.html 200
+/ru/programacion /ru/programacion.html 200
+/ru/direccion-obra /ru/direccion-obra.html 200
+/ru/administracion /ru/administracion.html 200
+/ru/honorarios-costos /ru/honorarios-costos.html 200
+/privacidad /privacidad.html 200
+/limon-inversion-boutique /limon-inversion-boutique/ 301
+/en/guanacaste-inversion-boutique /en/guanacaste-inversion-boutique/ 301
+/en/limon-inversion-boutique /en/limon-inversion-boutique/ 301
+/ru/guanacaste-inversion-boutique /ru/guanacaste-inversion-boutique/ 301
+/ru/limon-inversion-boutique /ru/limon-inversion-boutique/ 301
+
+/puntarenas-inversion-boutique /puntarenas-inversion-boutique/ 301
+
+/en/puntarenas-inversion-boutique /en/puntarenas-inversion-boutique/ 301
+
+/ru/puntarenas-inversion-boutique /ru/puntarenas-inversion-boutique/ 301
+
+/en/contacto /en/contacto.html 200
+/ru/contacto /ru/contacto.html 200
+/en/blog-list /en/blog-list.html 200
+/ru/blog-list /ru/blog-list.html 200
+/en/index.html /en/ 301!
+/ru/index.html /ru/ 301!
+/en/contacto.html /en/contacto 301!
+/ru/contacto.html /ru/contacto 301!
+/en/blog-list.html /en/blog-list 301!
+/ru/blog-list.html /ru/blog-list 301!
