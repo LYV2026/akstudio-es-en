@@ -1,0 +1,734 @@
+[
+ {
+  "path": "/",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/404",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": null,
+  "hreflang": []
+ },
+ {
+  "path": "/administracion",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/administracion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/administracion.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/administracion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/anteproyecto",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/anteproyecto.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/anteproyecto.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/anteproyecto.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/blog-list",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/blog-list",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/cfia-honorarios-arquitectonicos-costa-rica",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/cfia-honorarios-arquitectonicos-costa-rica",
+  "hreflang": []
+ },
+ {
+  "path": "/comprar-lote-playa-airbnb-costa-rica",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/comprar-lote-playa-airbnb-costa-rica",
+  "hreflang": []
+ },
+ {
+  "path": "/contacto",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/contacto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/direccion-obra",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/direccion-obra.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/direccion-obra.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/direccion-obra.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/administracion",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/administracion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/anteproyecto",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/anteproyecto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/blog-list",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/blog-list",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/contacto",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/contacto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/direccion-obra",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/direccion-obra",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/estudios-preliminares",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/estudios-preliminares",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/guanacaste-inversion-boutique/",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/guanacaste-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/honorarios-costos",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": null,
+  "hreflang": []
+ },
+ {
+  "path": "/en/limon-inversion-boutique/",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/limon-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/orientacion",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/orientacion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/planos-constructivos",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/planos-constructivos",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/presupuesto",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/presupuesto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/programacion",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/programacion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/en/puntarenas-inversion-boutique/",
+  "lang": "en",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/en/puntarenas-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/estudios-preliminares",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/estudios-preliminares.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/estudios-preliminares.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/estudios-preliminares.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/gracias",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": null,
+  "hreflang": []
+ },
+ {
+  "path": "/guanacaste-inversion-boutique/",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/guanacaste-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/honorarios-costos",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/honorarios-costos.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/honorarios-costos.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/honorarios-costos.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/limon-inversion-boutique/",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/limon-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/orientacion",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/orientacion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/orientacion.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/orientacion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/planos-constructivos",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/planos-constructivos.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/planos-constructivos.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/planos-constructivos.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/presupuesto",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/presupuesto.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/presupuesto.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/presupuesto.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/privacidad",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": null,
+  "hreflang": []
+ },
+ {
+  "path": "/programacion",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/programacion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/programacion.html",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/programacion.html",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/puntarenas-inversion-boutique/",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/puntarenas-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/administracion",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/administracion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/anteproyecto",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/anteproyecto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/blog-list",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/blog-list",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/contacto",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/contacto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/direccion-obra",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/direccion-obra",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/estudios-preliminares",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/estudios-preliminares",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/guanacaste-inversion-boutique/",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/guanacaste-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/honorarios-costos",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": null,
+  "hreflang": []
+ },
+ {
+  "path": "/ru/limon-inversion-boutique/",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/limon-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/orientacion",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/orientacion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/planos-constructivos",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/planos-constructivos",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/presupuesto",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/presupuesto",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/programacion",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/programacion",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
+  "path": "/ru/puntarenas-inversion-boutique/",
+  "lang": "ru",
+  "status": 200,
+  "in_sitemap": true,
+  "canonical": "/ru/puntarenas-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ }
+]

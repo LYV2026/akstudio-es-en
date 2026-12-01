@@ -1,0 +1,710 @@
+{
+ "/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 8
+ },
+ "/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/en/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 6
+ },
+ "/en/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/ru/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 7
+ },
+ "/ru/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/contacto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/contacto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 6
+ },
+ "/contacto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/contacto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/en/contacto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 3
+ },
+ "/en/contacto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/contacto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/ru/contacto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 4
+ },
+ "/ru/contacto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/blog-list @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/blog-list @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 6
+ },
+ "/blog-list @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/blog-list @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/en/blog-list @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 3
+ },
+ "/en/blog-list @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/blog-list @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/ru/blog-list @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 4
+ },
+ "/ru/blog-list @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/guanacaste-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/guanacaste-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/guanacaste-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/guanacaste-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/guanacaste-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/guanacaste-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/limon-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/limon-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/limon-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/limon-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/limon-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/limon-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/limon-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/limon-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/limon-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/puntarenas-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/puntarenas-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/puntarenas-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/puntarenas-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/puntarenas-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/puntarenas-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/puntarenas-inversion-boutique/ @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/puntarenas-inversion-boutique/ @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/puntarenas-inversion-boutique/ @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/orientacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/orientacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/orientacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/orientacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/orientacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/orientacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/estudios-preliminares @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/estudios-preliminares @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/estudios-preliminares @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/estudios-preliminares @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/estudios-preliminares @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/estudios-preliminares @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/anteproyecto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/anteproyecto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/anteproyecto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/anteproyecto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/anteproyecto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/anteproyecto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/planos-constructivos @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/planos-constructivos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/planos-constructivos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/planos-constructivos @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/planos-constructivos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/planos-constructivos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/presupuesto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/presupuesto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/presupuesto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/presupuesto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/presupuesto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/presupuesto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/programacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/programacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/programacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/programacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/programacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/programacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/direccion-obra @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/direccion-obra @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/direccion-obra @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/direccion-obra @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/direccion-obra @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/direccion-obra @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/administracion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/administracion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/administracion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/administracion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/administracion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/administracion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos.html @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos.html @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos.html @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/honorarios-costos @mobile": {
+  "page_scroll": 1,
+  "overflowing_elements": 1
+ },
+ "/en/honorarios-costos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/en/honorarios-costos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/honorarios-costos @mobile": {
+  "page_scroll": 1,
+  "overflowing_elements": 2
+ },
+ "/ru/honorarios-costos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/ru/honorarios-costos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/comprar-lote-playa-airbnb-costa-rica @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/comprar-lote-playa-airbnb-costa-rica @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 3
+ },
+ "/comprar-lote-playa-airbnb-costa-rica @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/cfia-honorarios-arquitectonicos-costa-rica @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/cfia-honorarios-arquitectonicos-costa-rica @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 3
+ },
+ "/cfia-honorarios-arquitectonicos-costa-rica @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/privacidad @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/privacidad @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/privacidad @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/gracias @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 2
+ },
+ "/gracias @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 3
+ },
+ "/gracias @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/404 @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/404 @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/404 @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/orientacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/estudios-preliminares @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/anteproyecto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/planos-constructivos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/presupuesto @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/programacion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/direccion-obra @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/administracion @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/honorarios-costos @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ }
+}

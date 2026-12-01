@@ -1,0 +1,1039 @@
+{
+ "/": {
+  "canonical": "https://akstudio.es/",
+  "description": "AK Studio Arquitectos diseña casas de lujo, villas tropicales y proyectos Airbnb en Costa Rica. Arquitectura residencial a medida para propietarios e inversionistas.",
+  "ga": true,
+  "h1": "Arquitectura de casas de lujo y villas tropicales en Costa Rica",
+  "hreflang": {
+   "en": "https://akstudio.es/en/",
+   "es": "https://akstudio.es/",
+   "ru": "https://akstudio.es/ru/",
+   "x-default": "https://akstudio.es/"
+  },
+  "jsonld_types": [
+   "ProfessionalService"
+  ],
+  "lang": "es",
+  "og_url": "https://akstudio.es/",
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Arquitectos en Costa Rica | Casas de Lujo y Villas | AK Studio"
+ },
+ "/404": {
+  "canonical": null,
+  "description": "No encontramos esta página. Explora el sitio de AK Studio Arquitectos o contáctanos.",
+  "ga": true,
+  "h1": "Esta página no está disponible",
+  "hreflang": {},
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "noindex,follow",
+  "status": 200,
+  "title": "Página no encontrada | AK Studio Arquitectos"
+ },
+ "/administracion": {
+  "canonical": "https://akstudio.es/administracion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Una gestión más amplia de su construcción.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/administracion",
+   "es": "https://akstudio.es/administracion.html",
+   "ru": "https://akstudio.es/ru/administracion",
+   "x-default": "https://akstudio.es/administracion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Administración de obra | AK Studio"
+ },
+ "/administracion.html": {
+  "canonical": "https://akstudio.es/administracion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Una gestión más amplia de su construcción.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/administracion",
+   "es": "https://akstudio.es/administracion.html",
+   "ru": "https://akstudio.es/ru/administracion",
+   "x-default": "https://akstudio.es/administracion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Administración de obra | AK Studio"
+ },
+ "/anteproyecto": {
+  "canonical": "https://akstudio.es/anteproyecto.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Su forma de vivir, llevada al espacio.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/anteproyecto",
+   "es": "https://akstudio.es/anteproyecto.html",
+   "ru": "https://akstudio.es/ru/anteproyecto",
+   "x-default": "https://akstudio.es/anteproyecto.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Anteproyecto arquitectónico | AK Studio"
+ },
+ "/anteproyecto.html": {
+  "canonical": "https://akstudio.es/anteproyecto.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Su forma de vivir, llevada al espacio.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/anteproyecto",
+   "es": "https://akstudio.es/anteproyecto.html",
+   "ru": "https://akstudio.es/ru/anteproyecto",
+   "x-default": "https://akstudio.es/anteproyecto.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Anteproyecto arquitectónico | AK Studio"
+ },
+ "/blog-list": {
+  "canonical": "https://akstudio.es/blog-list",
+  "description": "Guías de AK Studio Arquitectos para comprar terreno, diseñar y construir villas y proyectos boutique en Costa Rica.",
+  "ga": true,
+  "h1": "Ideas y guías prácticas para invertir y construir en Costa Rica.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/blog-list",
+   "es": "https://akstudio.es/blog-list",
+   "ru": "https://akstudio.es/ru/blog-list",
+   "x-default": "https://akstudio.es/blog-list"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": "https://akstudio.es/blog-list",
+  "robots": null,
+  "status": 200,
+  "title": "Blog de arquitectura e inversión en Costa Rica | AK Studio"
+ },
+ "/cfia-honorarios-arquitectonicos-costa-rica": {
+  "canonical": "https://akstudio.es/cfia-honorarios-arquitectonicos-costa-rica",
+  "description": "Qué es el CFIA, cómo regula los honorarios arquitectónicos en Costa Rica y qué permisos municipales necesitas para construir. Guía completa de AK Studio.",
+  "ga": true,
+  "h1": "CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción",
+  "hreflang": {},
+  "jsonld_types": [
+   "Article"
+  ],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción Explicados | AK Studio"
+ },
+ "/comprar-lote-playa-airbnb-costa-rica": {
+  "canonical": "https://akstudio.es/comprar-lote-playa-airbnb-costa-rica",
+  "description": "Guía de AK Studio para comprar un lote en playa para Airbnb en Costa Rica: uso de suelo, acceso, agua, drenaje, orientación y más. Evita errores costosos antes de invertir en Jacó, Herradura, Bejuco o Esterillos.",
+  "ga": true,
+  "h1": "Comprar un Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto",
+  "hreflang": {},
+  "jsonld_types": [
+   "Article"
+  ],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Comprar Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto | AK Studio"
+ },
+ "/contacto": {
+  "canonical": "https://akstudio.es/contacto",
+  "description": "Ponte en contacto con AK Studio Arquitectos para iniciar tu proyecto de arquitectura en Costa Rica.",
+  "ga": true,
+  "h1": "Inicia tu Proyecto en Costa Rica",
+  "hreflang": {
+   "en": "https://akstudio.es/en/contacto",
+   "es": "https://akstudio.es/contacto",
+   "ru": "https://akstudio.es/ru/contacto",
+   "x-default": "https://akstudio.es/contacto"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": "https://akstudio.es/contacto",
+  "robots": null,
+  "status": 200,
+  "title": "Contacto | AK Studio Arquitectos"
+ },
+ "/direccion-obra": {
+  "canonical": "https://akstudio.es/direccion-obra.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Criterio profesional en cada etapa de ejecución.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/direccion-obra",
+   "es": "https://akstudio.es/direccion-obra.html",
+   "ru": "https://akstudio.es/ru/direccion-obra",
+   "x-default": "https://akstudio.es/direccion-obra.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Dirección de obra | AK Studio"
+ },
+ "/direccion-obra.html": {
+  "canonical": "https://akstudio.es/direccion-obra.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Criterio profesional en cada etapa de ejecución.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/direccion-obra",
+   "es": "https://akstudio.es/direccion-obra.html",
+   "ru": "https://akstudio.es/ru/direccion-obra",
+   "x-default": "https://akstudio.es/direccion-obra.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Dirección de obra | AK Studio"
+ },
+ "/en/": {
+  "canonical": "https://akstudio.es/en/",
+  "description": "AK Studio Arquitectos designs luxury homes, tropical villas and Airbnb investment properties in Costa Rica. Explore our architecture projects and services.",
+  "ga": true,
+  "h1": "Luxury Homes & Tropical Villa Architecture in Costa Rica",
+  "hreflang": {
+   "en": "https://akstudio.es/en/",
+   "es": "https://akstudio.es/",
+   "ru": "https://akstudio.es/ru/",
+   "x-default": "https://akstudio.es/"
+  },
+  "jsonld_types": [
+   "ProfessionalService"
+  ],
+  "lang": "en",
+  "og_url": "https://akstudio.es/en/",
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Costa Rica Architect | Luxury Homes & Villas | AK Studio"
+ },
+ "/en/administracion": {
+  "canonical": "https://akstudio.es/en/administracion",
+  "description": "Administrative and technical support with agreed controls, approvals and scope.",
+  "ga": false,
+  "h1": "Project coordination and resource control.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/administracion",
+   "es": "https://akstudio.es/administracion.html",
+   "ru": "https://akstudio.es/ru/administracion",
+   "x-default": "https://akstudio.es/administracion.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Construction administration | AK Studio"
+ },
+ "/en/anteproyecto": {
+  "canonical": "https://akstudio.es/en/anteproyecto",
+  "description": "Layout, massing, architectural identity and the relationship between site conditions and target budget.",
+  "ga": false,
+  "h1": "From an idea to an architectural concept.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/anteproyecto",
+   "es": "https://akstudio.es/anteproyecto.html",
+   "ru": "https://akstudio.es/ru/anteproyecto",
+   "x-default": "https://akstudio.es/anteproyecto.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Architectural concept design | AK Studio"
+ },
+ "/en/blog-list": {
+  "canonical": "https://akstudio.es/en/blog-list",
+  "description": "AK Studio Arquitectos guides to buying land, designing and building villas and boutique projects in Costa Rica.",
+  "ga": true,
+  "h1": "Practical ideas and guides for investing and building in Costa Rica.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/blog-list",
+   "es": "https://akstudio.es/blog-list",
+   "ru": "https://akstudio.es/ru/blog-list",
+   "x-default": "https://akstudio.es/blog-list"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": "https://akstudio.es/en/blog-list",
+  "robots": null,
+  "status": 200,
+  "title": "Architecture & Investment Blog, Costa Rica | AK Studio"
+ },
+ "/en/contacto": {
+  "canonical": "https://akstudio.es/en/contacto",
+  "description": "Get in touch with AK Studio Arquitectos to start your architecture project in Costa Rica.",
+  "ga": true,
+  "h1": "Start Your Costa Rica Project",
+  "hreflang": {
+   "en": "https://akstudio.es/en/contacto",
+   "es": "https://akstudio.es/contacto",
+   "ru": "https://akstudio.es/ru/contacto",
+   "x-default": "https://akstudio.es/contacto"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": "https://akstudio.es/en/contacto",
+  "robots": null,
+  "status": 200,
+  "title": "Contact | AK Studio Arquitectos"
+ },
+ "/en/direccion-obra": {
+  "canonical": "https://akstudio.es/en/direccion-obra",
+  "description": "Professional technical direction within the agreed scope and applicable requirements.",
+  "ga": false,
+  "h1": "Technical oversight throughout construction.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/direccion-obra",
+   "es": "https://akstudio.es/direccion-obra.html",
+   "ru": "https://akstudio.es/ru/direccion-obra",
+   "x-default": "https://akstudio.es/direccion-obra.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Construction direction | AK Studio"
+ },
+ "/en/estudios-preliminares": {
+  "canonical": "https://akstudio.es/en/estudios-preliminares",
+  "description": "An initial review of site conditions to guide design and feasibility decisions.",
+  "ga": false,
+  "h1": "Understand the site before you design.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/estudios-preliminares",
+   "es": "https://akstudio.es/estudios-preliminares.html",
+   "ru": "https://akstudio.es/ru/estudios-preliminares",
+   "x-default": "https://akstudio.es/estudios-preliminares.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Preliminary studies | AK Studio"
+ },
+ "/en/guanacaste-inversion-boutique/": {
+  "canonical": "https://akstudio.es/en/guanacaste-inversion-boutique/",
+  "description": "Santa Cruz, Carrillo and Liberia offer distinct settings for vacation properties, second homes and design-led hospitality. The exact location — not me",
+  "ga": false,
+  "h1": "Guanacaste: boutique architecture and strategic site selection",
+  "hreflang": {
+   "en": "https://akstudio.es/en/guanacaste-inversion-boutique/",
+   "es": "https://akstudio.es/guanacaste-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/guanacaste-inversion-boutique/",
+   "x-default": "https://akstudio.es/guanacaste-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Guanacaste: boutique architecture and strategic site selection | AK Studio Arquitectos"
+ },
+ "/en/honorarios-costos": {
+  "canonical": null,
+  "description": null,
+  "ga": false,
+  "h1": "Fees, permits and institutional costs",
+  "hreflang": {},
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Fees, permits and institutional costs | AK Studio"
+ },
+ "/en/limon-inversion-boutique/": {
+  "canonical": "https://akstudio.es/en/limon-inversion-boutique/",
+  "description": "Cahuita, Cocles and Punta Uva offer different visitor experiences. Natural context, access and permissions matter just as much as architectural design",
+  "ga": false,
+  "h1": "Southern Caribbean: an informed investment perspective on Limón",
+  "hreflang": {
+   "en": "https://akstudio.es/en/limon-inversion-boutique/",
+   "es": "https://akstudio.es/limon-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/limon-inversion-boutique/",
+   "x-default": "https://akstudio.es/limon-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Southern Caribbean: an informed investment perspective on Limón | AK Studio Arquitectos"
+ },
+ "/en/orientacion": {
+  "canonical": "https://akstudio.es/en/orientacion",
+  "description": "A free introductory conversation about your property, goals, available budget and next steps. It does not include a formal technical report or cost estimate.",
+  "ga": false,
+  "h1": "A clear path before design begins.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/orientacion",
+   "es": "https://akstudio.es/orientacion.html",
+   "ru": "https://akstudio.es/ru/orientacion",
+   "x-default": "https://akstudio.es/orientacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Free introductory consultation | AK Studio"
+ },
+ "/en/planos-constructivos": {
+  "canonical": "https://akstudio.es/en/planos-constructivos",
+  "description": "Coordination of drawings and technical specifications according to the agreed scope and required disciplines.",
+  "ga": false,
+  "h1": "Documents for permitting and construction.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/planos-constructivos",
+   "es": "https://akstudio.es/planos-constructivos.html",
+   "ru": "https://akstudio.es/ru/planos-constructivos",
+   "x-default": "https://akstudio.es/planos-constructivos.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Construction documentation | AK Studio"
+ },
+ "/en/presupuesto": {
+  "canonical": "https://akstudio.es/en/presupuesto",
+  "description": "A construction estimate organized by work packages, with clearly defined assumptions and scope.",
+  "ga": false,
+  "h1": "Clarity for investment decisions.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/presupuesto",
+   "es": "https://akstudio.es/presupuesto.html",
+   "ru": "https://akstudio.es/ru/presupuesto",
+   "x-default": "https://akstudio.es/presupuesto.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Detailed construction budget | AK Studio"
+ },
+ "/en/programacion": {
+  "canonical": "https://akstudio.es/en/programacion",
+  "description": "Construction sequence, timing and resources based on project scope.",
+  "ga": false,
+  "h1": "Plan before construction begins.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/programacion",
+   "es": "https://akstudio.es/programacion.html",
+   "ru": "https://akstudio.es/ru/programacion",
+   "x-default": "https://akstudio.es/programacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Construction scheduling | AK Studio"
+ },
+ "/en/puntarenas-inversion-boutique/": {
+  "canonical": "https://akstudio.es/en/puntarenas-inversion-boutique/",
+  "description": "Puerto Jiménez, Montes de Oro and Parrita in Puntarenas: boutique villas, site selection and architectural feasibility.",
+  "ga": false,
+  "h1": "Puntarenas: three territories for boutique development research",
+  "hreflang": {
+   "en": "https://akstudio.es/en/puntarenas-inversion-boutique/",
+   "es": "https://akstudio.es/puntarenas-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/puntarenas-inversion-boutique/",
+   "x-default": "https://akstudio.es/puntarenas-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Puntarenas: three territories for boutique development research | AK Studio Arquitectos"
+ },
+ "/estudios-preliminares": {
+  "canonical": "https://akstudio.es/estudios-preliminares.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Conocer el terreno. Definir las posibilidades.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/estudios-preliminares",
+   "es": "https://akstudio.es/estudios-preliminares.html",
+   "ru": "https://akstudio.es/ru/estudios-preliminares",
+   "x-default": "https://akstudio.es/estudios-preliminares.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Estudios preliminares | AK Studio"
+ },
+ "/estudios-preliminares.html": {
+  "canonical": "https://akstudio.es/estudios-preliminares.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Conocer el terreno. Definir las posibilidades.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/estudios-preliminares",
+   "es": "https://akstudio.es/estudios-preliminares.html",
+   "ru": "https://akstudio.es/ru/estudios-preliminares",
+   "x-default": "https://akstudio.es/estudios-preliminares.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Estudios preliminares | AK Studio"
+ },
+ "/gracias": {
+  "canonical": null,
+  "description": "Thank you for contacting AK Studio Arquitectos. We have received your inquiry.",
+  "ga": true,
+  "h1": "Thank you for contacting us",
+  "hreflang": {},
+  "jsonld_types": [],
+  "lang": "en",
+  "og_url": null,
+  "robots": "noindex,nofollow",
+  "status": 200,
+  "title": "Thank You | AK Studio Arquitectos"
+ },
+ "/guanacaste-inversion-boutique/": {
+  "canonical": "https://akstudio.es/guanacaste-inversion-boutique/",
+  "description": "Santa Cruz, Carrillo y Liberia ofrecen perfiles distintos para proyectos vacacionales, segunda residencia y hospitalidad de diseño. La ubicación exact",
+  "ga": false,
+  "h1": "Guanacaste: arquitectura boutique y selección estratégica del terreno",
+  "hreflang": {
+   "en": "https://akstudio.es/en/guanacaste-inversion-boutique/",
+   "es": "https://akstudio.es/guanacaste-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/guanacaste-inversion-boutique/",
+   "x-default": "https://akstudio.es/guanacaste-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Guanacaste: arquitectura boutique y selección estratégica del terreno | AK Studio Arquitectos"
+ },
+ "/honorarios-costos": {
+  "canonical": "https://akstudio.es/honorarios-costos.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Planifique su inversión.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/honorarios-costos",
+   "es": "https://akstudio.es/honorarios-costos.html",
+   "ru": "https://akstudio.es/ru/honorarios-costos",
+   "x-default": "https://akstudio.es/honorarios-costos.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Honorarios y costos | AK Studio"
+ },
+ "/honorarios-costos.html": {
+  "canonical": "https://akstudio.es/honorarios-costos.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Planifique su inversión.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/honorarios-costos",
+   "es": "https://akstudio.es/honorarios-costos.html",
+   "ru": "https://akstudio.es/ru/honorarios-costos",
+   "x-default": "https://akstudio.es/honorarios-costos.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Honorarios y costos | AK Studio"
+ },
+ "/limon-inversion-boutique/": {
+  "canonical": "https://akstudio.es/limon-inversion-boutique/",
+  "description": "Cahuita, Cocles y Punta Uva ofrecen experiencias turísticas diferentes. Evaluar el contexto natural, la accesibilidad y los permisos es tan importante",
+  "ga": false,
+  "h1": "Caribe Sur: invertir con perspectiva en Limón",
+  "hreflang": {
+   "en": "https://akstudio.es/en/limon-inversion-boutique/",
+   "es": "https://akstudio.es/limon-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/limon-inversion-boutique/",
+   "x-default": "https://akstudio.es/limon-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Caribe Sur: invertir con perspectiva en Limón | AK Studio Arquitectos"
+ },
+ "/orientacion": {
+  "canonical": "https://akstudio.es/orientacion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Antes de diseñar, aclaremos el camino.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/orientacion",
+   "es": "https://akstudio.es/orientacion.html",
+   "ru": "https://akstudio.es/ru/orientacion",
+   "x-default": "https://akstudio.es/orientacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Orientación inicial gratuita | AK Studio"
+ },
+ "/orientacion.html": {
+  "canonical": "https://akstudio.es/orientacion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Antes de diseñar, aclaremos el camino.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/orientacion",
+   "es": "https://akstudio.es/orientacion.html",
+   "ru": "https://akstudio.es/ru/orientacion",
+   "x-default": "https://akstudio.es/orientacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Orientación inicial gratuita | AK Studio"
+ },
+ "/planos-constructivos": {
+  "canonical": "https://akstudio.es/planos-constructivos.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "El diseño, explicado para construir.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/planos-constructivos",
+   "es": "https://akstudio.es/planos-constructivos.html",
+   "ru": "https://akstudio.es/ru/planos-constructivos",
+   "x-default": "https://akstudio.es/planos-constructivos.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Planos constructivos y especificaciones técnicas | AK Studio"
+ },
+ "/planos-constructivos.html": {
+  "canonical": "https://akstudio.es/planos-constructivos.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "El diseño, explicado para construir.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/planos-constructivos",
+   "es": "https://akstudio.es/planos-constructivos.html",
+   "ru": "https://akstudio.es/ru/planos-constructivos",
+   "x-default": "https://akstudio.es/planos-constructivos.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Planos constructivos y especificaciones técnicas | AK Studio"
+ },
+ "/presupuesto": {
+  "canonical": "https://akstudio.es/presupuesto.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Cada decisión tiene un costo. Conózcalo.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/presupuesto",
+   "es": "https://akstudio.es/presupuesto.html",
+   "ru": "https://akstudio.es/ru/presupuesto",
+   "x-default": "https://akstudio.es/presupuesto.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Presupuesto detallado | AK Studio"
+ },
+ "/presupuesto.html": {
+  "canonical": "https://akstudio.es/presupuesto.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Cada decisión tiene un costo. Conózcalo.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/presupuesto",
+   "es": "https://akstudio.es/presupuesto.html",
+   "ru": "https://akstudio.es/ru/presupuesto",
+   "x-default": "https://akstudio.es/presupuesto.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Presupuesto detallado | AK Studio"
+ },
+ "/privacidad": {
+  "canonical": null,
+  "description": null,
+  "ga": false,
+  "h1": "Aviso de privacidad",
+  "hreflang": {},
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Privacidad | AK Studio"
+ },
+ "/programacion": {
+  "canonical": "https://akstudio.es/programacion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Una secuencia clara para construir.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/programacion",
+   "es": "https://akstudio.es/programacion.html",
+   "ru": "https://akstudio.es/ru/programacion",
+   "x-default": "https://akstudio.es/programacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Cronograma y programación de obra | AK Studio"
+ },
+ "/programacion.html": {
+  "canonical": "https://akstudio.es/programacion.html",
+  "description": "Servicios de arquitectura AK Studio: alcance, proceso y referencias oficiales del CFIA.",
+  "ga": true,
+  "h1": "Una secuencia clara para construir.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/programacion",
+   "es": "https://akstudio.es/programacion.html",
+   "ru": "https://akstudio.es/ru/programacion",
+   "x-default": "https://akstudio.es/programacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Cronograma y programación de obra | AK Studio"
+ },
+ "/puntarenas-inversion-boutique/": {
+  "canonical": "https://akstudio.es/puntarenas-inversion-boutique/",
+  "description": "Puerto Jiménez, Montes de Oro y Parrita: destinos de Puntarenas para estudiar villas boutique, terrenos y viabilidad arquitectónica.",
+  "ga": false,
+  "h1": "Puntarenas: tres territorios para estudiar proyectos boutique",
+  "hreflang": {
+   "en": "https://akstudio.es/en/puntarenas-inversion-boutique/",
+   "es": "https://akstudio.es/puntarenas-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/puntarenas-inversion-boutique/",
+   "x-default": "https://akstudio.es/puntarenas-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Puntarenas: tres territorios para estudiar proyectos boutique | AK Studio Arquitectos"
+ },
+ "/ru/": {
+  "canonical": "https://akstudio.es/ru/",
+  "description": "AK Studio — архитектурная студия в Коста-Рике, специализирующаяся на современных домах, тропической архитектуре, пляжных проектах и объектах для Airbnb.",
+  "ga": true,
+  "h1": "Архитектура элитных домов и тропических вилл в Коста-Рике",
+  "hreflang": {
+   "en": "https://akstudio.es/en/",
+   "es": "https://akstudio.es/",
+   "ru": "https://akstudio.es/ru/",
+   "x-default": "https://akstudio.es/"
+  },
+  "jsonld_types": [
+   "ProfessionalService"
+  ],
+  "lang": "ru",
+  "og_url": "https://akstudio.es/ru/",
+  "robots": "index,follow",
+  "status": 200,
+  "title": "Архитектор в Коста-Рике | Элитные дома и виллы | AK Studio"
+ },
+ "/ru/administracion": {
+  "canonical": "https://akstudio.es/ru/administracion",
+  "description": "Административное и техническое сопровождение по согласованным процедурам.",
+  "ga": false,
+  "h1": "Управление закупками и ресурсами.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/administracion",
+   "es": "https://akstudio.es/administracion.html",
+   "ru": "https://akstudio.es/ru/administracion",
+   "x-default": "https://akstudio.es/administracion.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Администрирование строительства | AK Studio"
+ },
+ "/ru/anteproyecto": {
+  "canonical": "https://akstudio.es/ru/anteproyecto",
+  "description": "Планировка, объёмно-пространственное решение, архитектурный облик и связь с участком и бюджетом.",
+  "ga": false,
+  "h1": "От идеи к архитектурной концепции.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/anteproyecto",
+   "es": "https://akstudio.es/anteproyecto.html",
+   "ru": "https://akstudio.es/ru/anteproyecto",
+   "x-default": "https://akstudio.es/anteproyecto.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Архитектурная концепция | AK Studio"
+ },
+ "/ru/blog-list": {
+  "canonical": "https://akstudio.es/ru/blog-list",
+  "description": "Гиды AK Studio Arquitectos: покупка участка, проектирование и строительство вилл и бутик-проектов в Коста-Рике.",
+  "ga": true,
+  "h1": "Практические идеи и гиды для инвестиций и строительства в Коста-Рике.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/blog-list",
+   "es": "https://akstudio.es/blog-list",
+   "ru": "https://akstudio.es/ru/blog-list",
+   "x-default": "https://akstudio.es/blog-list"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": "https://akstudio.es/ru/blog-list",
+  "robots": null,
+  "status": 200,
+  "title": "Блог об архитектуре и инвестициях в Коста-Рике | AK Studio"
+ },
+ "/ru/contacto": {
+  "canonical": "https://akstudio.es/ru/contacto",
+  "description": "Свяжитесь с AK Studio Arquitectos, чтобы начать ваш архитектурный проект в Коста-Рике.",
+  "ga": true,
+  "h1": "Начните ваш проект в Коста-Рике",
+  "hreflang": {
+   "en": "https://akstudio.es/en/contacto",
+   "es": "https://akstudio.es/contacto",
+   "ru": "https://akstudio.es/ru/contacto",
+   "x-default": "https://akstudio.es/contacto"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": "https://akstudio.es/ru/contacto",
+  "robots": null,
+  "status": 200,
+  "title": "Контакты | AK Studio Arquitectos"
+ },
+ "/ru/direccion-obra": {
+  "canonical": "https://akstudio.es/ru/direccion-obra",
+  "description": "Профессиональное техническое руководство в пределах договора и действующих норм.",
+  "ga": false,
+  "h1": "Техническое сопровождение строительства.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/direccion-obra",
+   "es": "https://akstudio.es/direccion-obra.html",
+   "ru": "https://akstudio.es/ru/direccion-obra",
+   "x-default": "https://akstudio.es/direccion-obra.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Техническое руководство строительством | AK Studio"
+ },
+ "/ru/estudios-preliminares": {
+  "canonical": "https://akstudio.es/ru/estudios-preliminares",
+  "description": "Первичный анализ участка для обоснованных решений о проектировании и реализуемости.",
+  "ga": false,
+  "h1": "Изучите участок до начала проектирования.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/estudios-preliminares",
+   "es": "https://akstudio.es/estudios-preliminares.html",
+   "ru": "https://akstudio.es/ru/estudios-preliminares",
+   "x-default": "https://akstudio.es/estudios-preliminares.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Предварительные исследования | AK Studio"
+ },
+ "/ru/guanacaste-inversion-boutique/": {
+  "canonical": "https://akstudio.es/ru/guanacaste-inversion-boutique/",
+  "description": "Санта-Крус, Каррильо и Либерия предлагают разные условия для курортной недвижимости, второго жилья и небольших проектов гостеприимства. Важен конкретн",
+  "ga": false,
+  "h1": "Гуанакасте: бутик-архитектура и выбор участка",
+  "hreflang": {
+   "en": "https://akstudio.es/en/guanacaste-inversion-boutique/",
+   "es": "https://akstudio.es/guanacaste-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/guanacaste-inversion-boutique/",
+   "x-default": "https://akstudio.es/guanacaste-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Гуанакасте: бутик-архитектура и выбор участка | AK Studio Arquitectos"
+ },
+ "/ru/honorarios-costos": {
+  "canonical": null,
+  "description": null,
+  "ga": false,
+  "h1": "Гонорары, разрешения и обязательные расходы",
+  "hreflang": {},
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Гонорары, разрешения и обязательные расходы | AK Studio"
+ },
+ "/ru/limon-inversion-boutique/": {
+  "canonical": "https://akstudio.es/ru/limon-inversion-boutique/",
+  "description": "Кауита, Коклес и Пунта-Ува предлагают разные форматы отдыха. Природные условия, доступ и разрешения не менее важны, чем архитектура.",
+  "ga": false,
+  "h1": "Южное Карибское побережье: взвешенный взгляд на Лимон",
+  "hreflang": {
+   "en": "https://akstudio.es/en/limon-inversion-boutique/",
+   "es": "https://akstudio.es/limon-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/limon-inversion-boutique/",
+   "x-default": "https://akstudio.es/limon-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Южное Карибское побережье: взвешенный взгляд на Лимон | AK Studio Arquitectos"
+ },
+ "/ru/orientacion": {
+  "canonical": "https://akstudio.es/ru/orientacion",
+  "description": "Бесплатная вводная беседа об участке, целях, бюджете и следующих шагах. Не включает официальный технический отчёт или смету.",
+  "ga": false,
+  "h1": "Понятный путь до начала проектирования.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/orientacion",
+   "es": "https://akstudio.es/orientacion.html",
+   "ru": "https://akstudio.es/ru/orientacion",
+   "x-default": "https://akstudio.es/orientacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Бесплатная вводная консультация | AK Studio"
+ },
+ "/ru/planos-constructivos": {
+  "canonical": "https://akstudio.es/ru/planos-constructivos",
+  "description": "Подготовка чертежей и спецификаций в рамках договора и необходимых инженерных разделов.",
+  "ga": false,
+  "h1": "Документация для согласований и строительства.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/planos-constructivos",
+   "es": "https://akstudio.es/planos-constructivos.html",
+   "ru": "https://akstudio.es/ru/planos-constructivos",
+   "x-default": "https://akstudio.es/planos-constructivos.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Рабочая документация | AK Studio"
+ },
+ "/ru/presupuesto": {
+  "canonical": "https://akstudio.es/ru/presupuesto",
+  "description": "Смета по видам работ с прозрачными допущениями и объёмами.",
+  "ga": false,
+  "h1": "Прозрачная основа для решений.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/presupuesto",
+   "es": "https://akstudio.es/presupuesto.html",
+   "ru": "https://akstudio.es/ru/presupuesto",
+   "x-default": "https://akstudio.es/presupuesto.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Подробная строительная смета | AK Studio"
+ },
+ "/ru/programacion": {
+  "canonical": "https://akstudio.es/ru/programacion",
+  "description": "Последовательность работ, сроки и ресурсы в соответствии с масштабом проекта.",
+  "ga": false,
+  "h1": "Планирование до начала работ.",
+  "hreflang": {
+   "en": "https://akstudio.es/en/programacion",
+   "es": "https://akstudio.es/programacion.html",
+   "ru": "https://akstudio.es/ru/programacion",
+   "x-default": "https://akstudio.es/programacion.html"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "График строительства | AK Studio"
+ },
+ "/ru/puntarenas-inversion-boutique/": {
+  "canonical": "https://akstudio.es/ru/puntarenas-inversion-boutique/",
+  "description": "Пуэрто-Хименес, Монтес-де-Оро и Паррита: выбор участка и оценка архитектурных проектов в Пунтаренасе.",
+  "ga": false,
+  "h1": "Пунтаренас: три территории для оценки бутик-проектов",
+  "hreflang": {
+   "en": "https://akstudio.es/en/puntarenas-inversion-boutique/",
+   "es": "https://akstudio.es/puntarenas-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/puntarenas-inversion-boutique/",
+   "x-default": "https://akstudio.es/puntarenas-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "ru",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Пунтаренас: три территории для оценки бутик-проектов | AK Studio Arquitectos"
+ }
+}

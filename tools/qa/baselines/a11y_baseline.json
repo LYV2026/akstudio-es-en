@@ -1,0 +1,1772 @@
+{
+ "/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 28
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 15,
+   "low_contrast_text": 29
+  }
+ },
+ "/en/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 28
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 15,
+   "low_contrast_text": 29
+  }
+ },
+ "/ru/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 28
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 15,
+   "low_contrast_text": 29
+  }
+ },
+ "/contacto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 12,
+   "low_contrast_text": 1
+  }
+ },
+ "/en/contacto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 12,
+   "low_contrast_text": 1
+  }
+ },
+ "/ru/contacto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 12,
+   "low_contrast_text": 1
+  }
+ },
+ "/blog-list": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 1
+  }
+ },
+ "/en/blog-list": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 1
+  }
+ },
+ "/ru/blog-list": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 1
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 1
+  }
+ },
+ "/guanacaste-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 14
+  }
+ },
+ "/en/guanacaste-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 14
+  }
+ },
+ "/ru/guanacaste-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 14
+  }
+ },
+ "/limon-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 14
+  }
+ },
+ "/en/limon-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 14
+  }
+ },
+ "/ru/limon-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 14
+  }
+ },
+ "/puntarenas-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 15
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 15
+  }
+ },
+ "/en/puntarenas-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 15
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 15
+  }
+ },
+ "/ru/puntarenas-inversion-boutique/": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 5,
+   "low_contrast_text": 15
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 15
+  }
+ },
+ "/orientacion.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 12,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/orientacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/orientacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/estudios-preliminares.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/estudios-preliminares": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/estudios-preliminares": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/anteproyecto.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/anteproyecto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/anteproyecto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/planos-constructivos.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/planos-constructivos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/planos-constructivos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/presupuesto.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/presupuesto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/presupuesto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/programacion.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/programacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/programacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/direccion-obra.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/direccion-obra": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/direccion-obra": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/administracion.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/administracion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/administracion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 8,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  }
+ },
+ "/honorarios-costos.html": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 0
+  }
+ },
+ "/en/honorarios-costos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 3,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 3,
+   "low_contrast_text": 0
+  }
+ },
+ "/ru/honorarios-costos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 3,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 3,
+   "low_contrast_text": 0
+  }
+ },
+ "/comprar-lote-playa-airbnb-costa-rica": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 3,
+   "low_contrast_text": 3
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 3
+  }
+ },
+ "/cfia-honorarios-arquitectonicos-costa-rica": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 2,
+   "low_contrast_text": 2
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 1,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 2
+  }
+ },
+ "/privacidad": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 1,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 1,
+   "low_contrast_text": 0
+  }
+ },
+ "/gracias": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  }
+ },
+ "/404": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 0,
+   "low_contrast_text": 0
+  }
+ },
+ "/orientacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 10,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 12,
+   "low_contrast_text": 0
+  }
+ },
+ "/estudios-preliminares": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/anteproyecto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/planos-constructivos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/presupuesto": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/programacion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/direccion-obra": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 7,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/administracion": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 9,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 11,
+   "low_contrast_text": 0
+  }
+ },
+ "/honorarios-costos": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 0
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 0
+  }
+ }
+}

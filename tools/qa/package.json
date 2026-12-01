@@ -1,0 +1,11 @@
+{
+  "name": "akstudio-qa-tooling",
+  "private": true,
+  "description": "QA tooling only (never shipped to the website). Installed in CI; the website itself has no npm dependencies.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "lighthouse": "^12.0.0",
+    "playwright": "1.63.0"
+  }
+}

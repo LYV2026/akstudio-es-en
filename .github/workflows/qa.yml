@@ -1,0 +1,95 @@
+# AK Studio QA gates — runs on the akstudio-v2 branch only. Read-only: no secrets, no deploys,
+# no writes to the repository. All site checks run against a LOCAL preview inside the runner with
+# every non-local request blocked, so production analytics and Netlify Forms are never contacted.
+name: QA
+
+on:
+  push:
+    branches: [akstudio-v2]
+  pull_request:
+    branches: [akstudio-v2]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  guards:
+    name: Guards (secrets, sensitive files, third-party, preview isolation)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0            # full history for the secret scan
+          persist-credentials: false
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: '3.12'
+      - name: Secret scan (tree + full history), forbidden files, third-party origins, drift report
+        run: python3 -I tools/qa/guard_check.py --history
+      - name: Self-test (gates must fail on injected regressions)
+        run: python3 -I tools/qa/selftest.py
+      - name: Isolated preview build + verification
+        run: python3 -I tools/preview/build_preview.py site dist/preview
+
+  site:
+    name: Site regression (routes, SEO/i18n, links, assets, forms, responsive, a11y, perf)
+    needs: guards
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.1.0
+        with:
+          node-version: '22'
+      - name: Install QA tooling (pinned in tools/qa/package.json)
+        working-directory: tools/qa
+        run: |
+          npm install --no-fund --no-audit
+          npx playwright install --with-deps chromium
+      - name: Dependency audit (QA tooling; the website has no npm dependencies)
+        working-directory: tools/qa
+        run: |
+          npm audit --audit-level=high || echo "::warning::npm audit reported high-severity advisories in QA tooling (see log)"
+          npm audit --audit-level=critical
+      - name: Start local preview (Netlify-like) for site/
+        run: |
+          python3 -I tools/baseline/netlify_like_server.py site 8899 &
+          sleep 2
+      - name: Routes, redirects, Guanacaste fix, 404s, forms
+        run: |
+          if (cd site && sha256sum -c --quiet ../baseline/MANIFEST.sha256); then
+            python3 -I tools/baseline/check_routes.py http://127.0.0.1:8899 --fingerprints
+          else
+            echo "site/ differs from the production baseline: fingerprints skipped"
+            python3 -I tools/baseline/check_routes.py http://127.0.0.1:8899
+          fi
+      - name: SEO + multilingual regression
+        run: python3 -I tools/qa/seo_i18n_check.py http://127.0.0.1:8899
+      - name: Browser checks (links, assets, forms, responsive, accessibility, performance; axe report)
+        run: node tools/qa/browser_check.js http://127.0.0.1:8899 --out qa-out
+      - name: Lighthouse lab report on the analytics-disabled preview (non-blocking)
+        continue-on-error: true
+        run: |
+          python3 -I tools/preview/build_preview.py site dist/preview
+          python3 -I tools/baseline/netlify_like_server.py dist/preview 8898 &
+          sleep 2
+          bash tools/qa/lighthouse_report.sh http://127.0.0.1:8898 qa-out/lighthouse
+      - name: Upload QA report (JSON, screenshots, Lighthouse)
+        if: always()
+        uses: actions/upload-artifact@b4b15b8c7c6ac21ea08fcf65892d2ee8f75cf882 # v4.4.3
+        with:
+          name: qa-report-${{ github.run_number }}
+          path: qa-out
+          retention-days: 14
+          if-no-files-found: warn

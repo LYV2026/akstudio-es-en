@@ -5,7 +5,7 @@ Implements: _redirects (200 rewrites, 301, force '!'), pretty URLs (x -> x.html 
 form attribute stripping) so the preview serves the same bytes production serves.
 Usage: python3 -I netlify_like_server.py <site_root> [port]
 """
-import http.server, sys, posixpath, mimetypes
+import http.server, sys, posixpath, mimetypes, re
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 sys.path.insert(0, str(Path(__file__).parent))
@@ -58,12 +58,37 @@ class H(http.server.BaseHTTPRequestHandler):
         body = f.read_bytes()
         if f.suffix == '.html':
             body = emulate(body.decode('utf-8'), f.relative_to(ROOT).as_posix()).encode('utf-8')
-        self.send_response(code)
-        self.send_header('Content-Type', (mimetypes.guess_type(f.name)[0] or 'application/octet-stream') + ('; charset=utf-8' if f.suffix in ('.html', '.css', '.js') else ''))
+        ctype = (mimetypes.guess_type(f.name)[0] or 'application/octet-stream') + ('; charset=utf-8' if f.suffix in ('.html', '.css', '.js') else '')
+        # HTTP Range support (browsers request video in ranges; without it Chromium aborts them)
+        rng = self.headers.get('Range')
+        m = re.match(r'bytes=(\d*)-(\d*)$', rng or '')
+        if code == 200 and m and (m.group(1) or m.group(2)):
+            total = len(body)
+            if m.group(1):
+                start = int(m.group(1)); end = int(m.group(2)) if m.group(2) else total - 1
+            else:
+                start = max(0, total - int(m.group(2))); end = total - 1
+            end = min(end, total - 1)
+            if start > end:
+                self.send_response(416); self.send_header('Content-Range', f'bytes */{total}'); self.end_headers(); return
+            body = body[start:end + 1]
+            self.send_response(206)
+            self.send_header('Content-Range', f'bytes {start}-{end}/{total}')
+        else:
+            self.send_response(code)
+        self.send_header('Content-Type', ctype)
+        self.send_header('Accept-Ranges', 'bytes')
         self.send_header('Content-Length', str(len(body)))
         self.send_header('X-Robots-Tag', 'noindex')
         self.end_headers()
-        self.wfile.write(body)
+        if self.command != 'HEAD':
+            try:
+                self.wfile.write(body)
+            except (BrokenPipeError, ConnectionResetError):
+                pass  # client aborted (normal for media)
+
+    def do_HEAD(self):
+        self.do_GET()
 
 
 if __name__ == '__main__':
