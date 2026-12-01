@@ -81,6 +81,7 @@ jobs:
       - name: Lighthouse lab report on the analytics-disabled preview (non-blocking)
         continue-on-error: true
         run: |
+          (cd tools/qa/lighthouse && npm install --no-fund --no-audit --ignore-scripts)
           python3 -I tools/preview/build_preview.py site dist/preview
           python3 -I tools/baseline/netlify_like_server.py dist/preview 8898 &
           sleep 2

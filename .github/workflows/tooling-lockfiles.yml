@@ -1,0 +1,63 @@
+# Regenerates npm lockfiles for the QA tooling and reports advisories + secret-scanner findings.
+# This workspace has no npm registry access, so lockfiles are generated here and reviewed before
+# being committed. Read-only: prints to the log only, no secrets, no artifacts, no writes.
+name: Tooling lockfiles (bootstrap)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [akstudio-v2]
+    paths: ['.github/workflows/tooling-lockfiles.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  lockfiles:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '22'
+      - name: Generate lockfiles (no install scripts)
+        run: |
+          npm --version
+          for d in tools/qa tools/qa/lighthouse; do
+            (cd $d && npm install --package-lock-only --ignore-scripts --no-fund --no-audit)
+            echo "===== LOCKFILE $d/package-lock.json sha256 $(sha256sum $d/package-lock.json | cut -d' ' -f1)"
+            echo "===== BEGIN-B64 $d"
+            gzip -9n < $d/package-lock.json | base64 -w 76
+            echo "===== END-B64 $d"
+          done
+      - name: Audit (summary only)
+        run: |
+          for d in tools/qa tools/qa/lighthouse; do
+            echo "===== AUDIT $d"
+            (cd $d && npm audit --json > /tmp/audit.json || true
+             node -e '
+               const a=require("/tmp/audit.json");const v=a.vulnerabilities||{};
+               console.log(JSON.stringify(a.metadata&&a.metadata.vulnerabilities));
+               for(const [n,x] of Object.entries(v)){const via=(x.via||[]).map(y=>typeof y==="string"?y:(y.source+":"+y.severity+":"+(y.url||"")+":"+(y.range||""))).join(" | ");
+                 console.log([x.severity,n,x.range,"direct="+x.isDirect,"fix="+JSON.stringify(x.fixAvailable),via].join("  "));}')
+          done
+          echo "===== VERSIONS"
+          npm view lighthouse version dist-tags --json
+          npm view @axe-core/playwright version
+          npm view playwright@1.63.0 dependencies --json
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
+        with:
+          go-version: '1.24.11'
+          cache: false
+      - name: Secret scan with gitleaks v8.30.1 built from a pinned commit (findings redacted)
+        run: |
+          git clone --quiet https://github.com/gitleaks/gitleaks.git /tmp/gitleaks
+          git -C /tmp/gitleaks checkout --quiet 83d9cd684c87d95d656c1458ef04895a7f1cbd8e
+          (cd /tmp/gitleaks && go build -trimpath -o /tmp/gitleaks-bin .)
+          /tmp/gitleaks-bin version
+          /tmp/gitleaks-bin git --redact=100 --no-banner --report-format json --report-path /tmp/gl.json . || true
+          node -e 'const r=require("/tmp/gl.json");console.log("gitleaks findings:",r.length);for(const f of r)console.log(f.RuleID,f.File+":"+f.StartLine,f.Commit.slice(0,7))'

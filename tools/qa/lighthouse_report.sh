@@ -4,8 +4,9 @@
 # Usage: tools/qa/lighthouse_report.sh <preview_base_url> <out_dir>
 set -euo pipefail
 BASE="${1:-http://127.0.0.1:8898}"; OUT="${2:-qa-out/lighthouse}"; mkdir -p "$OUT"; OUT="$(cd "$OUT" && pwd)"
-cd "$(dirname "$0")"
-export CHROME_PATH="$(node -e "console.log(require('playwright').chromium.executablePath())")"
+QA="$(cd "$(dirname "$0")" && pwd)"
+export CHROME_PATH="$(cd "$QA" && node -e "console.log(require('playwright').chromium.executablePath())")"
+cd "$QA/lighthouse"
 for p in / /en/ /orientacion /guanacaste-inversion-boutique/; do
   name=$(echo "$p" | sed 's#/#_#g'); [ "$name" = "_" ] && name="_home"
   for ff in mobile desktop; do

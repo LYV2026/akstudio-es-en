@@ -1,0 +1,9 @@
+{
+  "name": "akstudio-qa-lighthouse",
+  "private": true,
+  "description": "Lighthouse, isolated from the blocking QA tooling. Report only; runs only against the analytics-disabled local preview inside CI.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "lighthouse": "latest"
+  }
+}
