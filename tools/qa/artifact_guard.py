@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Review a CI artifact directory BEFORE upload. Treat every artifact and log as public.
 
-Allowed: QA reports (.json/.txt/.md) and screenshots (.png) of public pages rendered from the local
-copy of the public site. Refused: any other file type, files outside the directory (symlinks),
+Allowed: QA reports (.json/.txt/.md) and ONLY the approved screenshots listed in
+tools/qa/baselines/approved_screenshots.json (public pages rendered from the local copy of the public
+site by browser_check.js). Image content cannot be inspected automatically, so any other PNG, and any
+report embedding images (data:image), is refused. Refused: any other file type, files outside the directory (symlinks),
 oversized files, credential patterns, private-key markers, CRM/lead/prospect data markers,
 private security tracker references, environment dumps and e-mail addresses other than the
 public site's own. Exit 1 if anything is refused; nothing is printed from matched content.
@@ -25,8 +27,10 @@ PRIVATE = {
     'environment dump': r'(?m)^(?:[A-Z][A-Z0-9_]{2,}=\S+\n){3,}',
     'service-role reference': r'(?i)service[_-]?role',
     'local private path': r'/home/claude/|/mnt/user-data/',
+    'embedded image (unreviewed screenshot)': r'data:image/',
 }
 PUBLIC_EMAIL_DOMAINS = ('akstudio.es', 'example.invalid', 'example.com')
+APPROVED_PNG = set(__import__('json').loads((REPO / 'tools/qa/baselines/approved_screenshots.json').read_text())['approved'])
 
 
 def review(root: Path):
@@ -43,6 +47,7 @@ def review(root: Path):
         if not NAME.match(rel): fails.append(f'{rel}: unexpected characters in file name')
         if size > MAX_FILE: fails.append(f'{rel}: {size} bytes exceeds {MAX_FILE}')
         if fp.suffix.lower() == '.png':
+            if rel not in APPROVED_PNG: fails.append(f'{rel}: screenshot not in the approved public list')
             if fp.read_bytes()[:8] != b'\x89PNG\r\n\x1a\n': fails.append(f'{rel}: not a PNG')
             continue
         text = fp.read_text(encoding='utf-8', errors='replace')

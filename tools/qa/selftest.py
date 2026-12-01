@@ -71,6 +71,8 @@ mutations = {
     'privileged trigger': wf.replace('  workflow_dispatch:', '  workflow_dispatch:\n  pull_request_target:', 1),
     'artifact outside qa-out/public': wf.replace('path: qa-out/public', 'path: qa-out', 1),
     'upload without review': wf.replace('artifact_guard.py', 'artifact_check.py'),
+    'non-blocking Lighthouse audit': wf.replace('working-directory: tools/qa/lighthouse\n        run: |', 'working-directory: tools/qa/lighthouse\n        continue-on-error: true\n        run: |', 1),
+    'audit error ignored': wf.replace('run: npm audit --audit-level=moderate', 'run: npm audit --audit-level=moderate || true', 1),
 }
 for label, text in mutations.items():
     ok(text != wf and g.check_workflow(text, 'x'), f'CI policy fails on {label}')
@@ -143,7 +145,8 @@ with tempfile.TemporaryDirectory() as td:
 
     # ------------------------------------------------------------ 6. artifacts
     art = td / 'art'; art.mkdir()
-    (art / 'report.json').write_text('{"ok": true}'); (art / 'shot.png').write_bytes(b'\x89PNG\r\n\x1a\n' + b'0' * 20)
+    (art / 'report.json').write_text('{"ok": true}'); (art / 'screenshots').mkdir()
+    (art / 'screenshots/mobile_contacto.png').write_bytes(b'\x89PNG\r\n\x1a\n' + b'0' * 20)
     rc, out = run(PY + ['tools/qa/artifact_guard.py', str(art)])
     ok(rc == 0, 'artifact guard passes clean reports and screenshots')
     tracker = 'SEC' + '-23'
@@ -152,6 +155,11 @@ with tempfile.TemporaryDirectory() as td:
     ok(rc == 1 and 'credential pattern' in out and 'security tracker' in out and 'e-mail' in out and 'file type not allowed' in out,
        'artifact guard refuses credentials, private references, e-mails and archives')
     ok(TOKEN[4:14] not in out, 'artifact guard output contains no part of the secret')
+    art2 = td / 'art2'; (art2 / 'screenshots').mkdir(parents=True)
+    (art2 / 'screenshots/admin-panel.png').write_bytes(b'\x89PNG\r\n\x1a\n' + b'0' * 20)
+    (art2 / 'lh.json').write_text('{"final-screenshot": "data:image/jpeg;base64,AAAA"}')
+    rc, out = run(PY + ['tools/qa/artifact_guard.py', str(art2)])
+    ok(rc == 1 and 'not in the approved public list' in out and 'embedded image' in out, 'artifact guard refuses unapproved screenshots and embedded images')
 
     # ------------------------------------------------------------ 7. mutated site: routes, SEO, links, content, discovery
     mut = td / 'site'; shutil.copytree(REPO / 'site', mut)

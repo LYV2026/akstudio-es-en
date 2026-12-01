@@ -1,0 +1,23 @@
+{
+ "_about": "Only these screenshots may be uploaded as CI artifacts (public pages rendered from the local copy of the public site). Changing this list requires owner approval.",
+ "approved": [
+  "screenshots/desktop_.png",
+  "screenshots/desktop_contacto.png",
+  "screenshots/desktop_en_.png",
+  "screenshots/desktop_guanacaste-inversion-boutique_.png",
+  "screenshots/desktop_orientacion.png",
+  "screenshots/desktop_ru_.png",
+  "screenshots/mobile_.png",
+  "screenshots/mobile_contacto.png",
+  "screenshots/mobile_en_.png",
+  "screenshots/mobile_guanacaste-inversion-boutique_.png",
+  "screenshots/mobile_orientacion.png",
+  "screenshots/mobile_ru_.png",
+  "screenshots/tablet_.png",
+  "screenshots/tablet_contacto.png",
+  "screenshots/tablet_en_.png",
+  "screenshots/tablet_guanacaste-inversion-boutique_.png",
+  "screenshots/tablet_orientacion.png",
+  "screenshots/tablet_ru_.png"
+ ]
+}

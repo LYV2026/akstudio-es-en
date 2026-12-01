@@ -35,7 +35,7 @@ Reports go to `qa-out/public/` (git-ignored), including `MODE_REPORT.md`.
 | Browser | `tools/qa/browser_check.js` | page errors, missing assets, broken links, form drift, new horizontal scroll, new accessibility issues (new pages: strict rules), performance beyond tolerance, on mobile / tablet / desktop for every discovered page |
 | Preview | `tools/preview/build_preview.py`, `tools/qa/preview_isolation_test.js` | the preview still loads analytics, can submit a form by any path, can reach an external API / CRM / analytics endpoint, registers a service worker, or lacks noindex |
 | Publish directory | `tools/release/verify_publish_dir.py` | the folder is not a valid sanitized publish root (see `docs/ROLLBACK_AND_RECOVERY.md`) |
-| Dependencies | `npm audit` on the pinned QA tooling | any advisory of moderate or higher (see `docs/qa/DEPENDENCIES.md`) |
+| Dependencies | `npm audit` on both pinned tooling folders, each in its own blocking step | any advisory of moderate or higher (see `docs/qa/DEPENDENCIES.md`) |
 | Self-test | `tools/qa/selftest.py [--browser]` | a gate does not catch an injected regression |
 | Lighthouse | `tools/qa/lighthouse_report.sh` | never: report only, on the analytics-disabled preview |
 
@@ -57,5 +57,5 @@ change register instead (see `docs/content/README.md`).
 ## Public by default
 
 This repository, its CI logs and its artifacts are public. Only `qa-out/public/` is uploaded, after
-`tools/qa/artifact_guard.py` has reviewed every file. Tools never print secret values. Before pushing,
+`tools/qa/artifact_guard.py` has reviewed every file; screenshots are limited to an approved list. Tools never print secret values. Before pushing,
 use the local hooks in `docs/qa/PRE_PUSH.md`.

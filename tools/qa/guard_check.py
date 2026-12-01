@@ -142,6 +142,14 @@ def check_workflow(text, name='workflow'):
             paths = re.findall(r'(?m)^\s+path:\s*(\S+)', body)
             if paths != [ARTIFACT_DIR]:
                 v.append(f'{name}: artifacts may only be uploaded from {ARTIFACT_DIR} (found {paths})')
+    steps = re.split(r'\n      - ', text)
+    for d in TOOLING_PACKAGES if 'npm ci' in text else []:
+        if d not in text:
+            continue
+        audited = [st for st in steps if 'npm audit' in st and (f'working-directory: {d}\n' in st or f'cd {d} ' in st)
+                   and 'continue-on-error: true' not in st and '|| ' not in st.split('npm audit', 1)[1].split('\n', 1)[0]]
+        if not audited:
+            v.append(f'{name}: no blocking "npm audit" step for {d}')
     if 'actions/upload-artifact@' in text and 'artifact_guard.py' not in text:
         v.append(f'{name}: artifact upload without tools/qa/artifact_guard.py review step')
     return v

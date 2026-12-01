@@ -4,6 +4,20 @@ This repository is **public**. Anything pushed is visible immediately and may be
 runs. CI secret scanning detects problems **after** exposure; it cannot prevent it. The only real
 protection is to scan before the commit and before the push.
 
+## Mandatory local step
+
+Running the local checks before every commit and push is a **required part of the development
+process** for this repository, for every contributor and every automated agent. Git hooks make it
+automatic but they are not a security boundary: they live in each clone, can be skipped with
+`--no-verify`, and are not installed by `git clone`. CI (repository guards + gitleaks) is the backstop
+that detects problems after the push; it cannot prevent exposure. If the hooks are not installed, run
+the same commands by hand:
+
+```
+python3 -I tools/qa/guard_check.py --staged                     # before each commit
+python3 -I tools/qa/guard_check.py --range origin/akstudio-v2..HEAD && python3 -I tools/qa/guard_check.py   # before each push
+```
+
 ## One-time setup
 
 ```
@@ -22,7 +36,7 @@ Findings show the rule, file and line only — never the value.
 
 - Never commit client, CRM or prospect data, credentials, `.env` files, backups, production archives
   or private security documents. Keep them in private storage outside every repository.
-- Do not bypass hooks (`--no-verify`) to push faster.
+- Never bypass hooks (`--no-verify`). If a hook is wrong, fix the hook in a reviewed commit.
 - Review `git diff --cached` before every commit.
 
 ## If something sensitive is pushed
