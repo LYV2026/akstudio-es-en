@@ -26,7 +26,8 @@
 <meta content="#061126" name="theme-color"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link as="image" fetchpriority="high" href="assets/opt/hero-loft-poster-828.webp" imagesizes="100vw" imagesrcset="assets/opt/hero-loft-poster-828.webp 828w, assets/opt/hero-loft-poster-1440.webp 1440w" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/opt/hero-mobile-828.webp" imagesizes="100vw" imagesrcset="assets/opt/hero-mobile-540.webp 540w, assets/opt/hero-mobile-828.webp 828w" media="(max-width: 767px)" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/opt/hero-desktop-1440.webp" imagesizes="100vw" imagesrcset="assets/opt/hero-desktop-960.webp 960w, assets/opt/hero-desktop-1440.webp 1440w" media="(min-width: 768px)" rel="preload" type="image/webp"/>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="home-v2.css" rel="stylesheet"/>
 <script defer="" src="home-v2.js"></script>
@@ -43,7 +44,10 @@
 <a href="/blog-list">Journal</a>
 <a href="#partners">Partners</a>
 <a href="/contacto">Contacto</a>
-<span class="hd-nav-lang"><a aria-current="page" href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></span>
+<div class="hd-nav-extra">
+<a class="btn btn-gold" href="#disene">Diseñe su inversión</a>
+<p class="hd-nav-lang"><a aria-current="page" href="/" hreflang="es" lang="es">Español</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a></p>
+</div>
 </nav>
 <div class="hd-end">
 <div aria-label="Idioma" class="hd-lang" role="group">
@@ -52,7 +56,7 @@
 <a href="/ru/" hreflang="ru" lang="ru">RU</a>
 </div>
 <a class="btn btn-gold hd-cta" href="#disene">Diseñe su inversión</a>
-<button aria-controls="site-nav" aria-expanded="false" class="hd-menu" type="button"><span class="hd-menu-icon" aria-hidden="true"></span>Menú</button>
+<button aria-controls="site-nav" aria-expanded="false" class="hd-menu" type="button"><span aria-hidden="true" class="hd-menu-icon"></span><span class="hd-menu-label">Menú</span></button>
 </div>
 </div>
 </header>
@@ -60,8 +64,11 @@
 <main id="main">
 <section aria-labelledby="hero-title" class="hero" id="hero">
 <div class="hero-media">
-<img alt="" class="hero-img" decoding="async" fetchpriority="high" height="810" sizes="100vw" src="assets/opt/hero-loft-poster-1440.webp" srcset="assets/opt/hero-loft-poster-828.webp 828w, assets/opt/hero-loft-poster-1440.webp 1440w" width="1440"/>
-<video aria-hidden="true" class="hero-video" data-src-desktop="assets/opt/hero-loft-video-1280.mp4" data-src-original="assets/hero-loft-video.mp4" loop="" muted="" playsinline="" preload="none" tabindex="-1"></video>
+<picture>
+<source media="(max-width: 767px)" sizes="100vw" srcset="assets/opt/hero-mobile-540.webp 540w, assets/opt/hero-mobile-828.webp 828w" type="image/webp"/>
+<img alt="" class="hero-img" decoding="async" fetchpriority="high" height="615" sizes="100vw" src="assets/opt/hero-desktop-1440.webp" srcset="assets/opt/hero-desktop-960.webp 960w, assets/opt/hero-desktop-1440.webp 1440w" width="1440"/>
+</picture>
+<video aria-hidden="true" class="hero-video" data-src-desktop="assets/opt/hero-desktop.mp4" data-src-original="assets/hero-loft-video.mp4" loop="" muted="" playsinline="" preload="none" tabindex="-1"></video>
 </div>
 <div class="hero-inner">
 <p class="hero-kicker">AK Studio Arquitectos · Costa Rica</p>
@@ -69,7 +76,7 @@
 <p class="hero-lead">Somos un estudio de arquitectura en Costa Rica especializado en residencias de lujo, villas tropicales y proyectos Airbnb diseñados a medida para vivir e invertir.</p>
 <div class="hero-actions">
 <a class="btn btn-gold" href="#disene">Diseñe su inversión</a>
-<a class="btn btn-line" href="/orientacion">Agendar orientación gratuita</a>
+<a class="btn btn-line-light" href="/orientacion">Agendar orientación gratuita</a>
 </div>
 </div>
 <dl aria-label="Ficha del estudio" class="cartela">
@@ -80,20 +87,23 @@
 <button aria-pressed="false" class="hero-motion" hidden="" type="button">Pausar video</button>
 </section>
 
-<section aria-labelledby="pillars-title" class="band band-light pillars" id="about">
-<div class="wrap pillars-grid">
-<div class="pillars-intro">
+<section aria-labelledby="about-title" class="band band-light about" id="about">
+<div class="wrap">
+<div class="about-head">
 <p class="label">Quiénes somos</p>
-<h2 id="pillars-title">Diseñamos, analizamos y dirigimos proyectos. No vendemos propiedades.</h2>
-<p>AK Studio es un estudio de arquitectura costarricense que crea espacios modernos y sostenibles, reflejando la esencia de quienes los habitan y su conexión con la naturaleza. Nuestra fortaleza radica en la perfecta integración de diseño arquitectónico creativo y ejecución constructiva de alta precisión.</p>
-<p class="pillars-quote">Narrativas de diseño creadas con elegancia tropical, confianza para inversionistas y claridad constructiva.</p>
+<h2 id="about-title"><span>Diseñamos espacios.</span> <span>Analizamos oportunidades.</span> <span>Desarrollamos proyectos.</span></h2>
 </div>
-<ul class="pillars-list">
-<li><a href="#arquitectura"><strong>Arquitectura</strong><span>Residencias, villas y hospitalidad boutique, del concepto a los planos y la obra.</span></a></li>
-<li><a href="#invertir"><strong>Invertir y vivir</strong><span>Regiones, terrenos y escenarios para decidir dónde y qué construir.</span></a></li>
-<li><a href="#tools"><strong>Herramientas</strong><span>Calculadoras y consultas gratuitas para preparar cada decisión.</span></a></li>
-<li><a href="/blog-list"><strong>Journal</strong><span>Guías regionales y artículos técnicos en español, inglés y ruso.</span></a></li>
+<div class="about-grid">
+<div class="about-copy">
+<p>AK Studio es un estudio de arquitectura costarricense que crea espacios modernos y sostenibles, reflejando la esencia de quienes los habitan y su conexión con la naturaleza. Nuestra fortaleza radica en la perfecta integración de diseño arquitectónico creativo y ejecución constructiva de alta precisión.</p>
+<p class="about-quote">Narrativas de diseño creadas con elegancia tropical, confianza para inversionistas y claridad constructiva.</p>
+</div>
+<ul class="verbs">
+<li><a href="#arquitectura"><strong>Diseñamos espacios</strong><span>Residencias, villas y hospitalidad boutique, del concepto a los planos constructivos.</span></a></li>
+<li><a href="#invertir"><strong>Analizamos oportunidades</strong><span>Regiones, terrenos y escenarios de inversión antes de comprometer capital.</span></a></li>
+<li><a href="#process"><strong>Desarrollamos proyectos</strong><span>Presupuesto, programación y acompañamiento profesional en obra.</span></a></li>
 </ul>
+</div>
 </div>
 </section>
 
@@ -101,105 +111,135 @@
 <div class="wrap disene-grid">
 <div class="disene-copy">
 <p class="label label-on-dark">Diseñe su inversión</p>
-<h2 id="disene-title">Del primer número a un proyecto que un arquitecto puede firmar.</h2>
-<p>Empiece con una estimación preliminar y llévela a una revisión profesional. El rango depende de su terreno, la región, el tamaño y el nivel de acabados; lo afinamos con usted antes de diseñar.</p>
-<ol class="disene-steps">
-<li><strong>Defina el proyecto</strong><span>Tipo de propiedad, tamaño aproximado, región y uso: vivir, rentar o ambos.</span></li>
-<li><strong>Obtenga un rango preliminar</strong><span>Con la Calculadora Costa Rica y, si va a rentar, la calculadora ROI para Airbnb.</span></li>
-<li><strong>Revíselo con un arquitecto</strong><span>Orientación inicial gratuita con AK Studio para validar supuestos, terreno y siguientes pasos.</span></li>
+<h2 id="disene-title">Una sola ruta, del primer número a un proyecto que un arquitecto puede firmar.</h2>
+<p>Estamos integrando nuestras calculadoras, los conceptos AK Signature Homes y la revisión profesional en una experiencia única. Mientras tanto, cada paso ya puede darse con las herramientas disponibles.</p>
+<ol class="route">
+<li><span class="route-n">1</span><div><strong>Elija un concepto</strong><span>Villas, residencias boutique, unidades Airbnb o desarrollos multiunidad.</span></div><em class="chip chip-soon">En desarrollo</em></li>
+<li><span class="route-n">2</span><div><strong>Ubique el terreno</strong><span><a href="https://catastro.akstudio.es/" rel="noopener noreferrer" target="_blank">Consulta Catastral<span class="sr-only"> (abre en otra pestaña)</span></a></span></div><em class="chip">Disponible</em></li>
+<li><span class="route-n">3</span><div><strong>Estime la inversión</strong><span><a href="https://akstudio-calculadora.netlify.app" rel="noopener noreferrer" target="_blank">Calculadora Costa Rica<span class="sr-only"> (abre en otra pestaña)</span></a> y <a href="https://hipotecario.akstudio.es/" rel="noopener noreferrer" target="_blank">Simulador Hipotecario<span class="sr-only"> (abre en otra pestaña)</span></a></span></div><em class="chip">Disponible</em></li>
+<li><span class="route-n">4</span><div><strong>Proyecte la rentabilidad</strong><span><a href="https://akstudioroi.netlify.app/" rel="noopener noreferrer" target="_blank">Calculadora de rentabilidad Airbnb (ROI)<span class="sr-only"> (abre en otra pestaña)</span></a></span></div><em class="chip">Disponible</em></li>
+<li><span class="route-n">5</span><div><strong>Revísela con un arquitecto</strong><span><a href="/orientacion">Orientación inicial gratuita</a> para validar supuestos, terreno y siguientes pasos.</span></div><em class="chip">Disponible</em></li>
 </ol>
 <div class="disene-actions">
-<a class="btn btn-gold" href="https://akstudio-calculadora.netlify.app" rel="noopener noreferrer" target="_blank">Abrir la calculadora <span class="sr-only">(abre en otra pestaña)</span></a>
+<a class="btn btn-gold" href="https://akstudio-calculadora.netlify.app" rel="noopener noreferrer" target="_blank">Empezar con la calculadora<span class="sr-only"> (abre en otra pestaña)</span></a>
 <a class="btn btn-line-light" href="/orientacion">Agendar orientación gratuita</a>
 </div>
 <p class="fine">Estimación preliminar: no es oferta ni asesoría financiera, legal o migratoria.</p>
 </div>
-<figure class="plate disene-plate">
-<img alt="Interior tropical de doble altura diseñado por AK Studio" decoding="async" height="782" loading="lazy" sizes="(min-width: 960px) 40vw, 100vw" src="assets/opt/akstudio-investment-interior-960.webp" srcset="assets/opt/akstudio-investment-interior-480.webp 480w, assets/opt/akstudio-investment-interior-960.webp 960w" width="960"/>
-<figcaption><span>Visualización de concepto</span><span>Interior tropical · AK Studio</span></figcaption>
+<figure class="plate plate-dark disene-plate">
+<img alt="Interior tropical de doble altura" decoding="async" height="786" loading="lazy" sizes="(min-width: 960px) 38vw, 100vw" src="assets/opt/interior-960.webp" srcset="assets/opt/interior-480.webp 480w, assets/opt/interior-960.webp 960w" width="960"/>
+<figcaption><span>Visualización de concepto</span><span>Interior tropical</span></figcaption>
 </figure>
 </div>
 </section>
 
 <section aria-labelledby="arq-title" class="band band-light arquitectura" id="arquitectura">
 <div class="wrap" id="services">
-<div class="section-head">
+<div class="section-head section-head-split">
+<div>
 <p class="label">Arquitectura</p>
 <h2 id="arq-title">Un proceso de arquitectura boutique diseñado para propietarios e inversionistas globales.</h2>
-<p>Nuestro recorrido de servicios está diseñado para ayudarte a avanzar desde la visión hasta la planificación constructiva con identidad de diseño sólida y confianza práctica en la ejecución.</p>
+</div>
+<p>Nuestro recorrido de servicios está diseñado para ayudarle a avanzar desde la visión hasta la planificación constructiva, con una identidad de diseño sólida y confianza práctica en la ejecución.</p>
 </div>
 <div class="services">
-<article><h3>Casas Tropicales de Lujo</h3><p>Diseño residencial personalizado enfocado en una fluidez espacial premium interior-exterior sin esfuerzo.</p></article>
-<article><h3>Villas Boutique y Propiedades Airbnb</h3><p>Conceptos orientados a la hospitalidad con experiencias memorables para huéspedes y fuerte posicionamiento en el mercado de alquiler.</p></article>
-<article><h3>Diseño Conceptual y Visualización</h3><p>Estrategia de concepto en etapa temprana, volumetría y dirección visual para decisiones alineadas y avance del proyecto.</p></article>
-<article><h3>Permisos, Documentación y Planificación de Obra</h3><p>Documentación técnica y claridad de proyecto para apoyar aprobaciones, consultores y equipos de construcción.</p></article>
-<article><h3>Estrategia de Propiedades de Inversión</h3><p>Decisiones de diseño moldeadas por objetivos de ocupación, valor a largo plazo y potencial de inversión.</p></article>
+<details class="svc" open=""><summary><h3>Casas Tropicales de Lujo</h3></summary><p>Diseño residencial personalizado enfocado en una fluidez espacial premium interior-exterior sin esfuerzo.</p></details>
+<details class="svc" open=""><summary><h3>Villas Boutique y Propiedades Airbnb</h3></summary><p>Conceptos orientados a la hospitalidad con experiencias memorables para huéspedes y fuerte posicionamiento en el mercado de alquiler.</p></details>
+<details class="svc" open=""><summary><h3>Diseño Conceptual y Visualización</h3></summary><p>Estrategia de concepto en etapa temprana, volumetría y dirección visual para decisiones alineadas y avance del proyecto.</p></details>
+<details class="svc" open=""><summary><h3>Permisos, Documentación y Planificación de Obra</h3></summary><p>Documentación técnica y claridad de proyecto para apoyar aprobaciones, consultores y equipos de construcción.</p></details>
+<details class="svc" open=""><summary><h3>Estrategia de Propiedades de Inversión</h3></summary><p>Decisiones de diseño moldeadas por objetivos de ocupación, valor a largo plazo y potencial de inversión.</p></details>
 </div>
 </div>
 
-<div class="wrap signature" id="projects">
+<div class="portfolio" id="projects">
+<div class="wrap section-head section-head-split">
+<div>
+<p class="label">Portafolio de conceptos</p>
+<h3 class="h2-like">Un marco de portafolio visual para su próxima propiedad insignia en Costa Rica.</h3>
+</div>
+<p>Todas las imágenes de esta sección son visualizaciones de concepto. Las obras construidas se identificarán por separado.</p>
+</div>
+<div class="gallery-shell">
+<div aria-label="Portafolio de conceptos" class="gallery" id="gallery" role="region" tabindex="0">
+<figure class="plate g-lead"><img alt="Refugio Tropical de Lujo: villa de dos niveles con piscina entre palmeras" decoding="async" height="853" loading="lazy" sizes="(min-width: 960px) 64vw, 88vw" src="assets/opt/p07-1280.webp" srcset="assets/opt/p07-640.webp 640w, assets/opt/p07-1280.webp 1280w" width="1280"/><figcaption><span>Concepto · Destacado</span><span>Refugio Tropical de Lujo</span></figcaption></figure>
+<figure class="plate g-side"><img alt="Sala Principal de Doble Altura con escalera helicoidal" decoding="async" height="713" loading="lazy" sizes="(min-width: 960px) 32vw, 88vw" src="assets/opt/p06-960.webp" srcset="assets/opt/p06-480.webp 480w, assets/opt/p06-960.webp 960w" width="960"/><figcaption><span>Concepto · Interiores</span><span>Sala Principal de Doble Altura</span></figcaption></figure>
+<figure class="plate g-side"><img alt="Fachada con Garaje y Acabados en Madera" decoding="async" height="640" loading="lazy" sizes="(min-width: 960px) 32vw, 88vw" src="assets/opt/p08-960.webp" srcset="assets/opt/p08-480.webp 480w, assets/opt/p08-960.webp 960w" width="960"/><figcaption><span>Concepto · Lujo</span><span>Fachada con Garaje y Acabados en Madera</span></figcaption></figure>
+<figure class="plate g-wide"><img alt="Casa moderna boutique de dos volúmenes al atardecer" decoding="async" height="600" loading="lazy" sizes="(min-width: 960px) 64vw, 88vw" src="assets/opt/p09-1280.webp" srcset="assets/opt/p09-640.webp 640w, assets/opt/p09-1280.webp 1280w" width="1280"/><figcaption><span>Concepto · Residencial</span><span>Casa moderna boutique en Costa Rica</span></figcaption></figure>
+<figure class="plate g-side2"><img alt="Casa Costera de Inversión con terrazas y jardín" decoding="async" height="537" loading="lazy" sizes="(min-width: 960px) 32vw, 88vw" src="assets/opt/p02-960.webp" srcset="assets/opt/p02-480.webp 480w, assets/opt/p02-960.webp 960w" width="960"/><figcaption><span>Concepto · Inversión</span><span>Casa Costera de Inversión</span></figcaption></figure>
+<figure class="plate g-half"><img alt="Residencia Boutique para Airbnb de tres niveles con piscina" decoding="async" height="533" loading="lazy" sizes="(min-width: 960px) 32vw, 88vw" src="assets/opt/p03-960.webp" srcset="assets/opt/p03-480.webp 480w, assets/opt/p03-960.webp 960w" width="960"/><figcaption><span>Concepto · Hospitalidad</span><span>Residencia Boutique para Airbnb</span></figcaption></figure>
+<figure class="plate g-half"><img alt="Conjunto de Cabañas Airbnb alrededor de una piscina" decoding="async" height="462" loading="lazy" sizes="(min-width: 960px) 32vw, 88vw" src="assets/opt/p04-960.webp" srcset="assets/opt/p04-480.webp 480w, assets/opt/p04-960.webp 960w" width="960"/><figcaption><span>Concepto · Hospitalidad</span><span>Conjunto de Cabañas Airbnb</span></figcaption></figure>
+<figure class="plate g-half"><img alt="Villas vacacionales de dos niveles frente a la piscina" decoding="async" height="581" loading="lazy" sizes="(min-width: 960px) 48vw, 88vw" src="assets/opt/p05-1280.webp" srcset="assets/opt/p05-640.webp 640w, assets/opt/p05-1280.webp 1280w" width="1280"/><figcaption><span>Concepto · Villas Vacacionales</span><span>Diseño y construcción de villas vacacionales</span></figcaption></figure>
+<figure class="plate g-half"><img alt="Concepto de Villa Tropical de una planta con piscina" decoding="async" height="338" loading="lazy" sizes="(min-width: 960px) 48vw, 88vw" src="assets/opt/p01-960.webp" srcset="assets/opt/p01-480.webp 480w, assets/opt/p01-960.webp 960w" width="960"/><figcaption><span>Concepto · Lujo</span><span>Concepto de Villa Tropical</span></figcaption></figure>
+</div>
+<div class="gallery-controls" hidden="">
+<button aria-controls="gallery" class="ctl" data-dir="-1" type="button"><span aria-hidden="true">←</span><span class="sr-only">Imagen anterior</span></button>
+<p aria-live="polite" class="gallery-count"><span class="gallery-pos">1</span> / 9</p>
+<button aria-controls="gallery" class="ctl" data-dir="1" type="button"><span aria-hidden="true">→</span><span class="sr-only">Imagen siguiente</span></button>
+</div>
+</div>
+<p class="wrap fine">Pronto publicaremos más fotografías reales de proyectos.</p>
+</div>
+
+<div class="wrap signature" id="signature">
 <div class="section-head section-head-split">
 <div>
-<p class="label">Portafolio de conceptos · AK Signature Homes</p>
-<h3 class="h2-like">Un marco de portafolio visual para tu próxima propiedad insignia en Costa Rica.</h3>
+<p class="label">AK Signature Homes · iniciativa en desarrollo</p>
+<h3 class="h2-like">Una colección de conceptos arquitectónicos, pensada para adaptarse a cada terreno.</h3>
 </div>
-<p>Las imágenes de esta sección son visualizaciones de concepto. AK Signature Homes reunirá estos conceptos como base adaptable a cada terreno; la colección está en preparación.</p>
+<p>Estamos preparando cuatro líneas de conceptos que servirán de punto de partida para Diseñe su inversión. Hoy puede conversar sobre cualquiera de ellas en una orientación inicial.</p>
 </div>
-<div class="gallery">
-<figure class="plate g-a"><img alt="Concepto de Villa Tropical" decoding="async" height="540" loading="lazy" sizes="(min-width: 960px) 58vw, 100vw" src="assets/opt/projects-proyecto-01-960.webp" srcset="assets/opt/projects-proyecto-01-480.webp 480w, assets/opt/projects-proyecto-01-960.webp 960w" width="960"/><figcaption><span>Concepto · Lujo</span><span>Concepto de Villa Tropical</span></figcaption></figure>
-<figure class="plate g-b"><img alt="Casa Costera de Inversión" decoding="async" height="1251" loading="lazy" sizes="(min-width: 960px) 34vw, 100vw" src="assets/opt/projects-proyecto-02-960.webp" srcset="assets/opt/projects-proyecto-02-480.webp 480w, assets/opt/projects-proyecto-02-960.webp 960w" width="960"/><figcaption><span>Concepto · Inversión</span><span>Casa Costera de Inversión</span></figcaption></figure>
-<figure class="plate"><img alt="Residencia Boutique para Airbnb" decoding="async" height="943" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/projects-proyecto-03-960.webp" srcset="assets/opt/projects-proyecto-03-480.webp 480w, assets/opt/projects-proyecto-03-960.webp 960w" width="960"/><figcaption><span>Concepto · Hospitalidad</span><span>Residencia Boutique para Airbnb</span></figcaption></figure>
-<figure class="plate"><img alt="Conjunto de Cabañas Airbnb" decoding="async" height="946" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/projects-proyecto-04-960.webp" srcset="assets/opt/projects-proyecto-04-480.webp 480w, assets/opt/projects-proyecto-04-960.webp 960w" width="960"/><figcaption><span>Concepto · Hospitalidad</span><span>Conjunto de Cabañas Airbnb</span></figcaption></figure>
-<figure class="plate"><img alt="Diseño y construcción de villas vacacionales" decoding="async" height="544" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/projects-proyecto-05-villas-vacacionales-960.webp" srcset="assets/opt/projects-proyecto-05-villas-vacacionales-480.webp 480w, assets/opt/projects-proyecto-05-villas-vacacionales-960.webp 960w" width="960"/><figcaption><span>Concepto · Villas Vacacionales</span><span>Diseño y construcción de villas vacacionales</span></figcaption></figure>
-<figure class="plate g-wide"><img alt="Sala Principal de Doble Altura" decoding="async" height="713" loading="lazy" sizes="(min-width: 960px) 46vw, 100vw" src="assets/opt/projects-proyecto-06-960.webp" srcset="assets/opt/projects-proyecto-06-480.webp 480w, assets/opt/projects-proyecto-06-960.webp 960w" width="960"/><figcaption><span>Concepto · Interiores</span><span>Sala Principal de Doble Altura</span></figcaption></figure>
-<figure class="plate g-wide"><img alt="Refugio Tropical de Lujo" decoding="async" height="640" loading="lazy" sizes="(min-width: 960px) 46vw, 100vw" src="assets/opt/projects-proyecto-07-960.webp" srcset="assets/opt/projects-proyecto-07-480.webp 480w, assets/opt/projects-proyecto-07-960.webp 960w" width="960"/><figcaption><span>Concepto · Destacado</span><span>Refugio Tropical de Lujo</span></figcaption></figure>
-<figure class="plate"><img alt="Fachada con Garaje y Acabados en Madera" decoding="async" height="640" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/projects-proyecto-08-960.webp" srcset="assets/opt/projects-proyecto-08-480.webp 480w, assets/opt/projects-proyecto-08-960.webp 960w" width="960"/><figcaption><span>Concepto · Lujo</span><span>Fachada con Garaje y Acabados en Madera</span></figcaption></figure>
-<figure class="plate g-wide2"><img alt="Casa moderna boutique en Costa Rica" decoding="async" height="542" loading="lazy" sizes="(min-width: 960px) 62vw, 100vw" src="assets/opt/projects-proyecto-09-boutique-960.webp" srcset="assets/opt/projects-proyecto-09-boutique-480.webp 480w, assets/opt/projects-proyecto-09-boutique-960.webp 960w" width="960"/><figcaption><span>Concepto · Residencial</span><span>Casa moderna boutique en Costa Rica</span></figcaption></figure>
-</div>
-<p class="fine">Pronto más fotos reales de proyectos — envíanos tus favoritas y las destacamos aquí.</p>
+<ul class="sig-list">
+<li><img alt="" decoding="async" height="339" loading="lazy" sizes="(min-width: 960px) 24vw, 46vw" src="assets/opt/sig-villas-480.webp" srcset="assets/opt/sig-villas-480.webp 480w, assets/opt/sig-villas-960.webp 960w" width="480"/><strong>Villas tropicales</strong><span>Vivienda principal o segunda residencia, abierta al paisaje.</span></li>
+<li><img alt="" decoding="async" height="215" loading="lazy" sizes="(min-width: 960px) 24vw, 46vw" src="assets/opt/sig-boutique-480.webp" srcset="assets/opt/sig-boutique-480.webp 480w, assets/opt/sig-boutique-960.webp 960w" width="480"/><strong>Residencias boutique</strong><span>Casas de autor en lotes urbanos o de montaña.</span></li>
+<li><img alt="" decoding="async" height="206" loading="lazy" sizes="(min-width: 960px) 24vw, 46vw" src="assets/opt/sig-compact-480.webp" srcset="assets/opt/sig-compact-480.webp 480w, assets/opt/sig-compact-960.webp 960w" width="480"/><strong>Unidades Airbnb compactas</strong><span>Módulos eficientes para renta vacacional.</span></li>
+<li><img alt="" decoding="async" height="206" loading="lazy" sizes="(min-width: 960px) 24vw, 46vw" src="assets/opt/sig-multi-480.webp" srcset="assets/opt/sig-multi-480.webp 480w, assets/opt/sig-multi-960.webp 960w" width="480"/><strong>Desarrollos multiunidad</strong><span>Conjuntos de villas, condominios y hospitalidad boutique.</span></li>
+</ul>
 </div>
 </section>
 
 <section aria-labelledby="invertir-title" class="band band-stone invertir" id="invertir">
 <div class="wrap">
-<div class="section-head">
+<div class="section-head section-head-split">
+<div>
 <p class="label">Invertir y vivir en Costa Rica</p>
 <h2 id="invertir-title">El lugar inspira. El proyecto crea valor.</h2>
+</div>
 <p>Villas privadas, hospitalidad boutique y propiedades vacacionales diseñadas para cada terreno, mercado y estilo de vida. Convertimos una oportunidad territorial en una propuesta arquitectónica viable.</p>
 </div>
 <div class="doors">
 <a class="door" href="/guanacaste-inversion-boutique/"><strong>Inversionista</strong><span>Compare regiones, valide el terreno y estime escenarios antes de comprometer capital.</span><em>Guías regionales</em></a>
 <a class="door" href="/orientacion"><strong>Retiro</strong><span>Una casa para vivir: región, accesos, clima y un diseño de bajo mantenimiento.</span><em>Orientación inicial</em></a>
-<a class="door" href="https://akstudioroi.netlify.app/" rel="noopener noreferrer" target="_blank"><strong>Segunda casa</strong><span>Uso propio y renta ocasional: decisiones de diseño que funcionan en ambos casos.</span><em>Calculadora ROI <span class="sr-only">(abre en otra pestaña)</span></em></a>
+<a class="door" href="https://akstudioroi.netlify.app/" rel="noopener noreferrer" target="_blank"><strong>Segunda casa</strong><span>Uso propio y renta ocasional: decisiones de diseño que funcionan en ambos casos.</span><em>Calcular rentabilidad<span class="sr-only"> (abre en otra pestaña)</span></em></a>
 <a class="door" href="/estudios-preliminares"><strong>Desarrollador</strong><span>Villas boutique o varias unidades: del lote a los estudios preliminares y el anteproyecto.</span><em>Estudios preliminares</em></a>
 </div>
 </div>
 
-<div class="wrap" id="costa-rica">
+<div class="wrap regions-wrap" id="costa-rica">
 <div class="section-head section-head-split">
 <div>
-<p class="label">Guanacaste · Costa Rica</p>
-<h3 class="h2-like">Tres mercados, tres maneras de desarrollar</h3>
+<p class="label">Guías regionales</p>
+<h3 class="h2-like">Destinos para explorar: tres regiones, distintas oportunidades arquitectónicas.</h3>
 </div>
-<p>Una lectura preliminar de destinos; cada parcela requiere verificar acceso, uso de suelo, servicios, restricciones, inversión y demanda real.</p>
-</div>
-<div class="zones">
-<article class="zone"><img alt="Playa de Santa Cruz, Guanacaste" decoding="async" height="720" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/destinos-santa_cruz-960.webp" srcset="assets/opt/destinos-santa_cruz-480.webp 480w, assets/opt/destinos-santa_cruz-960.webp 960w" width="960"/><h4>Santa Cruz</h4><p>Turismo consolidado y alta actividad residencial. Oportunidades para villas distintivas y segunda residencia.</p></article>
-<article class="zone"><img alt="Playa de Carrillo, Guanacaste" decoding="async" height="720" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/destinos-carrillo-960.webp" srcset="assets/opt/destinos-carrillo-480.webp 480w, assets/opt/destinos-carrillo-960.webp 960w" width="960"/><h4>Carrillo</h4><p>Bahías y destinos de descanso; ideal para estudiar proyectos íntimos y experiencias de hospitalidad de diseño.</p></article>
-<article class="zone"><img alt="Render arquitectónico de AK Studio" decoding="async" height="720" loading="lazy" sizes="(min-width: 960px) 30vw, 100vw" src="assets/opt/destinos-liberia-960.webp" srcset="assets/opt/destinos-liberia-480.webp 480w, assets/opt/destinos-liberia-960.webp 960w" width="960"/><h4>Liberia</h4><p>Conectividad, servicios y ubicación estratégica; conveniente para evaluar productos bien situados.</p></article>
-</div>
-<p class="fine">No constituye una predicción de ocupación, plusvalía ni rentabilidad.</p>
-
-<div class="regions">
-<div class="regions-head">
-<h3>Destinos para explorar: tres regiones, distintas oportunidades arquitectónicas</h3>
 <p>Elegir bien la zona es el primer paso. El diseño y la viabilidad deben responder al terreno, al visitante esperado y al contexto local.</p>
 </div>
-<a class="region" href="/guanacaste-inversion-boutique/"><img alt="Guanacaste · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="360" loading="lazy" src="assets/opt/destinos-santa_cruz-480.webp" width="480"/><span><strong>Guanacaste</strong>Turismo de playa, conectividad y segunda residencia. Compará Santa Cruz, Carrillo y Liberia.<em>Explorar la región</em></span></a>
-<a class="region" href="/limon-inversion-boutique/"><img alt="Caribe Sur · Limón · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="360" loading="lazy" src="assets/opt/destinos-punta_uva-480.webp" width="480"/><span><strong>Caribe Sur · Limón</strong>Biodiversidad, identidad cultural y hospitalidad de baja escala. Explorá Cahuita, Cocles y Punta Uva.<em>Explorar la región</em></span></a>
-<a class="region" href="/puntarenas-inversion-boutique/"><img alt="Puntarenas · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="360" loading="lazy" src="assets/opt/destinos-parrita-480.webp" width="480"/><span><strong>Puntarenas</strong>Desde la península de Osa hasta la montaña y el Pacífico Central: Puerto Jiménez, Montes de Oro y Parrita.<em>Explorar la región</em></span></a>
-<p class="fine">Cada propuesta requiere verificar uso de suelo, disponibilidad de agua, accesos, condiciones ambientales y demanda real. No se garantizan resultados financieros.</p>
+<div class="regions">
+<a class="region region-lead" href="/guanacaste-inversion-boutique/"><img alt="Guanacaste · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="538" loading="lazy" sizes="(min-width: 960px) 50vw, 100vw" src="assets/opt/reg-guanacaste-960.webp" srcset="assets/opt/reg-guanacaste-480.webp 480w, assets/opt/reg-guanacaste-960.webp 960w" width="960"/><span class="region-copy"><em class="region-tag">Guía regional</em><strong>Guanacaste</strong><span>Turismo de playa, conectividad y segunda residencia. Compare Santa Cruz, Carrillo y Liberia.</span><span class="region-cta">Leer la guía de Guanacaste</span></span></a>
+<a class="region" href="/limon-inversion-boutique/"><img alt="Caribe Sur · Limón · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="538" loading="lazy" sizes="(min-width: 960px) 25vw, 100vw" src="assets/opt/reg-limon-960.webp" srcset="assets/opt/reg-limon-480.webp 480w, assets/opt/reg-limon-960.webp 960w" width="960"/><span class="region-copy"><em class="region-tag">Guía regional</em><strong>Caribe Sur · Limón</strong><span>Biodiversidad, identidad cultural y hospitalidad de baja escala. Explore Cahuita, Cocles y Punta Uva.</span><span class="region-cta">Leer la guía del Caribe Sur</span></span></a>
+<a class="region" href="/puntarenas-inversion-boutique/"><img alt="Puntarenas · Costa Rica — paisaje ilustrativo generado con IA" decoding="async" height="375" loading="lazy" sizes="(min-width: 960px) 25vw, 100vw" src="assets/opt/reg-puntarenas-960.webp" srcset="assets/opt/reg-puntarenas-480.webp 480w, assets/opt/reg-puntarenas-960.webp 642w" width="642"/><span class="region-copy"><em class="region-tag">Guía regional</em><strong>Puntarenas</strong><span>Desde la península de Osa hasta la montaña y el Pacífico Central: Puerto Jiménez, Montes de Oro y Parrita.</span><span class="region-cta">Leer la guía de Puntarenas</span></span></a>
 </div>
+<p class="fine">Cada propuesta requiere verificar uso de suelo, disponibilidad de agua, accesos, condiciones ambientales y demanda real. No se garantizan resultados financieros.</p>
+
+<details class="zones-box">
+<summary><span class="zones-sum-label">Guanacaste en detalle</span><span class="zones-sum-title">Tres mercados, tres maneras de desarrollar</span></summary>
+<p>Una lectura preliminar de destinos; cada parcela requiere verificar acceso, uso de suelo, servicios, restricciones, inversión y demanda real.</p>
+<div class="zones">
+<article class="zone"><img alt="Playa de Santa Cruz, Guanacaste" decoding="async" height="360" loading="lazy" src="assets/opt/zone-santa-cruz-480.webp" width="480"/><h4>Santa Cruz</h4><p>Turismo consolidado y alta actividad residencial. Oportunidades para villas distintivas y segunda residencia.</p></article>
+<article class="zone"><img alt="Playa de Carrillo, Guanacaste" decoding="async" height="360" loading="lazy" src="assets/opt/zone-carrillo-480.webp" width="480"/><h4>Carrillo</h4><p>Bahías y destinos de descanso; ideal para estudiar proyectos íntimos y experiencias de hospitalidad de diseño.</p></article>
+<article class="zone"><img alt="Paisaje de Liberia, Guanacaste" decoding="async" height="360" loading="lazy" src="assets/opt/zone-liberia-480.webp" width="480"/><h4>Liberia</h4><p>Conectividad, servicios y ubicación estratégica; conveniente para evaluar productos bien situados.</p></article>
+</div>
+<p class="fine">No constituye una predicción de ocupación, plusvalía ni rentabilidad.</p>
+<a class="text-link" href="/guanacaste-inversion-boutique/">Guía para inversionistas: dónde evaluar una villa boutique en Guanacaste</a>
+</details>
 
 <div class="land">
 <div>
@@ -208,9 +248,8 @@
 <p>Plano catastral, accesos, servicios, restricciones y mercado: empiece con la Consulta Catastral y confirme la viabilidad con un estudio preliminar del terreno.</p>
 </div>
 <div class="land-actions">
-<a class="btn btn-navy" href="https://catastro.akstudio.es/" rel="noopener noreferrer" target="_blank">Consulta catastral <span class="sr-only">(abre en otra pestaña)</span></a>
+<a class="btn btn-navy" href="https://catastro.akstudio.es/" rel="noopener noreferrer" target="_blank">Consultar un terreno<span class="sr-only"> (abre en otra pestaña)</span></a>
 <a class="btn btn-line" href="/estudios-preliminares">Estudios preliminares</a>
-<a class="text-link" href="/guanacaste-inversion-boutique/">Guía para inversionistas: dónde evaluar una villa boutique en Guanacaste</a>
 </div>
 </div>
 </div>
@@ -221,38 +260,66 @@
 <div class="section-head section-head-split">
 <div>
 <p class="label">Herramientas</p>
-<h2 id="tools-title">Herramientas gratuitas para planificar tu inversión en Costa Rica.</h2>
+<h2 id="tools-title">Herramientas gratuitas para planificar su inversión en Costa Rica.</h2>
 </div>
-<p>Explora nuestro conjunto de herramientas interactivas creadas para propietarios e inversionistas — desde estimaciones de ROI hasta simuladores hipotecarios y de catastro.</p>
+<p>Explore nuestro conjunto de herramientas interactivas creadas para propietarios e inversionistas — desde estimaciones de ROI hasta simuladores hipotecarios y de catastro.</p>
 </div>
-<div class="tool-list">
-<a class="tool" href="https://akstudio-calculadora.netlify.app" rel="noopener noreferrer" target="_blank"><strong>Calculadora Costa Rica</strong><span>Calculadora general de costos y planificación para tu proyecto.</span><em>akstudio-calculadora.netlify.app <span class="sr-only">(abre en otra pestaña)</span></em></a>
-<a class="tool" href="https://akstudioroi.netlify.app/" rel="noopener noreferrer" target="_blank"><strong>Calculadora ROL / ROI para Airbnb</strong><span>Estima el ingreso bruto y el ROI según zona, tipo de propiedad y días de renta. Base del futuro Airbnb Investment Builder.</span><em>akstudioroi.netlify.app <span class="sr-only">(abre en otra pestaña)</span></em></a>
-<a class="tool" href="https://hipotecario.akstudio.es/" rel="noopener noreferrer" target="_blank"><strong>Simulador Hipotecario</strong><span>Estima cuotas mensuales y condiciones de financiamiento para tu propiedad.</span><em>hipotecario.akstudio.es <span class="sr-only">(abre en otra pestaña)</span></em></a>
-<a class="tool" href="https://catastro.akstudio.es/" rel="noopener noreferrer" target="_blank"><strong>Consulta Catastral</strong><span>Consulta información de registro de propiedades y terrenos en Costa Rica.</span><em>catastro.akstudio.es <span class="sr-only">(abre en otra pestaña)</span></em></a>
-</div>
+<ul class="tool-grid">
+<li class="tool">
+<svg aria-hidden="true" class="tool-icon" viewBox="0 0 48 48"><rect height="34" rx="2" width="26" x="11" y="7"/><path d="M16 13h16v6H16zM16 25h4M22 25h4M28 25h4M16 31h4M22 31h4M28 31h4"/></svg>
+<h3>Calculadora Costa Rica</h3>
+<p>Calculadora general de costos y planificación para su proyecto.</p>
+<a class="btn btn-navy" href="https://akstudio-calculadora.netlify.app" rel="noopener noreferrer" target="_blank">Estimar costos<span class="sr-only"> con la Calculadora Costa Rica (abre en otra pestaña)</span></a>
+<small>akstudio-calculadora.netlify.app</small>
+</li>
+<li class="tool">
+<svg aria-hidden="true" class="tool-icon" viewBox="0 0 48 48"><path d="M8 38h32M12 38V24l10-8 10 8v14M18 38v-8h8v8"/><path d="M30 13l5-5m0 0h-4m4 0v4"/></svg>
+<h3>Calculadora de rentabilidad Airbnb (ROI)</h3>
+<p>Estime el ingreso bruto y el ROI según zona, tipo de propiedad y días de renta.</p>
+<a class="btn btn-navy" href="https://akstudioroi.netlify.app/" rel="noopener noreferrer" target="_blank">Calcular rentabilidad<span class="sr-only"> con la calculadora Airbnb (abre en otra pestaña)</span></a>
+<small>akstudioroi.netlify.app</small>
+</li>
+<li class="tool">
+<svg aria-hidden="true" class="tool-icon" viewBox="0 0 48 48"><path d="M8 20l16-12 16 12M12 18v20h24V18"/><circle cx="24" cy="28" r="5"/><path d="M24 25v6M22 27h4"/></svg>
+<h3>Simulador Hipotecario</h3>
+<p>Estime cuotas mensuales y condiciones de financiamiento para su propiedad.</p>
+<a class="btn btn-navy" href="https://hipotecario.akstudio.es/" rel="noopener noreferrer" target="_blank">Simular financiamiento<span class="sr-only"> con el Simulador Hipotecario (abre en otra pestaña)</span></a>
+<small>hipotecario.akstudio.es</small>
+</li>
+<li class="tool">
+<svg aria-hidden="true" class="tool-icon" viewBox="0 0 48 48"><path d="M8 12l10-4 12 4 10-4v28l-10 4-12-4-10 4z"/><path d="M18 8v28M30 12v28"/><path d="M21 22l4 3 5-6"/></svg>
+<h3>Consulta Catastral</h3>
+<p>Consulte información de registro de propiedades y terrenos en Costa Rica.</p>
+<a class="btn btn-navy" href="https://catastro.akstudio.es/" rel="noopener noreferrer" target="_blank">Consultar un plano<span class="sr-only"> en la Consulta Catastral (abre en otra pestaña)</span></a>
+<small>catastro.akstudio.es</small>
+</li>
+</ul>
 </div>
 </section>
 
-<section aria-labelledby="process-title" class="band band-dark process" id="process">
+<section aria-labelledby="process-title" class="band band-navy process" id="process">
 <div class="wrap">
 <div class="section-head">
 <p class="label label-on-dark">Nuestro proceso</p>
 <h2 id="process-title">Un camino claro, desde la primera consulta hasta la construcción.</h2>
 <p>Adaptamos la consultoría, el diseño y el acompañamiento a las necesidades de su proyecto en Costa Rica.</p>
 </div>
+<h3 class="phase">A · Consultoría y diseño</h3>
 <ol class="steps">
-<li class="step-phase" aria-hidden="true">A · Consultoría y diseño</li>
-<li><a href="/orientacion"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-0-480.webp" width="480"/><span class="step-n">01</span><strong>Orientación inicial gratuita</strong><span>Aclare los primeros pasos, documentos e inversión.</span></a></li>
-<li><a href="/estudios-preliminares"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-1-480.webp" width="480"/><span class="step-n">02</span><strong>Estudios preliminares</strong><span>Comprenda las condiciones y posibilidades del terreno.</span></a></li>
-<li><a href="/anteproyecto"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-2-480.webp" width="480"/><span class="step-n">03</span><strong>Anteproyecto arquitectónico</strong><span>Transforme sus necesidades en una propuesta espacial.</span></a></li>
-<li><a href="/planos-constructivos"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-3-480.webp" width="480"/><span class="step-n">04</span><strong>Planos constructivos y especificaciones técnicas</strong><span>Documentación técnica para tramitar y construir.</span></a></li>
-<li class="step-phase" aria-hidden="true">B · Preparación de obra</li>
-<li><a href="/presupuesto"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-4-480.webp" width="480"/><span class="step-n">05</span><strong>Presupuesto detallado</strong><span>Conozca cómo se distribuye la inversión.</span></a></li>
-<li><a href="/programacion"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-4-480.webp" width="480"/><span class="step-n">06</span><strong>Cronograma y programación de obra</strong><span>Organice actividades, recursos y tiempos.</span></a></li>
-<li class="step-phase" aria-hidden="true">Dos opciones para acompañar su construcción</li>
-<li><a href="/direccion-obra"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-5-480.webp" width="480"/><span class="step-n">07</span><strong>Dirección de obra</strong><span>Responsabilidad técnica y seguimiento profesional.</span></a></li>
-<li><a href="/administracion"><img alt="" decoding="async" height="320" loading="lazy" src="assets/opt/process-5-480.webp" width="480"/><span class="step-n">08</span><strong>Administración de obra</strong><span>Gestión técnica, compras y control de recursos.</span></a></li>
+<li><a href="/orientacion"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-01-720.webp" width="720"/><span class="step-n">01</span><strong>Orientación inicial gratuita</strong><span>Aclare los primeros pasos, documentos e inversión.</span></a></li>
+<li><a href="/estudios-preliminares"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-02-720.webp" width="720"/><span class="step-n">02</span><strong>Estudios preliminares</strong><span>Comprenda las condiciones y posibilidades del terreno.</span></a></li>
+<li><a href="/anteproyecto"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-03-720.webp" width="720"/><span class="step-n">03</span><strong>Anteproyecto arquitectónico</strong><span>Transforme sus necesidades en una propuesta espacial.</span></a></li>
+<li><a href="/planos-constructivos"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-04-720.webp" width="720"/><span class="step-n">04</span><strong>Planos constructivos y especificaciones técnicas</strong><span>Documentación técnica para tramitar y construir.</span></a></li>
+</ol>
+<h3 class="phase">B · Preparación de obra</h3>
+<ol class="steps" start="5">
+<li><a href="/presupuesto"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-05-720.webp" width="720"/><span class="step-n">05</span><strong>Presupuesto detallado</strong><span>Conozca cómo se distribuye la inversión.</span></a></li>
+<li><a href="/programacion"><img alt="" decoding="async" height="461" loading="lazy" src="assets/opt/step-06-720.webp" width="691"/><span class="step-n">06</span><strong>Cronograma y programación de obra</strong><span>Organice actividades, recursos y tiempos.</span></a></li>
+</ol>
+<h3 class="phase">C · Dos opciones para acompañar su construcción</h3>
+<ol class="steps" start="7">
+<li><a href="/direccion-obra"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-07-720.webp" width="720"/><span class="step-n">07</span><strong>Dirección de obra</strong><span>Responsabilidad técnica y seguimiento profesional.</span></a></li>
+<li><a href="/administracion"><img alt="" decoding="async" height="480" loading="lazy" src="assets/opt/step-08-720.webp" width="720"/><span class="step-n">08</span><strong>Administración de obra</strong><span>Gestión técnica, compras y control de recursos.</span></a></li>
 </ol>
 <a class="btn btn-line-light" href="/honorarios-costos">Ver honorarios, permisos y costos institucionales</a>
 </div>
@@ -263,35 +330,71 @@
 <div class="section-head section-head-split">
 <div>
 <p class="label">En el sitio y en movimiento</p>
-<h2 id="videos-title">Mira nuestros conceptos tropicales cobrar vida en video.</h2>
+<h2 id="videos-title">Vea nuestros conceptos tropicales cobrar vida en video.</h2>
 </div>
-<p>Renders y recorridos de concepto. Los videos se cargan solo cuando usted los reproduce.</p>
+<p>Renders y recorridos de concepto. Cada video se carga solo cuando usted lo reproduce.</p>
 </div>
-<div class="reel-grid">
-<figure class="reel reel-tall"><button class="reel-play" data-video="assets/reels/airbnb-playa-costa-rica.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reels-airbnb-playa-costa-rica-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Airbnb de playa en Costa Rica</span></button><figcaption>Airbnb de playa en Costa Rica</figcaption></figure>
-<figure class="reel reel-tall"><button class="reel-play" data-video="assets/reels/reel-piscina.mp4" type="button"><img alt="" decoding="async" height="854" loading="lazy" src="assets/opt/reels-reel-piscina-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Concepto de piscina y jardín tropical</span></button><figcaption>Concepto de piscina y jardín tropical</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-cinematica.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reels-reel-cinematica-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Render cinemático de exterior</span></button><figcaption>Render cinemático de exterior</figcaption><img alt="Vista adicional del mismo proyecto residencial moderno" class="reel-still" decoding="async" height="272" loading="lazy" src="assets/opt/reels-render-cinematico-segunda-vista-480.webp" width="480"/></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-fachada-lluvia.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reels-reel-fachada-lluvia-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Fachada moderna al anochecer</span></button><figcaption>Fachada moderna al anochecer</figcaption><img alt="Cocina y sala de la residencia moderna" class="reel-still" decoding="async" height="270" loading="lazy" src="assets/opt/reels-modern-facade-interior-480.webp" width="480"/></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-garage.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reels-reel-garage-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Casa moderna en la montaña</span></button><figcaption>Casa moderna en la montaña</figcaption><img alt="Casa moderna de montaña en Costa Rica" class="reel-still" decoding="async" height="271" loading="lazy" src="assets/opt/reels-mountain-home-photo-480.webp" width="480"/></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/condominio-moderno.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reels-condominio-moderno-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Condominio moderno</span></button><figcaption>Condominio moderno</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/villa-tropical-costa-rica.mp4" type="button"><img alt="" decoding="async" height="360" loading="lazy" src="assets/opt/reels-villa-tropical-costa-rica-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Villa tropical en Costa Rica</span></button><figcaption>Villa tropical en Costa Rica</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/residencia-moderna-ciudad.mp4" type="button"><img alt="" decoding="async" height="360" loading="lazy" src="assets/opt/reels-residencia-moderna-ciudad-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Residencia moderna en la ciudad</span></button><figcaption>Residencia moderna en la ciudad</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/hotel-boutique-contemporaneo.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reels-hotel-boutique-contemporaneo-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Hotel boutique contemporáneo</span></button><figcaption>Hotel boutique contemporáneo</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/casa-montana-ani09.mp4" type="button"><img alt="" decoding="async" height="271" loading="lazy" src="assets/opt/reels-casa-montana-ani09-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Casa moderna en la montaña</span></button><figcaption>Casa moderna en la montaña</figcaption></figure>
-<figure class="reel"><button class="reel-play" data-video="assets/reels/casa-campo-boutique.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reels-casa-campo-boutique-poster-480.webp" width="480"/><span class="reel-icon" aria-hidden="true"></span><span class="sr-only">Reproducir video: Casa de campo boutique en Costa Rica</span></button><figcaption>Casa de campo boutique en Costa Rica</figcaption></figure>
+<div class="reel-grid" id="reel-grid">
+<figure class="reel reel-wide"><button class="reel-play" data-video="assets/reels/airbnb-playa-costa-rica.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reel-airbnb-playa-costa-rica-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Airbnb de playa en Costa Rica</span></button><figcaption>Airbnb de playa en Costa Rica</figcaption></figure>
+<figure class="reel reel-tall"><button class="reel-play" data-video="assets/reels/reel-piscina.mp4" type="button"><img alt="" decoding="async" height="854" loading="lazy" src="assets/opt/reel-reel-piscina-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Concepto de piscina y jardín tropical</span></button><figcaption>Concepto de piscina y jardín tropical</figcaption></figure>
+<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-cinematica.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reel-reel-cinematica-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Render cinemático de exterior</span></button><figcaption>Render cinemático de exterior</figcaption><img alt="Vista adicional del mismo proyecto residencial moderno" class="reel-still" decoding="async" height="272" loading="lazy" src="assets/opt/reel-render-cinematico-segunda-vista-480.webp" width="480"/></figure>
+<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-fachada-lluvia.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reel-reel-fachada-lluvia-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Fachada moderna al anochecer</span></button><figcaption>Fachada moderna al anochecer</figcaption><img alt="Cocina y sala de la residencia moderna" class="reel-still" decoding="async" height="270" loading="lazy" src="assets/opt/reel-modern-facade-interior-480.webp" width="480"/></figure>
+<figure class="reel"><button class="reel-play" data-video="assets/reels/reel-garage.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reel-reel-garage-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Casa moderna en la montaña</span></button><figcaption>Casa moderna en la montaña</figcaption><img alt="Casa moderna de montaña en Costa Rica" class="reel-still" decoding="async" height="271" loading="lazy" src="assets/opt/reel-mountain-home-photo-480.webp" width="480"/></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/condominio-moderno.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reel-condominio-moderno-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Condominio moderno</span></button><figcaption>Condominio moderno</figcaption></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/villa-tropical-costa-rica.mp4" type="button"><img alt="" decoding="async" height="360" loading="lazy" src="assets/opt/reel-villa-tropical-costa-rica-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Villa tropical en Costa Rica</span></button><figcaption>Villa tropical en Costa Rica</figcaption></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/residencia-moderna-ciudad.mp4" type="button"><img alt="" decoding="async" height="360" loading="lazy" src="assets/opt/reel-residencia-moderna-ciudad-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Residencia moderna en la ciudad</span></button><figcaption>Residencia moderna en la ciudad</figcaption></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/hotel-boutique-contemporaneo.mp4" type="button"><img alt="" decoding="async" height="270" loading="lazy" src="assets/opt/reel-hotel-boutique-contemporaneo-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Hotel boutique contemporáneo</span></button><figcaption>Hotel boutique contemporáneo</figcaption></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/casa-montana-ani09.mp4" type="button"><img alt="" decoding="async" height="271" loading="lazy" src="assets/opt/reel-casa-montana-ani09-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Casa moderna en la montaña</span></button><figcaption>Casa moderna en la montaña</figcaption></figure>
+<figure class="reel reel-more"><button class="reel-play" data-video="assets/reels/casa-campo-boutique.mp4" type="button"><img alt="" decoding="async" height="206" loading="lazy" src="assets/opt/reel-casa-campo-boutique-480.webp" width="480"/><span aria-hidden="true" class="reel-icon"></span><span class="sr-only">Reproducir video: Casa de campo boutique en Costa Rica</span></button><figcaption>Casa de campo boutique en Costa Rica</figcaption></figure>
 </div>
-<p class="reels-more">Sigue más contenido detrás de cámaras en nuestro TikTok. <a class="text-link" href="https://www.tiktok.com/@www.akstudio.es?lang=en" rel="noopener noreferrer" target="_blank">Visita TikTok <span class="sr-only">(abre en otra pestaña)</span></a></p>
+<div class="reels-foot">
+<button aria-controls="reel-grid" aria-expanded="true" class="btn btn-line reels-toggle" hidden="" type="button">Ver los 11 videos</button>
+<p>Siga más contenido detrás de cámaras en nuestro TikTok. <a class="text-link" href="https://www.tiktok.com/@www.akstudio.es?lang=en" rel="noopener noreferrer" target="_blank">Visite TikTok<span class="sr-only"> (abre en otra pestaña)</span></a></p>
+</div>
 </div>
 </section>
 
-<section aria-labelledby="partners-title" class="band band-stone partners" id="partners">
+<section aria-labelledby="team-title" class="band band-stone team" id="equipo">
+<div class="wrap team-grid">
+<div>
+<p class="label">Equipo y respaldo profesional</p>
+<h2 id="team-title">Arquitectos responsables de cada decisión, del concepto a la obra.</h2>
+<p>AK Studio Arquitectos es dirigido por sus dos cofundadores. La dirección de arquitectura está a cargo del Arq. Leonardo Sánchez, inscrito en el Colegio Federado de Ingenieros y de Arquitectos de Costa Rica (CFIA).</p>
+<ul class="facts">
+<li><strong>CFIA A-26072</strong><span>Registro profesional del Arq. Leonardo Sánchez</span></li>
+<li><strong>ES · EN · RU</strong><span>Atención en español, inglés y ruso</span></li>
+<li><strong>8 etapas</strong><span>Proceso documentado, de la orientación a la obra</span></li>
+</ul>
+</div>
+<div class="founders">
+<article class="founder">
+<span aria-hidden="true" class="monogram">LS</span>
+<h3>Leonardo Sánchez</h3>
+<p class="founder-cred">Arquitecto · CFIA: A-26072</p>
+<p>Co-fundador / Director de Arquitectura y Proyectos</p>
+<p>Teléfono / WhatsApp: +506 6228-1550</p>
+<a class="text-link" href="https://wa.me/50662281550?text=Hola%20AK%20Studio%2C%20quiero%20conversar%20sobre%20un%20proyecto%20en%20Costa%20Rica.%20%5BAK-HOME%5D" rel="noopener noreferrer" target="_blank">WhatsApp Leonardo<span class="sr-only"> (abre en otra pestaña)</span></a>
+</article>
+<article class="founder">
+<span aria-hidden="true" class="monogram">GS</span>
+<h3>German Sánchez</h3>
+<p class="founder-cred">Diseño y desarrollo creativo</p>
+<p>Co-fundador / Director de Diseño y Desarrollo Creativo</p>
+<p>Teléfono / WhatsApp: +506 6050-0542</p>
+<a class="text-link" href="https://wa.me/50660500542?text=Hola%20AK%20Studio%2C%20quiero%20conversar%20sobre%20un%20proyecto%20en%20Costa%20Rica.%20%5BAK-HOME%5D" rel="noopener noreferrer" target="_blank">WhatsApp German<span class="sr-only"> (abre en otra pestaña)</span></a>
+</article>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="partners-title" class="band band-light partners" id="partners">
 <div class="wrap partners-grid">
 <div>
-<p class="label">AK Studio Partners</p>
+<p class="label">AK Studio Partners · iniciativa en desarrollo</p>
 <h2 id="partners-title">Para quienes nos refieren clientes, terrenos o proyectos.</h2>
 </div>
 <div>
-<p>Un programa para agencias inmobiliarias, propietarios de tierra, entidades financieras y administradores de propiedades que quieren sumar diseño arquitectónico y análisis de viabilidad a sus clientes. El programa está en preparación: escríbanos y conversamos.</p>
+<p>Estamos preparando un programa para agencias inmobiliarias, propietarios de tierra, entidades financieras y administradores de propiedades que quieren sumar diseño arquitectónico y análisis de viabilidad a sus clientes. Si le interesa participar, escríbanos y conversamos.</p>
 <a class="btn btn-navy" href="mailto:info@akstudio.es?subject=AK%20Studio%20Partners">Conversar sobre el programa</a>
 </div>
 </div>
@@ -320,38 +423,28 @@
 <div class="wrap contact-grid">
 <div class="contact-copy">
 <p class="label label-on-dark">Contacto</p>
-<h2 id="contact-title">Inicia tu Proyecto en Costa Rica</h2>
-<p>Cuéntanos tu visión. Ya sea que estés planeando una residencia privada, una villa boutique o una propiedad de inversión para Airbnb, AK Studio puede ayudarte a convertir el concepto en un proyecto arquitectónico listo para construir.</p>
-<div class="founders">
-<article>
-<h3>Leonardo Sánchez <span>CFIA: A-26072</span></h3>
-<p>Co-fundador / Director de Arquitectura y Proyectos</p>
-<p>Teléfono / WhatsApp: +506 6228-1550</p>
-<a class="text-link text-link-light" href="https://wa.me/50662281550?text=Hola%20AK%20Studio%2C%20quiero%20conversar%20sobre%20un%20proyecto%20en%20Costa%20Rica.%20%5BAK-HOME%5D" rel="noopener noreferrer" target="_blank">WhatsApp Leonardo <span class="sr-only">(abre en otra pestaña)</span></a>
-</article>
-<article>
-<h3>German Sánchez</h3>
-<p>Co-fundador / Director de Diseño y Desarrollo Creativo</p>
-<p>Teléfono / WhatsApp: +506 6050-0542</p>
-<a class="text-link text-link-light" href="https://wa.me/50660500542?text=Hola%20AK%20Studio%2C%20quiero%20conversar%20sobre%20un%20proyecto%20en%20Costa%20Rica.%20%5BAK-HOME%5D" rel="noopener noreferrer" target="_blank">WhatsApp German <span class="sr-only">(abre en otra pestaña)</span></a>
-</article>
-</div>
-<p class="contact-mail">Correo: <a class="text-link text-link-light" href="mailto:info@akstudio.es">info@akstudio.es</a></p>
+<h2 id="contact-title">Inicie su proyecto en Costa Rica</h2>
+<p>Cuéntenos su visión. Ya sea que planee una residencia privada, una villa boutique o una propiedad de inversión para Airbnb, AK Studio puede ayudarle a convertir el concepto en un proyecto arquitectónico listo para construir.</p>
+<ul class="contact-ways">
+<li><span>Correo</span><a class="text-link text-link-light" href="mailto:info@akstudio.es">info@akstudio.es</a></li>
+<li><span>WhatsApp</span><a class="text-link text-link-light" href="https://wa.me/50662281550?text=Hola%20AK%20Studio%2C%20quiero%20conversar%20sobre%20un%20proyecto%20en%20Costa%20Rica.%20%5BAK-HOME%5D" rel="noopener noreferrer" target="_blank">+506 6228-1550<span class="sr-only"> (abre en otra pestaña)</span></a></li>
+<li><span>Orientación</span><a class="text-link text-link-light" href="/orientacion">Agendar orientación inicial gratuita</a></li>
+</ul>
 </div>
 <form class="contact-form" data-netlify="true" method="POST" name="akstudio-contact" netlify-honeypot="bot-field">
 <input name="form-name" type="hidden" value="akstudio-contact"/>
 <p class="hidden-field">
-<label>No completes esto si eres humano:<input name="bot-field"/></label>
+<label>No complete este campo:<input name="bot-field"/></label>
 </p>
-<label for="full-name">Nombre Completo</label>
+<label for="full-name">Nombre completo</label>
 <input autocomplete="name" id="full-name" name="full-name" required="" type="text"/>
-<label for="email-address">Correo Electrónico</label>
+<label for="email-address">Correo electrónico</label>
 <input autocomplete="email" id="email-address" name="email-address" required="" type="email"/>
 <label for="phone-whatsapp">Teléfono / WhatsApp</label>
 <input autocomplete="tel" id="phone-whatsapp" name="phone-whatsapp" type="tel"/>
-<label for="project-type">Tipo de Proyecto</label>
+<label for="project-type">Tipo de proyecto</label>
 <select id="project-type" name="project-type" required="">
-<option value="">Selecciona el tipo de proyecto</option>
+<option value="">Seleccione el tipo de proyecto</option>
 <option>Residencia Privada</option>
 <option>Villa Boutique</option>
 <option>Airbnb / Propiedad de Inversión</option>
@@ -361,8 +454,8 @@
 <label for="message">Mensaje</label>
 <textarea id="message" name="message" required="" rows="5"></textarea>
 <label class="consent"><input name="privacy-acknowledged" required="required" type="checkbox" value="yes"/><span>He leído el <a href="/privacidad">aviso de privacidad</a></span></label>
-<button class="btn btn-gold" type="submit">Enviar Consulta de Proyecto</button>
-<p class="fine">¿Prefieres contacto directo? Escríbenos a <a href="mailto:info@akstudio.es">info@akstudio.es</a> o mándanos un WhatsApp.</p>
+<button class="btn btn-gold" type="submit">Enviar consulta de proyecto</button>
+<p class="fine">¿Prefiere contacto directo? Escríbanos a <a href="mailto:info@akstudio.es">info@akstudio.es</a> o envíenos un WhatsApp.</p>
 </form>
 </div>
 </section>
