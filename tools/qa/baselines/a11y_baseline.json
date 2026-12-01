@@ -1768,5 +1768,35 @@
    "small_target": 6,
    "low_contrast_text": 0
   }
+ },
+ "/guanacaste-inversion-boutique": {
+  "mobile": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 4,
+   "low_contrast_text": 14
+  },
+  "desktop": {
+   "html_lang_missing": 0,
+   "img_missing_alt": 0,
+   "input_no_label": 0,
+   "control_no_name": 0,
+   "duplicate_id": 0,
+   "heading_skip": 0,
+   "h1_count_not_1": 0,
+   "no_main_landmark": 0,
+   "zoom_blocked": 0,
+   "positive_tabindex": 0,
+   "small_target": 6,
+   "low_contrast_text": 14
+  }
  }
 }

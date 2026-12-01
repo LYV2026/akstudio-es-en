@@ -15,9 +15,15 @@ Baselines (tools/qa/baselines/): seo_snapshot.json (per-route fields) and seo_kn
 snapshot change; resolved issues are reported. Intentional changes: re-run with --update and
 commit the new baselines in the same change, with the reason in the commit message.
 
-Usage: python3 -I tools/qa/seo_i18n_check.py http://127.0.0.1:8899 [--update]
+Routes come from tools/qa/discover_routes.py (site HTML files + sitemap + historical reference), so
+new pages are checked automatically: they must satisfy every invariant, and are reported as new
+routes (not failures) until the baseline is updated. Removed or changed routes fail.
+
+Usage: python3 -I tools/qa/seo_i18n_check.py http://127.0.0.1:8899 [--site site] [--update]
 """
 import json, re, sys, urllib.request, urllib.error
+sys.path.insert(0, __import__('os').path.dirname(__file__))
+from discover_routes import discover  # noqa: E402
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -104,8 +110,8 @@ def expected_lang(path):
 
 def main():
     base = sys.argv[1]; update = '--update' in sys.argv
-    routes = [l.split('\t')[1] for l in (REPO / 'tools/baseline/live_reference.tsv').read_text().splitlines()
-              if l.startswith('P\t') and l.split('\t')[1] not in ('/robots.txt', '/sitemap.xml')]
+    site = Path(sys.argv[sys.argv.index('--site') + 1]) if '--site' in sys.argv else REPO / 'site'
+    routes = [r['path'] for r in discover(site)]
     issues = set()
 
     st, _, robots = get(base, '/robots.txt')
@@ -181,14 +187,18 @@ def main():
 
     old_snap = json.loads(f_snap.read_text()); known = set(json.loads(f_iss.read_text()))
     new_issues = sorted(issues - known); resolved = sorted(known - issues)
-    changed = []
+    changed = []; added = sorted(set(snap) - set(old_snap))
     for p in sorted(set(snap) | set(old_snap)):
         a, b = old_snap.get(p), snap.get(p)
+        if a is None:
+            continue
         if a != b:
             keys = sorted(k for k in set(a or {}) | set(b or {}) if (a or {}).get(k) != (b or {}).get(k))
             changed.append(f'{p}: {", ".join(keys) if a and b else ("added" if b else "removed")}')
     print(f'SEO/i18n: {len(snap)} routes, {len(sitemap_paths)} sitemap URLs, {len(issues)} issues '
-          f'({len(known & issues)} known, {len(new_issues)} NEW, {len(resolved)} resolved), {len(changed)} snapshot changes')
+          f'({len(known & issues)} known, {len(new_issues)} NEW, {len(resolved)} resolved), {len(changed)} snapshot changes, '
+          f'{len(added)} new routes')
+    for p in added: print('  new route (invariants checked; add to baseline with --update)', p)
     for i in new_issues: print('  NEW ISSUE', i)
     for i in resolved: print('  resolved (update baseline)', i)
     for c in changed: print('  CHANGED', c)

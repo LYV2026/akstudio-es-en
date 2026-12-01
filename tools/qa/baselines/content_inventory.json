@@ -1,0 +1,1347 @@
+{
+ "articles": {
+  "/cfia-honorarios-arquitectonicos-costa-rica": {
+   "jsonld_article": true,
+   "lang": "es",
+   "linked_from_blog_list": [
+    "en",
+    "es",
+    "ru"
+   ]
+  },
+  "/comprar-lote-playa-airbnb-costa-rica": {
+   "jsonld_article": true,
+   "lang": "es",
+   "linked_from_blog_list": [
+    "en",
+    "es",
+    "ru"
+   ]
+  },
+  "/en/guanacaste-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "en",
+   "linked_from_blog_list": [
+    "en"
+   ]
+  },
+  "/en/limon-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "en",
+   "linked_from_blog_list": [
+    "en"
+   ]
+  },
+  "/en/puntarenas-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "en",
+   "linked_from_blog_list": [
+    "en"
+   ]
+  },
+  "/guanacaste-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "es",
+   "linked_from_blog_list": [
+    "es"
+   ]
+  },
+  "/limon-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "es",
+   "linked_from_blog_list": [
+    "es"
+   ]
+  },
+  "/puntarenas-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "es",
+   "linked_from_blog_list": [
+    "es"
+   ]
+  },
+  "/ru/guanacaste-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "ru",
+   "linked_from_blog_list": [
+    "ru"
+   ]
+  },
+  "/ru/limon-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "ru",
+   "linked_from_blog_list": [
+    "ru"
+   ]
+  },
+  "/ru/puntarenas-inversion-boutique/": {
+   "jsonld_article": false,
+   "lang": "ru",
+   "linked_from_blog_list": [
+    "ru"
+   ]
+  }
+ },
+ "files": {
+  "404.html": "html",
+  "_redirects": "other",
+  "administracion.html": "html",
+  "anteproyecto.html": "html",
+  "assets/akstudio-investment-interior.webp": "media",
+  "assets/akstudio-investment-residence-clean.webp": "media",
+  "assets/akstudio-investment-residence.webp": "media",
+  "assets/akstudio-logo-transparent.png": "media",
+  "assets/akstudio-splash.jpg": "media",
+  "assets/blog-project-guide.webp": "media",
+  "assets/blog-villa-bg.webp": "media",
+  "assets/caribe-investment-reference.webp": "media",
+  "assets/contact-bg.jpg": "media",
+  "assets/costa-rica-bg.jpg": "media",
+  "assets/destinos/cahuita.webp": "media",
+  "assets/destinos/carrillo.webp": "media",
+  "assets/destinos/cocles.webp": "media",
+  "assets/destinos/liberia.webp": "media",
+  "assets/destinos/montes_de_oro.webp": "media",
+  "assets/destinos/parrita.webp": "media",
+  "assets/destinos/puerto_jimenez.webp": "media",
+  "assets/destinos/punta_uva.webp": "media",
+  "assets/destinos/santa_cruz.webp": "media",
+  "assets/guanacaste-carrillo-beach.webp": "media",
+  "assets/guanacaste-investment-reference.webp": "media",
+  "assets/guanacaste-santacruz-beach.webp": "media",
+  "assets/hero-bg.jpg": "media",
+  "assets/hero-loft-poster.jpg": "media",
+  "assets/hero-loft-video.mp4": "media",
+  "assets/investment-ak-residence-clean.webp": "media",
+  "assets/investment-ak-residence.webp": "media",
+  "assets/process-0.webp": "media",
+  "assets/process-1.webp": "media",
+  "assets/process-2.webp": "media",
+  "assets/process-3.webp": "media",
+  "assets/process-4.webp": "media",
+  "assets/process-5.webp": "media",
+  "assets/process-bg.jpg": "media",
+  "assets/process-pages.css": "css",
+  "assets/projects-bg-bar1.webp": "media",
+  "assets/projects/proyecto-01.webp": "media",
+  "assets/projects/proyecto-02.webp": "media",
+  "assets/projects/proyecto-03.webp": "media",
+  "assets/projects/proyecto-04.webp": "media",
+  "assets/projects/proyecto-05-villas-vacacionales.webp": "media",
+  "assets/projects/proyecto-06.webp": "media",
+  "assets/projects/proyecto-07.webp": "media",
+  "assets/projects/proyecto-08.webp": "media",
+  "assets/projects/proyecto-09-boutique.webp": "media",
+  "assets/reels/airbnb-playa-costa-rica-poster.jpg": "media",
+  "assets/reels/airbnb-playa-costa-rica.mp4": "media",
+  "assets/reels/casa-campo-boutique-poster.jpg": "media",
+  "assets/reels/casa-campo-boutique.mp4": "media",
+  "assets/reels/casa-montana-ani09-poster.jpg": "media",
+  "assets/reels/casa-montana-ani09.mp4": "media",
+  "assets/reels/condominio-moderno-poster.jpg": "media",
+  "assets/reels/condominio-moderno.mp4": "media",
+  "assets/reels/hotel-boutique-contemporaneo-poster.jpg": "media",
+  "assets/reels/hotel-boutique-contemporaneo.mp4": "media",
+  "assets/reels/modern-facade-interior.webp": "media",
+  "assets/reels/mountain-home-photo.webp": "media",
+  "assets/reels/reel-cinematica-poster.jpg": "media",
+  "assets/reels/reel-cinematica.mp4": "media",
+  "assets/reels/reel-fachada-lluvia-poster.jpg": "media",
+  "assets/reels/reel-fachada-lluvia.mp4": "media",
+  "assets/reels/reel-garage-poster.jpg": "media",
+  "assets/reels/reel-garage.mp4": "media",
+  "assets/reels/reel-piscina-poster.jpg": "media",
+  "assets/reels/reel-piscina.mp4": "media",
+  "assets/reels/render-cinematico-segunda-vista.webp": "media",
+  "assets/reels/residencia-moderna-ciudad-poster.jpg": "media",
+  "assets/reels/residencia-moderna-ciudad.mp4": "media",
+  "assets/reels/villa-tropical-costa-rica-poster.jpg": "media",
+  "assets/reels/villa-tropical-costa-rica.mp4": "media",
+  "assets/regional/caribe-cahuita.webp": "media",
+  "assets/regional/hero-guanacaste-villa-nocturna.webp": "media",
+  "assets/regional/hero-limon-villa-tropical.webp": "media",
+  "assets/regional/hero-puntarenas-villa-mar.webp": "media",
+  "assets/regional/pacifico-sur-uvita.webp": "media",
+  "assets/regional/villa-nocturna-ak.webp": "media",
+  "assets/services-bg.jpg": "media",
+  "blog-list.html": "html",
+  "cfia-honorarios-arquitectonicos-costa-rica.html": "html",
+  "comprar-lote-playa-airbnb-costa-rica.html": "html",
+  "contacto.html": "html",
+  "direccion-obra.html": "html",
+  "en/administracion.html": "html",
+  "en/anteproyecto.html": "html",
+  "en/blog-list.html": "html",
+  "en/contacto.html": "html",
+  "en/direccion-obra.html": "html",
+  "en/estudios-preliminares.html": "html",
+  "en/guanacaste-inversion-boutique/index.html": "html",
+  "en/honorarios-costos.html": "html",
+  "en/index.html": "html",
+  "en/limon-inversion-boutique/index.html": "html",
+  "en/orientacion.html": "html",
+  "en/planos-constructivos.html": "html",
+  "en/presupuesto.html": "html",
+  "en/programacion.html": "html",
+  "en/puntarenas-inversion-boutique/index.html": "html",
+  "estudios-preliminares.html": "html",
+  "gracias.html": "html",
+  "guanacaste-inversion-boutique.html": "html",
+  "guanacaste-inversion-boutique/index.html": "html",
+  "honorarios-costos.html": "html",
+  "index.html": "html",
+  "investment-blog.js": "js",
+  "investment.css": "css",
+  "investment.js": "js",
+  "investor-article.css": "css",
+  "investor-blog-links.js": "js",
+  "limon-inversion-boutique/index.html": "html",
+  "orientacion.html": "html",
+  "planos-constructivos.html": "html",
+  "presupuesto.html": "html",
+  "privacidad.html": "html",
+  "programacion.html": "html",
+  "puntarenas-inversion-boutique/index.html": "html",
+  "regional-strengths-v16.css": "css",
+  "regional-v12.css": "css",
+  "robots.txt": "txt",
+  "ru/administracion.html": "html",
+  "ru/anteproyecto.html": "html",
+  "ru/blog-list.html": "html",
+  "ru/contacto.html": "html",
+  "ru/direccion-obra.html": "html",
+  "ru/estudios-preliminares.html": "html",
+  "ru/guanacaste-inversion-boutique/index.html": "html",
+  "ru/honorarios-costos.html": "html",
+  "ru/index.html": "html",
+  "ru/limon-inversion-boutique/index.html": "html",
+  "ru/orientacion.html": "html",
+  "ru/planos-constructivos.html": "html",
+  "ru/presupuesto.html": "html",
+  "ru/programacion.html": "html",
+  "ru/puntarenas-inversion-boutique/index.html": "html",
+  "script.js": "js",
+  "sitemap.xml": "xml",
+  "style.css": "css",
+  "translations.js": "js"
+ },
+ "forms": {
+  "/:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ],
+  "/contacto:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ],
+  "/en/:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ],
+  "/en/contacto:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ],
+  "/ru/:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ],
+  "/ru/contacto:akstudio-contact": [
+   "form-name",
+   "bot-field",
+   "full-name",
+   "email-address",
+   "phone-whatsapp",
+   "project-type",
+   "message",
+   "privacy-acknowledged"
+  ]
+ },
+ "links": [
+  "https://centrodeayuda.cfia.or.cr/hc/es/articles/115002597233--Cu%C3%A1les-son-las-responsabilidades-del-profesional-a-cargo-de-la-Direcci%C3%B3n-de-Obra",
+  "https://centrodeayuda.cfia.or.cr/hc/es/articles/1500007727662--Qu%C3%A9-son-los-estudios-preliminares",
+  "https://centrodeayuda.cfia.or.cr/hc/es/articles/1500010742401-Presupuesto-Detallado",
+  "https://centrodeayuda.cfia.or.cr/hc/es/articles/1500010748181-Servicio-de-Programaci%C3%B3n-de-Obra",
+  "https://centrodeayuda.cfia.or.cr/hc/es/articles/229400327-Rubros-de-pago-CFIA",
+  "https://cfia.or.cr",
+  "https://cfia.or.cr/site/wp-content/uploads/2024/pdf/descargas/informes/10pasos.pdf",
+  "https://cfia.or.cr/site/wp-content/uploads/2024/pdf/descargas/reglamentos/ejercicio/arancel-de-servicios-profesionales-de-consultoria-para-edificaciones.pdf",
+  "https://cfia.or.cr/site/wp-content/uploads/2024/pdf/descargas/reglamentos/ejercicio/reglamento-para-la-contratacion-de-servicios-de-consultoria-ingenieria-arquitectura.pdf",
+  "https://crhoy.com/nacionales/gobierno-busca-900-millones-para-marina-y-terminal-de-cruceros-en-limon",
+  "https://es.visitcostarica.com/where-to-go/central-pacific/attractions-in-central-pacific",
+  "https://es.visitcostarica.com/where-to-go/guanacaste",
+  "https://es.visitcostarica.com/where-to-go/puntarenas/tourist-atractions-in-puntarenas",
+  "https://puertojimenez.net",
+  "https://wa.me/50660500542",
+  "https://wa.me/50662281550",
+  "https://www.facebook.com/people/AK-Studio/61581550103785",
+  "https://www.instagram.com/akstudiocr",
+  "https://www.mideplan.go.cr/huetar-caribe-avanza-en-una-agenda-comun-para-impulsar-proyectos-y-atraer-inversion",
+  "https://www.monumental.co.cr/2026/08/31/gobierno-anuncia-avances-en-proyectos-del-aeropuerto-nuevo-hospital-y-ruta-32-en-limon",
+  "https://www.tiktok.com/@www.akstudio.es",
+  "https://www.visitcostarica.com/sites/default/files/2024-10/GUIA%20CARRILLO.pdf"
+ ],
+ "media": [
+  "assets/akstudio-investment-interior.webp",
+  "assets/akstudio-logo-transparent.png",
+  "assets/akstudio-splash.jpg",
+  "assets/blog-project-guide.webp",
+  "assets/blog-villa-bg.webp",
+  "assets/contact-bg.jpg",
+  "assets/costa-rica-bg.jpg",
+  "assets/destinos/cahuita.webp",
+  "assets/destinos/carrillo.webp",
+  "assets/destinos/cocles.webp",
+  "assets/destinos/liberia.webp",
+  "assets/destinos/montes_de_oro.webp",
+  "assets/destinos/parrita.webp",
+  "assets/destinos/puerto_jimenez.webp",
+  "assets/destinos/punta_uva.webp",
+  "assets/destinos/santa_cruz.webp",
+  "assets/hero-bg.jpg",
+  "assets/hero-loft-poster.jpg",
+  "assets/hero-loft-video.mp4",
+  "assets/investment-ak-residence-clean.webp",
+  "assets/process-0.webp",
+  "assets/process-1.webp",
+  "assets/process-2.webp",
+  "assets/process-3.webp",
+  "assets/process-4.webp",
+  "assets/process-5.webp",
+  "assets/process-bg.jpg",
+  "assets/projects-bg-bar1.webp",
+  "assets/projects/proyecto-01.webp",
+  "assets/projects/proyecto-02.webp",
+  "assets/projects/proyecto-03.webp",
+  "assets/projects/proyecto-04.webp",
+  "assets/projects/proyecto-05-villas-vacacionales.webp",
+  "assets/projects/proyecto-06.webp",
+  "assets/projects/proyecto-07.webp",
+  "assets/projects/proyecto-08.webp",
+  "assets/projects/proyecto-09-boutique.webp",
+  "assets/reels/airbnb-playa-costa-rica-poster.jpg",
+  "assets/reels/airbnb-playa-costa-rica.mp4",
+  "assets/reels/casa-campo-boutique-poster.jpg",
+  "assets/reels/casa-campo-boutique.mp4",
+  "assets/reels/casa-montana-ani09-poster.jpg",
+  "assets/reels/casa-montana-ani09.mp4",
+  "assets/reels/condominio-moderno-poster.jpg",
+  "assets/reels/condominio-moderno.mp4",
+  "assets/reels/hotel-boutique-contemporaneo-poster.jpg",
+  "assets/reels/hotel-boutique-contemporaneo.mp4",
+  "assets/reels/modern-facade-interior.webp",
+  "assets/reels/mountain-home-photo.webp",
+  "assets/reels/reel-cinematica-poster.jpg",
+  "assets/reels/reel-cinematica.mp4",
+  "assets/reels/reel-fachada-lluvia-poster.jpg",
+  "assets/reels/reel-fachada-lluvia.mp4",
+  "assets/reels/reel-garage-poster.jpg",
+  "assets/reels/reel-garage.mp4",
+  "assets/reels/reel-piscina-poster.jpg",
+  "assets/reels/reel-piscina.mp4",
+  "assets/reels/render-cinematico-segunda-vista.webp",
+  "assets/reels/residencia-moderna-ciudad-poster.jpg",
+  "assets/reels/residencia-moderna-ciudad.mp4",
+  "assets/reels/villa-tropical-costa-rica-poster.jpg",
+  "assets/reels/villa-tropical-costa-rica.mp4",
+  "assets/regional/hero-guanacaste-villa-nocturna.webp",
+  "assets/regional/hero-limon-villa-tropical.webp",
+  "assets/regional/hero-puntarenas-villa-mar.webp",
+  "assets/regional/villa-nocturna-ak.webp",
+  "assets/services-bg.jpg"
+ ],
+ "pages": {
+  "/": {
+   "expected_lang": "es",
+   "h1": "Arquitectura de casas de lujo y villas tropicales en Costa Rica",
+   "headings": [
+    "h1:Arquitectura de casas de lujo y villas tropicales en Costa Rica",
+    "h2:Narrativas de diseño creadas con elegancia tropical, confianza para inversionistas y claridad constructiva.",
+    "h2:Un proceso de arquitectura boutique diseñado para propietarios e inversionistas globales.",
+    "h3:Casas Tropicales de Lujo",
+    "h3:Villas Boutique y Propiedades Airbnb",
+    "h3:Diseño Conceptual y Visualización",
+    "h3:Permisos, Documentación y Planificación de Obra",
+    "h3:Estrategia de Propiedades de Inversión",
+    "h2:Un marco de portafolio visual para tu próxima propiedad insignia en Costa Rica.",
+    "h3:Concepto de Villa Tropical",
+    "h3:Casa Costera de Inversión",
+    "h3:Residencia Boutique para Airbnb",
+    "h3:Conjunto de Cabañas Airbnb",
+    "h3:Diseño y construcción de villas vacacionales",
+    "h3:Sala Principal de Doble Altura",
+    "h3:Refugio Tropical de Lujo",
+    "h3:Fachada con Garaje y Acabados en Madera",
+    "h3:Casa moderna boutique en Costa Rica",
+    "h2:Mira nuestros conceptos tropicales cobrar vida en video.",
+    "h2:Herramientas gratuitas para planificar tu inversión en Costa Rica.",
+    "h3:Calculadora Costa Rica",
+    "h3:Calculadora ROL / ROI para Airbnb",
+    "h3:Simulador Hipotecario",
+    "h3:Consulta Catastral",
+    "h2:El lugar inspira. El proyecto crea valor.",
+    "h3:Tres mercados, tres maneras de desarrollar",
+    "h3:Tres regiones, distintas oportunidades arquitectónicas",
+    "h3:Dónde evaluar una villa boutique en Guanacaste",
+    "h2:Un camino claro, desde la primera consulta hasta la construcción.",
+    "h3:A · Consultoría y diseño",
+    "h3:Orientación inicial gratuita",
+    "h3:Estudios preliminares",
+    "h3:Anteproyecto arquitectónico",
+    "h3:Planos constructivos y especificaciones técnicas",
+    "h3:B · Preparación de obra",
+    "h3:Presupuesto detallado",
+    "h3:Cronograma y programación de obra",
+    "h3:Dos opciones para acompañar su construcción",
+    "h3:Dirección de obra",
+    "h3:Administración de obra",
+    "h2:Inicia tu Proyecto en Costa Rica",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "es",
+   "title": "Arquitectos en Costa Rica | Casas de Lujo y Villas | AK Studio",
+   "words": 1192
+  },
+  "/404": {
+   "expected_lang": "es",
+   "h1": "Esta página no está disponible",
+   "headings": [
+    "h1:Esta página no está disponible"
+   ],
+   "lang": "es",
+   "title": "Página no encontrada | AK Studio Arquitectos",
+   "words": 257
+  },
+  "/administracion": {
+   "expected_lang": "es",
+   "h1": "Una gestión más amplia de su construcción.",
+   "headings": [
+    "h1:Una gestión más amplia de su construcción.",
+    "h2:Recursos y ejecución",
+    "h2:Control y rendición de cuentas",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Administración de obra | AK Studio",
+   "words": 274
+  },
+  "/anteproyecto": {
+   "expected_lang": "es",
+   "h1": "Su forma de vivir, llevada al espacio.",
+   "headings": [
+    "h1:Su forma de vivir, llevada al espacio.",
+    "h2:La idea arquitectónica",
+    "h2:Decisiones antes de avanzar",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Anteproyecto arquitectónico | AK Studio",
+   "words": 270
+  },
+  "/blog-list": {
+   "expected_lang": "es",
+   "h1": "Ideas y guías prácticas para invertir y construir en Costa Rica.",
+   "headings": [
+    "h1:Ideas y guías prácticas para invertir y construir en Costa Rica.",
+    "h3:Guanacaste: dónde evaluar una villa boutique",
+    "h3:Caribe Sur: Cahuita, Cocles y Punta Uva",
+    "h3:Puntarenas: Puerto Jiménez, Montes de Oro y Parrita",
+    "h3:Comprar Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto",
+    "h3:CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción"
+   ],
+   "lang": "es",
+   "title": "Blog de arquitectura e inversión en Costa Rica | AK Studio",
+   "words": 276
+  },
+  "/cfia-honorarios-arquitectonicos-costa-rica": {
+   "expected_lang": "es",
+   "h1": "CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción",
+   "headings": [
+    "h1:CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción",
+    "h3:Guía práctica: cómo planificar y aprobar un proyecto arquitectónico en Costa Rica",
+    "h3:1. Honorarios profesionales: el rol del CFIA",
+    "h3:2. Requisitos técnicos para una obra aprobada",
+    "h3:3. Disponibilidad de servicios básicos",
+    "h3:4. Permisos municipales y uso de suelo",
+    "h3:5. Costos asociados a permisos y trámites",
+    "h3:6. Orden sugerido para planificar tu proyecto",
+    "h3:Conclusión",
+    "h1:CFIA Costa Rica: Architect Fees and Construction Permits",
+    "h3:Practical guide: how to plan and obtain approval for an architectural project in Costa Rica",
+    "h3:1. Professional fees: the role of the CFIA",
+    "h3:2. Technical requirements for an approved project",
+    "h3:3. Availability of basic services",
+    "h3:4. Municipal permits and land use",
+    "h3:5. Costs associated with permits and procedures",
+    "h3:6. Suggested order for planning your project",
+    "h3:Conclusion",
+    "h1:CFIA в Коста-Рике: гонорары архитектора и разрешения на строительство",
+    "h3:Практическое руководство: как спланировать и согласовать архитектурный проект в Коста-Рике",
+    "h3:1. Профессиональные гонорары: роль CFIA",
+    "h3:2. Технические требования для согласованного проекта",
+    "h3:3. Доступность основных инженерных сетей",
+    "h3:4. Муниципальные разрешения и назначение земли",
+    "h3:5. Расходы, связанные с разрешениями и процедурами",
+    "h3:6. Рекомендуемый порядок планирования проекта",
+    "h3:Вывод"
+   ],
+   "lang": "es",
+   "title": "CFIA Costa Rica: Honorarios de Arquitectos y Permisos de Construcción Explicados | AK Studio",
+   "words": 2344
+  },
+  "/comprar-lote-playa-airbnb-costa-rica": {
+   "expected_lang": "es",
+   "h1": "Comprar un Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto",
+   "headings": [
+    "h1:Comprar un Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto",
+    "h3:1. Uso de suelo: qué se puede construir realmente",
+    "h3:2. Retiros, servidumbres y restricciones del lote",
+    "h3:3. Acceso legal y acceso físico real",
+    "h3:4. La pendiente del terreno y el costo oculto de nivelar",
+    "h3:5. Drenaje y riesgo de inundación",
+    "h3:6. Disponibilidad real de agua",
+    "h3:7. Electricidad y el costo real de conexión",
+    "h3:8. Suelo y condiciones de cimentación",
+    "h3:9. Orientación, viento y confort sin depender del aire acondicionado",
+    "h3:10. Privacidad, ruido y entorno inmediato",
+    "h3:11. Reglamento de condominio o restricciones privadas",
+    "h3:12. El potencial real del lote para Airbnb",
+    "h3:Conclusión: el lote correcto simplifica todo lo demás",
+    "h3:Preguntas frecuentes",
+    "h1:Buying a Beach Lot for Airbnb in Costa Rica: 12 Things an Architect Checks",
+    "h3:1. Land use: what can actually be built",
+    "h3:2. Setbacks, easements, and lot restrictions",
+    "h3:3. Legal access and real physical access",
+    "h3:4. Slope and the hidden cost of leveling",
+    "h3:5. Drainage and flood risk",
+    "h3:6. Actual water availability",
+    "h3:7. Electricity and the real connection cost",
+    "h3:8. Soil and foundation conditions",
+    "h3:9. Orientation, wind, and comfort without relying on air conditioning",
+    "h3:10. Privacy, noise, and the immediate surroundings",
+    "h3:11. Condominium rules or private restrictions",
+    "h3:12. The lot's real Airbnb potential",
+    "h3:Conclusion: the right lot makes everything else easier",
+    "h3:Frequently asked questions",
+    "h1:Покупка участка у моря для Airbnb в Коста-Рике: 12 пунктов, которые проверяет архитектор",
+    "h3:1. Назначение земли: что действительно можно построить",
+    "h3:2. Отступы, сервитуты и ограничения участка",
+    "h3:3. Юридический и фактический доступ",
+    "h3:4. Уклон участка и скрытая стоимость выравнивания",
+    "h3:5. Дренаж и риск затопления",
+    "h3:6. Реальная доступность воды",
+    "h3:7. Электричество и фактическая стоимость подключения",
+    "h3:8. Грунт и условия фундамента",
+    "h3:9. Ориентация, ветер и комфорт без постоянного кондиционирования",
+    "h3:10. Приватность, шум и ближайшее окружение",
+    "h3:11. Правила кондоминиума и частные ограничения",
+    "h3:12. Реальный потенциал участка для Airbnb",
+    "h3:Вывод: правильный участок упрощает все последующие этапы",
+    "h3:Часто задаваемые вопросы"
+   ],
+   "lang": "es",
+   "title": "Comprar Lote en Playa para Airbnb en Costa Rica: 12 Cosas que Revisa un Arquitecto | AK Studio",
+   "words": 3631
+  },
+  "/contacto": {
+   "expected_lang": "es",
+   "h1": "Inicia tu Proyecto en Costa Rica",
+   "headings": [
+    "h1:Inicia tu Proyecto en Costa Rica",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "es",
+   "title": "Contacto | AK Studio Arquitectos",
+   "words": 193
+  },
+  "/direccion-obra": {
+   "expected_lang": "es",
+   "h1": "Criterio profesional en cada etapa de ejecución.",
+   "headings": [
+    "h1:Criterio profesional en cada etapa de ejecución.",
+    "h2:Responsabilidad técnica",
+    "h2:Información para el propietario",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Dirección de obra | AK Studio",
+   "words": 270
+  },
+  "/en/": {
+   "expected_lang": "en",
+   "h1": "Luxury Homes & Tropical Villa Architecture in Costa Rica",
+   "headings": [
+    "h1:Luxury Homes & Tropical Villa Architecture in Costa Rica",
+    "h2:Design narratives crafted for tropical elegance, investor confidence, and build-ready clarity.",
+    "h2:A boutique architecture process designed for global homeowners and investors.",
+    "h3:Luxury Tropical Homes",
+    "h3:Boutique Villas & Airbnb Properties",
+    "h3:Concept Design & Visualization",
+    "h3:Permits, Documentation & Build Planning",
+    "h3:Investment-Oriented Property Strategy",
+    "h2:A visual portfolio framework for your next signature Costa Rica property.",
+    "h3:Tropical Villa Concept",
+    "h3:Coastal Investment Home",
+    "h3:Boutique Airbnb Residence",
+    "h3:Airbnb Cabin Cluster",
+    "h3:Vacation Villa Design and Construction",
+    "h3:Double-Height Living Room",
+    "h3:Luxury Tropical Retreat",
+    "h3:Facade with Garage & Wood Finishes",
+    "h3:Boutique Modern Home in Costa Rica",
+    "h2:See our tropical concepts come to life on video.",
+    "h2:Free tools to plan your Costa Rica investment.",
+    "h3:Costa Rica Calculator",
+    "h3:Airbnb ROL / ROI Calculator",
+    "h3:Mortgage Simulator",
+    "h3:Cadastral / Land Lookup",
+    "h2:The location inspires. Design creates value.",
+    "h3:Three markets, three development approaches",
+    "h3:Three regions, distinct architectural opportunities",
+    "h3:Where to consider a boutique villa in Guanacaste",
+    "h2:A clear path, from your first conversation to construction.",
+    "h3:A · Consulting and design",
+    "h3:Free introductory conversation",
+    "h3:Preliminary studies",
+    "h3:Architectural concept design",
+    "h3:Construction drawings and technical specifications",
+    "h3:B · Construction preparation",
+    "h3:Detailed cost estimate",
+    "h3:Construction scheduling",
+    "h3:Two ways to support your construction",
+    "h3:Construction direction",
+    "h3:Construction administration",
+    "h2:Start Your Costa Rica Project",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "en",
+   "title": "Costa Rica Architect | Luxury Homes & Villas | AK Studio",
+   "words": 1080
+  },
+  "/en/administracion": {
+   "expected_lang": "en",
+   "h1": "Project coordination and resource control.",
+   "headings": [
+    "h1:Project coordination and resource control.",
+    "h2:Resource management",
+    "h2:Reporting and control",
+    "h3:Construction administration"
+   ],
+   "lang": "en",
+   "title": "Construction administration | AK Studio",
+   "words": 122
+  },
+  "/en/anteproyecto": {
+   "expected_lang": "en",
+   "h1": "From an idea to an architectural concept.",
+   "headings": [
+    "h1:From an idea to an architectural concept.",
+    "h2:Concept and brief",
+    "h2:Reviews and decisions",
+    "h3:Architectural concept design"
+   ],
+   "lang": "en",
+   "title": "Architectural concept design | AK Studio",
+   "words": 137
+  },
+  "/en/blog-list": {
+   "expected_lang": "en",
+   "h1": "Practical ideas and guides for investing and building in Costa Rica.",
+   "headings": [
+    "h1:Practical ideas and guides for investing and building in Costa Rica.",
+    "h3:Guanacaste: where to consider a boutique villa",
+    "h3:Southern Caribbean: Cahuita, Cocles & Punta Uva",
+    "h3:Puntarenas: Puerto Jiménez, Montes de Oro & Parrita",
+    "h3:Buying a Beach Lot for Airbnb in Costa Rica: 12 Things an Architect Checks",
+    "h3:CFIA Costa Rica: Architect Fees & Construction Permits"
+   ],
+   "lang": "en",
+   "title": "Architecture & Investment Blog, Costa Rica | AK Studio",
+   "words": 267
+  },
+  "/en/contacto": {
+   "expected_lang": "en",
+   "h1": "Start Your Costa Rica Project",
+   "headings": [
+    "h1:Start Your Costa Rica Project",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "en",
+   "title": "Contact | AK Studio Arquitectos",
+   "words": 185
+  },
+  "/en/direccion-obra": {
+   "expected_lang": "en",
+   "h1": "Technical oversight throughout construction.",
+   "headings": [
+    "h1:Technical oversight throughout construction.",
+    "h2:Technical supervision",
+    "h2:Responsibilities",
+    "h3:Construction direction"
+   ],
+   "lang": "en",
+   "title": "Construction direction | AK Studio",
+   "words": 120
+  },
+  "/en/estudios-preliminares": {
+   "expected_lang": "en",
+   "h1": "Understand the site before you design.",
+   "headings": [
+    "h1:Understand the site before you design.",
+    "h2:Site conditions",
+    "h2:Requirements review",
+    "h3:Preliminary studies"
+   ],
+   "lang": "en",
+   "title": "Preliminary studies | AK Studio",
+   "words": 130
+  },
+  "/en/guanacaste-inversion-boutique/": {
+   "expected_lang": "en",
+   "h1": "Guanacaste: boutique architecture and strategic site selection",
+   "headings": [
+    "h1:Guanacaste: boutique architecture and strategic site selection",
+    "h2:Guanacaste",
+    "h3:Santa Cruz",
+    "h3:Carrillo",
+    "h3:Liberia",
+    "h2:International tourism, air connections and architecture with identity",
+    "h3:Santa Cruz · Established destinations",
+    "h3:Carrillo · Papagayo connections",
+    "h3:Liberia · International access",
+    "h2:Architecture, feasibility and informed choices",
+    "h3:Site and title",
+    "h3:Market and concept",
+    "h3:Design and budget",
+    "h3:Permits and works",
+    "h2:Design builds identity; feasibility supports the decision.",
+    "h2:Design builds identity; feasibility supports the decision."
+   ],
+   "lang": "en",
+   "title": "Guanacaste: boutique architecture and strategic site selection | AK Studio Arquitectos",
+   "words": 545
+  },
+  "/en/honorarios-costos": {
+   "expected_lang": "en",
+   "h1": "Fees, permits and institutional costs",
+   "headings": [
+    "h1:Fees, permits and institutional costs",
+    "h2:CFIA"
+   ],
+   "lang": "en",
+   "title": "Fees, permits and institutional costs | AK Studio",
+   "words": 99
+  },
+  "/en/limon-inversion-boutique/": {
+   "expected_lang": "en",
+   "h1": "Southern Caribbean: an informed investment perspective on Limón",
+   "headings": [
+    "h1:Southern Caribbean: an informed investment perspective on Limón",
+    "h2:Southern Caribbean · Limón",
+    "h3:Cahuita",
+    "h3:Cocles",
+    "h3:Punta Uva",
+    "h2:The Southern Caribbean blends established appeal with planned infrastructure",
+    "h3:Limón Airport · Connectivity",
+    "h3:Marina and cruises · Tourism",
+    "h3:New hospital · Regional services",
+    "h2:Architecture, feasibility and informed choices",
+    "h3:Site and title",
+    "h3:Market and concept",
+    "h3:Design and budget",
+    "h3:Permits and works",
+    "h2:Design builds identity; feasibility supports the decision.",
+    "h2:Design builds identity; feasibility supports the decision."
+   ],
+   "lang": "en",
+   "title": "Southern Caribbean: an informed investment perspective on Limón | AK Studio Arquitectos",
+   "words": 511
+  },
+  "/en/orientacion": {
+   "expected_lang": "en",
+   "h1": "A clear path before design begins.",
+   "headings": [
+    "h1:A clear path before design begins.",
+    "h2:Land and documentation",
+    "h2:Scope and investment",
+    "h3:Free introductory consultation"
+   ],
+   "lang": "en",
+   "title": "Free introductory consultation | AK Studio",
+   "words": 163
+  },
+  "/en/planos-constructivos": {
+   "expected_lang": "en",
+   "h1": "Documents for permitting and construction.",
+   "headings": [
+    "h1:Documents for permitting and construction.",
+    "h2:Technical documents",
+    "h2:Permitting",
+    "h3:Construction documentation"
+   ],
+   "lang": "en",
+   "title": "Construction documentation | AK Studio",
+   "words": 130
+  },
+  "/en/presupuesto": {
+   "expected_lang": "en",
+   "h1": "Clarity for investment decisions.",
+   "headings": [
+    "h1:Clarity for investment decisions.",
+    "h2:Costs and quantities",
+    "h2:Scope and exclusions",
+    "h3:Detailed construction budget"
+   ],
+   "lang": "en",
+   "title": "Detailed construction budget | AK Studio",
+   "words": 134
+  },
+  "/en/programacion": {
+   "expected_lang": "en",
+   "h1": "Plan before construction begins.",
+   "headings": [
+    "h1:Plan before construction begins.",
+    "h2:Project phases",
+    "h2:Monitoring and updates",
+    "h3:Construction scheduling"
+   ],
+   "lang": "en",
+   "title": "Construction scheduling | AK Studio",
+   "words": 120
+  },
+  "/en/puntarenas-inversion-boutique/": {
+   "expected_lang": "en",
+   "h1": "Puntarenas: three territories for boutique development research",
+   "headings": [
+    "h1:Puntarenas: three territories for boutique development research",
+    "h2:Puntarenas",
+    "h3:Puerto Jiménez",
+    "h3:Montes de Oro",
+    "h3:Parrita",
+    "h2:Three landscapes, three boutique design possibilities",
+    "h3:Puerto Jiménez · Nature travel",
+    "h3:Montes de Oro · Scenic retreats",
+    "h3:Parrita · Central Pacific beaches",
+    "h2:Architecture, feasibility and informed choices",
+    "h3:Site and title",
+    "h3:Market and concept",
+    "h3:Design and budget",
+    "h3:Permits and works",
+    "h2:Design builds identity; feasibility supports the decision.",
+    "h2:Design builds identity; feasibility supports the decision."
+   ],
+   "lang": "en",
+   "title": "Puntarenas: three territories for boutique development research | AK Studio Arquitectos",
+   "words": 520
+  },
+  "/estudios-preliminares": {
+   "expected_lang": "es",
+   "h1": "Conocer el terreno. Definir las posibilidades.",
+   "headings": [
+    "h1:Conocer el terreno. Definir las posibilidades.",
+    "h2:Lectura del contexto",
+    "h2:Una ruta para avanzar",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Estudios preliminares | AK Studio",
+   "words": 247
+  },
+  "/gracias": {
+   "expected_lang": "es",
+   "h1": "Thank you for contacting us",
+   "headings": [
+    "h1:Thank you for contacting us"
+   ],
+   "lang": "en",
+   "title": "Thank You | AK Studio Arquitectos",
+   "words": 71
+  },
+  "/guanacaste-inversion-boutique": {
+   "expected_lang": "es",
+   "h1": "Guanacaste: arquitectura boutique y selección estratégica del terreno",
+   "headings": [
+    "h1:Guanacaste: arquitectura boutique y selección estratégica del terreno",
+    "h2:Guanacaste",
+    "h3:Santa Cruz",
+    "h3:Carrillo",
+    "h3:Liberia",
+    "h2:Turismo internacional, conectividad y arquitectura con identidad",
+    "h3:Santa Cruz · Destinos consolidados",
+    "h3:Carrillo · Cercanía a Papagayo",
+    "h3:Liberia · Conectividad internacional",
+    "h2:Arquitectura, viabilidad y decisiones informadas",
+    "h3:Terreno y título",
+    "h3:Mercado y producto",
+    "h3:Diseño y presupuesto",
+    "h3:Permisos y obra",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión.",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión."
+   ],
+   "lang": "es",
+   "title": "Guanacaste: arquitectura boutique y selección estratégica del terreno | AK Studio Arquitectos",
+   "words": 603
+  },
+  "/guanacaste-inversion-boutique/": {
+   "expected_lang": "es",
+   "h1": "Guanacaste: arquitectura boutique y selección estratégica del terreno",
+   "headings": [
+    "h1:Guanacaste: arquitectura boutique y selección estratégica del terreno",
+    "h2:Guanacaste",
+    "h3:Santa Cruz",
+    "h3:Carrillo",
+    "h3:Liberia",
+    "h2:Turismo internacional, conectividad y arquitectura con identidad",
+    "h3:Santa Cruz · Destinos consolidados",
+    "h3:Carrillo · Cercanía a Papagayo",
+    "h3:Liberia · Conectividad internacional",
+    "h2:Arquitectura, viabilidad y decisiones informadas",
+    "h3:Terreno y título",
+    "h3:Mercado y producto",
+    "h3:Diseño y presupuesto",
+    "h3:Permisos y obra",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión.",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión."
+   ],
+   "lang": "es",
+   "title": "Guanacaste: arquitectura boutique y selección estratégica del terreno | AK Studio Arquitectos",
+   "words": 603
+  },
+  "/honorarios-costos": {
+   "expected_lang": "es",
+   "h1": "Planifique su inversión.",
+   "headings": [
+    "h1:Planifique su inversión.",
+    "h2:Honorarios y costos del proyecto"
+   ],
+   "lang": "es",
+   "title": "Honorarios y costos | AK Studio",
+   "words": 207
+  },
+  "/limon-inversion-boutique/": {
+   "expected_lang": "es",
+   "h1": "Caribe Sur: invertir con perspectiva en Limón",
+   "headings": [
+    "h1:Caribe Sur: invertir con perspectiva en Limón",
+    "h2:Caribe Sur · Limón",
+    "h3:Cahuita",
+    "h3:Cocles",
+    "h3:Punta Uva",
+    "h2:El Caribe Sur se fortalece con identidad turística e inversiones proyectadas",
+    "h3:Aeropuerto de Limón · Conectividad",
+    "h3:Marina y cruceros · Turismo",
+    "h3:Nuevo hospital · Servicios",
+    "h2:Arquitectura, viabilidad y decisiones informadas",
+    "h3:Terreno y título",
+    "h3:Mercado y producto",
+    "h3:Diseño y presupuesto",
+    "h3:Permisos y obra",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión.",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión."
+   ],
+   "lang": "es",
+   "title": "Caribe Sur: invertir con perspectiva en Limón | AK Studio Arquitectos",
+   "words": 576
+  },
+  "/orientacion": {
+   "expected_lang": "es",
+   "h1": "Antes de diseñar, aclaremos el camino.",
+   "headings": [
+    "h1:Antes de diseñar, aclaremos el camino.",
+    "h2:01 / Documentos y propiedad",
+    "h2:02 / Su inversión",
+    "h2:Explore su punto de partida",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Orientación inicial gratuita | AK Studio",
+   "words": 339
+  },
+  "/planos-constructivos": {
+   "expected_lang": "es",
+   "h1": "El diseño, explicado para construir.",
+   "headings": [
+    "h1:El diseño, explicado para construir.",
+    "h2:Coordinación técnica",
+    "h2:Documentación y trámites",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Planos constructivos y especificaciones técnicas | AK Studio",
+   "words": 264
+  },
+  "/presupuesto": {
+   "expected_lang": "es",
+   "h1": "Cada decisión tiene un costo. Conózcalo.",
+   "headings": [
+    "h1:Cada decisión tiene un costo. Conózcalo.",
+    "h2:Qué se presupuesta",
+    "h2:Cómo se presenta",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Presupuesto detallado | AK Studio",
+   "words": 260
+  },
+  "/privacidad": {
+   "expected_lang": "es",
+   "h1": "Aviso de privacidad",
+   "headings": [
+    "h1:Aviso de privacidad",
+    "h1:Privacy notice",
+    "h1:Уведомление о конфиденциальности"
+   ],
+   "lang": "es",
+   "title": "Privacidad | AK Studio",
+   "words": 255
+  },
+  "/programacion": {
+   "expected_lang": "es",
+   "h1": "Una secuencia clara para construir.",
+   "headings": [
+    "h1:Una secuencia clara para construir.",
+    "h2:Planificar la ejecución",
+    "h2:Un instrumento de seguimiento",
+    "h3:Consulte las fuentes oficiales"
+   ],
+   "lang": "es",
+   "title": "Cronograma y programación de obra | AK Studio",
+   "words": 256
+  },
+  "/puntarenas-inversion-boutique/": {
+   "expected_lang": "es",
+   "h1": "Puntarenas: tres territorios para estudiar proyectos boutique",
+   "headings": [
+    "h1:Puntarenas: tres territorios para estudiar proyectos boutique",
+    "h2:Puntarenas",
+    "h3:Puerto Jiménez",
+    "h3:Montes de Oro",
+    "h3:Parrita",
+    "h2:Tres paisajes, tres oportunidades de diseño boutique",
+    "h3:Puerto Jiménez · Turismo de naturaleza",
+    "h3:Montes de Oro · Paisaje y tranquilidad",
+    "h3:Parrita · Costa del Pacífico Central",
+    "h2:Arquitectura, viabilidad y decisiones informadas",
+    "h3:Terreno y título",
+    "h3:Mercado y producto",
+    "h3:Diseño y presupuesto",
+    "h3:Permisos y obra",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión.",
+    "h2:El diseño crea identidad; la viabilidad sustenta la decisión."
+   ],
+   "lang": "es",
+   "title": "Puntarenas: tres territorios para estudiar proyectos boutique | AK Studio Arquitectos",
+   "words": 593
+  },
+  "/ru/": {
+   "expected_lang": "ru",
+   "h1": "Архитектура элитных домов и тропических вилл в Коста-Рике",
+   "headings": [
+    "h1:Архитектура элитных домов и тропических вилл в Коста-Рике",
+    "h2:Дизайнерские истории, созданные для тропической элегантности, уверенности инвестора и ясности на этапе строительства.",
+    "h2:Бутик-процесс архитектурного проектирования для международных владельцев и инвесторов.",
+    "h3:Роскошные тропические дома",
+    "h3:Бутик-виллы и объекты Airbnb",
+    "h3:Концепт-дизайн и визуализация",
+    "h3:Разрешения, документация и планирование работ",
+    "h3:Стратегия инвестиционной недвижимости",
+    "h2:Визуальное портфолио для вашей будущей знаковой недвижимости в Коста-Рике.",
+    "h3:Концепция тропической виллы",
+    "h3:Прибрежный инвестиционный дом",
+    "h3:Бутик-резиденция для Airbnb",
+    "h3:Комплекс Airbnb-кабин",
+    "h3:Проектирование и строительство курортных вилл",
+    "h3:Гостиная двойной высоты",
+    "h3:Роскошное тропическое убежище",
+    "h3:Фасад с гаражом и деревянной отделкой",
+    "h3:Современный бутик-дом в Коста-Рике",
+    "h2:Посмотрите, как наши тропические концепции оживают в видео.",
+    "h2:Бесплатные инструменты для планирования инвестиций в Коста-Рике.",
+    "h3:Калькулятор Costa Rica",
+    "h3:Калькулятор ROL / ROI для Airbnb",
+    "h3:Ипотечный симулятор",
+    "h3:Кадастровый поиск",
+    "h2:Место вдохновляет. Архитектура создаёт ценность.",
+    "h3:Три рынка — три подхода к развитию",
+    "h3:Три региона — разные архитектурные возможности",
+    "h3:Где рассмотреть бутик-виллу в Гуанакасте",
+    "h2:Понятный путь от первого разговора до строительства.",
+    "h3:A · Консалтинг и проектирование",
+    "h3:Бесплатная вводная консультация",
+    "h3:Предварительные исследования",
+    "h3:Архитектурная концепция",
+    "h3:Рабочие чертежи и технические спецификации",
+    "h3:B · Подготовка строительства",
+    "h3:Подробная смета",
+    "h3:Планирование строительства",
+    "h3:Два варианта сопровождения строительства",
+    "h3:Техническое руководство строительством",
+    "h3:Администрирование строительства",
+    "h2:Начните ваш проект в Коста-Рике",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "ru",
+   "title": "Архитектор в Коста-Рике | Элитные дома и виллы | AK Studio",
+   "words": 991
+  },
+  "/ru/administracion": {
+   "expected_lang": "ru",
+   "h1": "Управление закупками и ресурсами.",
+   "headings": [
+    "h1:Управление закупками и ресурсами.",
+    "h2:Управление ресурсами",
+    "h2:Отчётность и контроль",
+    "h3:Администрирование строительства"
+   ],
+   "lang": "ru",
+   "title": "Администрирование строительства | AK Studio",
+   "words": 99
+  },
+  "/ru/anteproyecto": {
+   "expected_lang": "ru",
+   "h1": "От идеи к архитектурной концепции.",
+   "headings": [
+    "h1:От идеи к архитектурной концепции.",
+    "h2:Концепция и программа",
+    "h2:Согласование решений",
+    "h3:Архитектурная концепция"
+   ],
+   "lang": "ru",
+   "title": "Архитектурная концепция | AK Studio",
+   "words": 112
+  },
+  "/ru/blog-list": {
+   "expected_lang": "ru",
+   "h1": "Практические идеи и гиды для инвестиций и строительства в Коста-Рике.",
+   "headings": [
+    "h1:Практические идеи и гиды для инвестиций и строительства в Коста-Рике.",
+    "h3:Гуанакасте: где строить бутик-виллу",
+    "h3:Карибское побережье: Кауита, Коклес и Пунта-Ува",
+    "h3:Пунтаренас: Пуэрто-Хименес, Монтес-де-Оро и Паррита",
+    "h3:Покупка пляжного участка для Airbnb в Коста-Рике: 12 вещей, которые проверяет архитектор",
+    "h3:CFIA в Коста-Рике: гонорары архитектора и разрешения на строительство"
+   ],
+   "lang": "ru",
+   "title": "Блог об архитектуре и инвестициях в Коста-Рике | AK Studio",
+   "words": 238
+  },
+  "/ru/contacto": {
+   "expected_lang": "ru",
+   "h1": "Начните ваш проект в Коста-Рике",
+   "headings": [
+    "h1:Начните ваш проект в Коста-Рике",
+    "h3:Leonardo Sánchez / CFIA: A-26072",
+    "h3:German Sánchez"
+   ],
+   "lang": "ru",
+   "title": "Контакты | AK Studio Arquitectos",
+   "words": 179
+  },
+  "/ru/direccion-obra": {
+   "expected_lang": "ru",
+   "h1": "Техническое сопровождение строительства.",
+   "headings": [
+    "h1:Техническое сопровождение строительства.",
+    "h2:Технический контроль",
+    "h2:Ответственность",
+    "h3:Техническое руководство строительством"
+   ],
+   "lang": "ru",
+   "title": "Техническое руководство строительством | AK Studio",
+   "words": 103
+  },
+  "/ru/estudios-preliminares": {
+   "expected_lang": "ru",
+   "h1": "Изучите участок до начала проектирования.",
+   "headings": [
+    "h1:Изучите участок до начала проектирования.",
+    "h2:Характеристики участка",
+    "h2:Проверка требований",
+    "h3:Предварительные исследования"
+   ],
+   "lang": "ru",
+   "title": "Предварительные исследования | AK Studio",
+   "words": 110
+  },
+  "/ru/guanacaste-inversion-boutique/": {
+   "expected_lang": "ru",
+   "h1": "Гуанакасте: бутик-архитектура и выбор участка",
+   "headings": [
+    "h1:Гуанакасте: бутик-архитектура и выбор участка",
+    "h2:Гуанакасте",
+    "h3:Санта-Крус",
+    "h3:Каррильо",
+    "h3:Либерия",
+    "h2:Международный туризм, транспортная доступность и авторская архитектура",
+    "h3:Санта-Крус · Развитые курорты",
+    "h3:Каррильо · Связь с Папагайо",
+    "h3:Либерия · Международная доступность",
+    "h2:Архитектура, проверка и обоснованные решения",
+    "h3:Участок и право",
+    "h3:Рынок и концепция",
+    "h3:Проект и бюджет",
+    "h3:Разрешения и стройка",
+    "h2:Дизайн формирует идентичность; проверка определяет решение.",
+    "h2:Дизайн формирует идентичность; проверка определяет решение."
+   ],
+   "lang": "ru",
+   "title": "Гуанакасте: бутик-архитектура и выбор участка | AK Studio Arquitectos",
+   "words": 485
+  },
+  "/ru/honorarios-costos": {
+   "expected_lang": "ru",
+   "h1": "Гонорары, разрешения и обязательные расходы",
+   "headings": [
+    "h1:Гонорары, разрешения и обязательные расходы",
+    "h2:CFIA"
+   ],
+   "lang": "ru",
+   "title": "Гонорары, разрешения и обязательные расходы | AK Studio",
+   "words": 93
+  },
+  "/ru/limon-inversion-boutique/": {
+   "expected_lang": "ru",
+   "h1": "Южное Карибское побережье: взвешенный взгляд на Лимон",
+   "headings": [
+    "h1:Южное Карибское побережье: взвешенный взгляд на Лимон",
+    "h2:Южное Карибское побережье · Лимон",
+    "h3:Кауита",
+    "h3:Коклес",
+    "h3:Пунта-Ува",
+    "h2:Южное Карибское побережье: туризм и перспективы инфраструктуры",
+    "h3:Аэропорт Лимон · Доступность",
+    "h3:Марина и круизы · Туризм",
+    "h3:Новая больница · Инфраструктура",
+    "h2:Архитектура, проверка и обоснованные решения",
+    "h3:Участок и право",
+    "h3:Рынок и концепция",
+    "h3:Проект и бюджет",
+    "h3:Разрешения и стройка",
+    "h2:Дизайн формирует идентичность; проверка определяет решение.",
+    "h2:Дизайн формирует идентичность; проверка определяет решение."
+   ],
+   "lang": "ru",
+   "title": "Южное Карибское побережье: взвешенный взгляд на Лимон | AK Studio Arquitectos",
+   "words": 461
+  },
+  "/ru/orientacion": {
+   "expected_lang": "ru",
+   "h1": "Понятный путь до начала проектирования.",
+   "headings": [
+    "h1:Понятный путь до начала проектирования.",
+    "h2:Документы и участок",
+    "h2:Объём и бюджет",
+    "h3:Бесплатная вводная консультация"
+   ],
+   "lang": "ru",
+   "title": "Бесплатная вводная консультация | AK Studio",
+   "words": 132
+  },
+  "/ru/planos-constructivos": {
+   "expected_lang": "ru",
+   "h1": "Документация для согласований и строительства.",
+   "headings": [
+    "h1:Документация для согласований и строительства.",
+    "h2:Техническая документация",
+    "h2:Согласования",
+    "h3:Рабочая документация"
+   ],
+   "lang": "ru",
+   "title": "Рабочая документация | AK Studio",
+   "words": 109
+  },
+  "/ru/presupuesto": {
+   "expected_lang": "ru",
+   "h1": "Прозрачная основа для решений.",
+   "headings": [
+    "h1:Прозрачная основа для решений.",
+    "h2:Статьи и объёмы",
+    "h2:Объём и исключения",
+    "h3:Подробная строительная смета"
+   ],
+   "lang": "ru",
+   "title": "Подробная строительная смета | AK Studio",
+   "words": 111
+  },
+  "/ru/programacion": {
+   "expected_lang": "ru",
+   "h1": "Планирование до начала работ.",
+   "headings": [
+    "h1:Планирование до начала работ.",
+    "h2:Этапы проекта",
+    "h2:Контроль и корректировки",
+    "h3:График строительства"
+   ],
+   "lang": "ru",
+   "title": "График строительства | AK Studio",
+   "words": 108
+  },
+  "/ru/puntarenas-inversion-boutique/": {
+   "expected_lang": "ru",
+   "h1": "Пунтаренас: три территории для оценки бутик-проектов",
+   "headings": [
+    "h1:Пунтаренас: три территории для оценки бутик-проектов",
+    "h2:Пунтаренас",
+    "h3:Пуэрто-Хименес",
+    "h3:Монтес-де-Оро",
+    "h3:Паррита",
+    "h2:Три ландшафта — три формата бутик-архитектуры",
+    "h3:Пуэрто-Хименес · Экотуризм",
+    "h3:Монтес-де-Оро · Уединение в горах",
+    "h3:Паррита · Пляжи Тихого океана",
+    "h2:Архитектура, проверка и обоснованные решения",
+    "h3:Участок и право",
+    "h3:Рынок и концепция",
+    "h3:Проект и бюджет",
+    "h3:Разрешения и стройка",
+    "h2:Дизайн формирует идентичность; проверка определяет решение.",
+    "h2:Дизайн формирует идентичность; проверка определяет решение."
+   ],
+   "lang": "ru",
+   "title": "Пунтаренас: три территории для оценки бутик-проектов | AK Studio Arquitectos",
+   "words": 457
+  }
+ },
+ "tools": [
+  "https://akstudio-calculadora.netlify.app",
+  "https://akstudio-consulta-catastro.netlify.app",
+  "https://akstudioroi.netlify.app",
+  "https://catastro.akstudio.es",
+  "https://hipotecario.akstudio.es"
+ ]
+}

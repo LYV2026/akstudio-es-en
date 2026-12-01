@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Scan every blob in the commits about to be pushed, then run the fast repository guards.
+# This repository is PUBLIC: anything pushed is exposed immediately, before CI can react.
+set -euo pipefail
+ROOT="$(git rev-parse --show-toplevel)"
+Z=0000000000000000000000000000000000000000
+while read -r lref lsha rref rsha; do
+  [ "$lsha" = "$Z" ] && continue
+  if [ "$rsha" = "$Z" ]; then range="$lsha --not --remotes"; else range="$rsha..$lsha"; fi
+  python3 -I "$ROOT/tools/qa/guard_check.py" --range "$range"
+done
+python3 -I "$ROOT/tools/qa/guard_check.py"
+if command -v gitleaks >/dev/null 2>&1; then gitleaks git --redact=100 --no-banner --log-opts="-n 50" "$ROOT"; else echo "note: gitleaks not installed locally (CI runs it)"; fi

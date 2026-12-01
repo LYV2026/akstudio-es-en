@@ -706,5 +706,17 @@
  "/honorarios-costos @desktop": {
   "page_scroll": 0,
   "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique @mobile": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique @tablet": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
+ },
+ "/guanacaste-inversion-boutique @desktop": {
+  "page_scroll": 0,
+  "overflowing_elements": 0
  }
 }

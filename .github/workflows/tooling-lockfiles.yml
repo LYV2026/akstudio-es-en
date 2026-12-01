@@ -3,11 +3,9 @@
 # being committed. Read-only: prints to the log only, no secrets, no artifacts, no writes.
 name: Tooling lockfiles (bootstrap)
 
+# Manual only: run from the Actions tab, then review and commit the printed lockfiles by hand.
 on:
   workflow_dispatch:
-  push:
-    branches: [akstudio-v2]
-    paths: ['.github/workflows/tooling-lockfiles.yml']
 
 permissions:
   contents: read

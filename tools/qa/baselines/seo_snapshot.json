@@ -522,6 +522,24 @@
   "status": 200,
   "title": "Thank You | AK Studio Arquitectos"
  },
+ "/guanacaste-inversion-boutique": {
+  "canonical": "https://akstudio.es/guanacaste-inversion-boutique/",
+  "description": "Santa Cruz, Carrillo y Liberia ofrecen perfiles distintos para proyectos vacacionales, segunda residencia y hospitalidad de diseño. La ubicación exact",
+  "ga": false,
+  "h1": "Guanacaste: arquitectura boutique y selección estratégica del terreno",
+  "hreflang": {
+   "en": "https://akstudio.es/en/guanacaste-inversion-boutique/",
+   "es": "https://akstudio.es/guanacaste-inversion-boutique/",
+   "ru": "https://akstudio.es/ru/guanacaste-inversion-boutique/",
+   "x-default": "https://akstudio.es/guanacaste-inversion-boutique/"
+  },
+  "jsonld_types": [],
+  "lang": "es",
+  "og_url": null,
+  "robots": null,
+  "status": 200,
+  "title": "Guanacaste: arquitectura boutique y selección estratégica del terreno | AK Studio Arquitectos"
+ },
  "/guanacaste-inversion-boutique/": {
   "canonical": "https://akstudio.es/guanacaste-inversion-boutique/",
   "description": "Santa Cruz, Carrillo y Liberia ofrecen perfiles distintos para proyectos vacacionales, segunda residencia y hospitalidad de diseño. La ubicación exact",

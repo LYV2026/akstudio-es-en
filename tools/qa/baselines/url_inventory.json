@@ -365,6 +365,19 @@
   "hreflang": []
  },
  {
+  "path": "/guanacaste-inversion-boutique",
+  "lang": "es",
+  "status": 200,
+  "in_sitemap": false,
+  "canonical": "/guanacaste-inversion-boutique/",
+  "hreflang": [
+   "en",
+   "es",
+   "ru",
+   "x-default"
+  ]
+ },
+ {
   "path": "/guanacaste-inversion-boutique/",
   "lang": "es",
   "status": 200,

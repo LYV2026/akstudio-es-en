@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Scan STAGED content before it becomes a commit (secrets, forbidden files). Install once:
+#   git config core.hooksPath tools/hooks
+exec python3 -I "$(git rev-parse --show-toplevel)/tools/qa/guard_check.py" --staged

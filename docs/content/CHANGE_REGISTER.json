@@ -1,0 +1,4 @@
+{
+  "_about": "Explicit register of intentional content removals or changes on akstudio-v2. tools/qa/content_inventory.py fails on any protected inventory item (page, language, file, referenced media, article, tool link, form) that disappears or changes without an approved entry here. Required fields: item (exact inventory id, e.g. file:assets/hero-bg.jpg), action (remove | replace | modify | move), replacement (if any), reason, approved_by, date (YYYY-MM-DD). See docs/content/README.md.",
+  "entries": []
+}

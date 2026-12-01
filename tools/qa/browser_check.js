@@ -11,16 +11,20 @@
  * Baselines in tools/qa/baselines/*.json (recorded on production baseline 10fe075). FAILS when a
  * count gets worse than its baseline, a page-level scroll appears, an integrity error appears, or
  * perf bytes/requests/CLS exceed tolerance. `--update` rewrites the baselines.
- * Usage: node tools/qa/browser_check.js http://127.0.0.1:8899 [--update] [--out qa-out]
+ * Usage: node tools/qa/browser_check.js http://127.0.0.1:8899 [--site site | --routes routes.json] [--update] [--out qa-out/public]
+ * Service workers are blocked; only exact same-origin requests are allowed (lib/origin.js).
  */
 'use strict';
 const fs = require('fs'); const path = require('path');
 let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/lib/node_modules/playwright'); }
 let axe = null; try { axe = require('@axe-core/playwright'); } catch { /* optional */ }
+const { sameOrigin } = require('./lib/origin');
+const { spawnSync } = require('child_process');
 
 const BASE = (process.argv[2] || 'http://127.0.0.1:8899').replace(/\/$/, '');
+const ARG = k => process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : null;
 const UPDATE = process.argv.includes('--update');
-const OUT = process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'qa-out';
+const OUT = ARG('--out') || 'qa-out/public';
 const ROOT = path.resolve(__dirname, '..', '..');
 const BDIR = path.join(__dirname, 'baselines');
 const VIEWPORTS = { mobile: { width: 375, height: 812 }, tablet: { width: 768, height: 1024 }, desktop: { width: 1440, height: 900 } };
@@ -28,8 +32,13 @@ const PERF_PAGES = ['/', '/en/', '/ru/', '/contacto', '/orientacion', '/guanacas
 const FORM = { name: 'akstudio-contact', pages: ['/', '/en/', '/ru/', '/contacto', '/en/contacto', '/ru/contacto'] };
 const PERF_TOL = { bytes: 1.10, requests: 3, cls: 0.05 };
 
-const routes = fs.readFileSync(path.join(ROOT, 'tools/baseline/live_reference.tsv'), 'utf8').split('\n')
-  .filter(l => l.startsWith('P\t')).map(l => l.split('\t')[1]).filter(p => !/\.(txt|xml)$/.test(p));
+// Routes: discovered from the site directory + sitemap + historical reference (tools/qa/discover_routes.py),
+// so new pages are covered automatically. --routes FILE uses a pre-generated list instead.
+const discovered = ARG('--routes') ? JSON.parse(fs.readFileSync(ARG('--routes'), 'utf8'))
+  : JSON.parse(spawnSync('python3', ['-I', path.join(__dirname, 'discover_routes.py'), ARG('--site') || path.join(ROOT, 'site'), '--json'], { encoding: 'utf8' }).stdout);
+const routes = discovered.map(r => r.path);
+// For routes without a baseline (new pages) these rules must be zero; counted rules are reported.
+const STRICT_RULES = ['html_lang_missing', 'img_missing_alt', 'input_no_label', 'control_no_name', 'duplicate_id', 'h1_count_not_1', 'no_main_landmark', 'zoom_blocked', 'positive_tabindex'];
 
 // ---------- in-page rule set (runs in the browser) ----------
 function pageAudit() {
@@ -87,10 +96,10 @@ function overflowAudit() {
   const browser = await pw.chromium.launch();
   const report = { base: BASE, generated: new Date().toISOString(), integrity: { errors: [] }, forms: [], responsive: {}, a11y: {}, axe: {}, perf: {} };
   fs.mkdirSync(path.join(OUT, 'screenshots'), { recursive: true });
-  const isLocal = u => u.startsWith(BASE);
+  const isLocal = u => sameOrigin(u, BASE);
 
   async function newPage(vp, extra = {}) {
-    const ctx = await browser.newContext({ viewport: vp, reducedMotion: 'reduce', ...extra });
+    const ctx = await browser.newContext({ viewport: vp, reducedMotion: 'reduce', serviceWorkers: 'block', ...extra });
     await ctx.route('**/*', r => isLocal(r.request().url()) ? r.continue() : r.abort());
     return { ctx, page: await ctx.newPage() };
   }
@@ -173,6 +182,7 @@ function overflowAudit() {
   report.integrity.errors.forEach(e => fails.push('integrity: ' + e));
   const ba = JSON.parse(fs.readFileSync(path.join(BDIR, files.a11y)));
   for (const [route, v] of Object.entries(report.a11y)) for (const vp of ['desktop', 'mobile']) for (const [rule, n] of Object.entries(v[vp] || {})) {
+    if (!ba[route]) { if (STRICT_RULES.includes(rule) && n > 0) fails.push(`a11y (new page) ${route} @${vp} ${rule}: ${n}`); else if (n > 0) notes.push(`a11y (new page) ${route} @${vp} ${rule}: ${n}`); continue; }
     const b = ba[route]?.[vp]?.[rule] ?? 0;
     if (n > b) fails.push(`a11y ${route} @${vp} ${rule}: ${n} > baseline ${b}`); else if (n < b) notes.push(`a11y improved ${route} @${vp} ${rule}: ${n} < ${b}`);
   }
@@ -180,6 +190,7 @@ function overflowAudit() {
   for (const [k, v] of Object.entries(report.responsive)) {
     const b = br[k] || { page_scroll: 0, overflowing_elements: 0 };
     if (v.page_scroll > b.page_scroll) fails.push(`responsive ${k}: page-level horizontal scroll`);
+    if (!br[k] && v.overflowing_elements) { notes.push(`responsive (new page) ${k}: ${v.overflowing_elements} overflowing elements`); continue; }
     if (v.overflowing_elements > b.overflowing_elements) fails.push(`responsive ${k}: overflowing elements ${v.overflowing_elements} > ${b.overflowing_elements}`);
   }
   const bp = JSON.parse(fs.readFileSync(path.join(BDIR, files.perf)));
@@ -189,7 +200,8 @@ function overflowAudit() {
     if (v.requests > b.requests + PERF_TOL.requests) fails.push(`perf ${k}: requests ${v.requests} > baseline ${b.requests} + ${PERF_TOL.requests}`);
     if (v.cls > b.cls + PERF_TOL.cls) fails.push(`perf ${k}: CLS ${v.cls} > baseline ${b.cls} + ${PERF_TOL.cls}`);
   }
-  console.log(`browser checks: ${routes.length} routes × 3 viewports, ${report.forms.length} form pages, ${Object.keys(report.perf).length} perf samples, axe ${axe ? 'ran (report only)' : 'not installed (CI only)'}`);
+  const newRoutes = routes.filter(r => !ba[r]);
+  console.log(`browser checks: ${routes.length} routes (${newRoutes.length} without baseline: ${newRoutes.join(' ') || '-'}) × 3 viewports, ${report.forms.length} form pages, ${Object.keys(report.perf).length} perf samples, axe ${axe ? 'ran (report only)' : 'not installed (CI only)'}`);
   console.log(`${fails.length} failures, ${notes.length} notes`);
   fails.forEach(f => console.log('  FAIL ' + f)); notes.slice(0, 20).forEach(n => console.log('  note ' + n));
   process.exit(fails.length ? 1 : 0);
