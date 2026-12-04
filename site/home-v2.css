@@ -392,7 +392,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .sig-media img { aspect-ratio: 4 / 5 !important; margin: 0 !important; transition: transform .6s; }
 .sig:hover .sig-media img { transform: scale(1.03); }
 .sig-media::after { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(6, 17, 38, 0) 60%, rgba(6, 17, 38, .55) 100%); }
-.sig-chip { position: absolute; z-index: 2; left: 14px; bottom: 14px; padding: 5px 11px; border-radius: 999px; background: rgba(6, 17, 38, .78); color: #fff; font-size: .78rem; font-weight: 600; border: 1px solid var(--gold); }
+.sig-chip { position: absolute; z-index: 2; left: 14px; bottom: 14px; padding: 5px 11px; border-radius: 999px; background: var(--midnight); color: #fff; font-size: .78rem; font-weight: 600; border: 1px solid var(--gold); }
 .sig strong { font-size: 1.45rem; }
 .sig-cta { margin-top: 26px; }
 @media (max-width: 640px) { .sig-media img { aspect-ratio: 4 / 3 !important; } .sig-list { grid-template-columns: 1fr; } }
