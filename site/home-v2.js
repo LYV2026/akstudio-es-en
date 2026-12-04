@@ -47,15 +47,15 @@
   else document.querySelectorAll('.svc summary').forEach(function (s) { s.addEventListener('click', function (e) { e.preventDefault(); }); });
 
   // ---- gallery: swipe strip with buttons below 900 px ----
-  var gal = document.getElementById('gallery'), ctl = document.querySelector('.gallery-controls');
+  var gal = document.getElementById('gallery'), ctl = document.querySelector('.gallery-controls'), items, sync;
   if (gal && ctl) {
-    var items = gal.querySelectorAll('.plate'), pos = ctl.querySelector('.gallery-pos'), btns = ctl.querySelectorAll('.ctl');
+    items = gal.querySelectorAll('.plate'); var pos = ctl.querySelector('.gallery-pos'), btns = ctl.querySelectorAll('.ctl');
     var current = function () {
       var c = gal.scrollLeft + gal.clientWidth / 2, best = 0, d = Infinity;
       items.forEach(function (it, i) { var m = it.offsetLeft + it.offsetWidth / 2; if (Math.abs(m - c) < d) { d = Math.abs(m - c); best = i; } });
       return best;
     };
-    var sync = function () { var i = current(); pos.textContent = i + 1; btns[0].disabled = i === 0; btns[1].disabled = i === items.length - 1; };
+    sync = function () { var i = current(); pos.textContent = i + 1; btns[0].disabled = i === 0; btns[1].disabled = i === items.length - 1; };
     var setup = function () { ctl.hidden = !mq('(max-width: 900px)'); if (!ctl.hidden) sync(); };
     btns.forEach(function (b) { b.addEventListener('click', function () {
       var i = Math.max(0, Math.min(items.length - 1, current() + Number(b.getAttribute('data-dir'))));
@@ -63,6 +63,20 @@
     }); });
     gal.addEventListener('scroll', function () { window.requestAnimationFrame(sync); }, { passive: true });
     window.addEventListener('resize', setup); setup();
+  }
+
+  // ---- portfolio filter by status (built / design / concept / development) ----
+  var filters = document.querySelectorAll('.pf-filter button'), empty = document.querySelector('.pf-empty');
+  if (gal && filters.length) {
+    filters.forEach(function (f) { f.addEventListener('click', function () {
+      var want = f.getAttribute('data-filter'), shown = 0;
+      filters.forEach(function (o) { o.setAttribute('aria-pressed', o === f ? 'true' : 'false'); });
+      gal.querySelectorAll('.plate').forEach(function (p) { var ok = want === 'all' || p.getAttribute('data-status') === want; p.hidden = !ok; if (ok) shown++; });
+      gal.classList.toggle('is-filtered', want !== 'all');
+      gal.hidden = shown === 0; if (empty) empty.hidden = shown !== 0;
+      if (ctl) { ctl.querySelector('.gallery-count').lastChild.textContent = ' / ' + shown; ctl.hidden = shown === 0 || !mq('(max-width: 900px)'); }
+      items = gal.querySelectorAll('.plate:not([hidden])'); gal.scrollLeft = 0; if (typeof sync === 'function' && shown) sync();
+    }); });
   }
 
   // ---- reels: show four, reveal the rest on request; load a video only when it is played ----

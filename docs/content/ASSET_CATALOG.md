@@ -19,8 +19,10 @@ marketing use.
 | `projects/proyecto-09-boutique.webp` | logo, contact bar | `opt/p09-*` |
 | `reels/casa-campo-boutique-poster.jpg`, `reels/condominio-moderno-poster.jpg` | pillar bars, logo | `opt/sig-compact-*`, `opt/sig-multi-*` |
 | `regional/villa-nocturna-ak.webp`, `regional/hero-limon-villa-tropical.webp` | no | `opt/sig-villas-*`, `opt/sig-boutique-*` |
-| `process-0.webp` … `process-5.webp` (transparent vignettes) | no | `opt/step-01` … `opt/step-08` (transparency kept and edges feathered; stages 05/06 and 07/08 are distinct crops of `process-4` and `process-5`) |
-| `reels/*-poster.jpg`, three reel stills | some posters carry the logo (part of the video itself) | `opt/reel-*-480.webp` (letterbox bars trimmed) |
+| `process-0.webp` … `process-5.webp` (transparent vignettes) | no | `opt/step-01` … `opt/step-08` (same treatment for all eight: content box, inset past torn edges, 3:2, feathered edges on navy; stages 05/06 and 07/08 are distinct crops of `process-4` and `process-5`) |
+| `reels/*.mp4` (11 videos, never modified) | posters carry logos, bars or text | `opt/reel-<video>-480/960.webp`: clean 16:10 thumbnails extracted from a frame of each original video, bars trimmed, logo areas cropped out (`video_thumbnails` in `derivatives.json`); original posters untouched |
+| three reel stills | logos, service text, contact bar | `opt/reel-<still>-480.webp` (cropped) |
+| `akstudio-logo-transparent.png` | no | `opt/logo-trim.png` (transparent margin removed so the mark is larger in the header) |
 | `guanacaste-santacruz-beach.webp`, `destinos/cahuita.webp`, `regional/pacifico-sur-uvita.webp` | no | `opt/reg-*` regional guide cards |
 
 Pending owner input: clean, approved photographs of the founders (none are published); confirmation

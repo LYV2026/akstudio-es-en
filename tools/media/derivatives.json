@@ -1,36 +1,500 @@
 {
-  "_about": "Optimised derivatives used by the redesigned pages. Originals are never modified or deleted. 'crop' = [left, top, right, bottom] in source pixels (removes embedded promotional text/logos); 'alpha' keeps transparency. Regenerate with: python3 -I tools/media/build_derivatives.py",
-  "images": [
-    {"src": "assets/opt-src-hero-frame.png", "out": "hero-desktop", "widths": [1440, 960], "q": 70, "note": "frame 0 of hero-loft-video.mp4, top 615 px (watermark excluded)", "crop": [0, 0, 1440, 615]},
-    {"src": "assets/regional/hero-puntarenas-villa-mar.webp", "out": "hero-mobile", "widths": [828, 540], "q": 68, "crop": [560, 0, 1840, 1607]},
-    {"src": "assets/projects/proyecto-01.webp", "out": "p01", "widths": [960, 480], "crop": [0, 140, 1080, 520]},
-    {"src": "assets/projects/proyecto-02.webp", "out": "p02", "widths": [960, 480], "crop": [16, 405, 1080, 1000]},
-    {"src": "assets/projects/proyecto-03.webp", "out": "p03", "widths": [960, 480], "crop": [0, 0, 1080, 600]},
-    {"src": "assets/projects/proyecto-04.webp", "out": "p04", "widths": [960, 480], "crop": [0, 0, 1080, 520]},
-    {"src": "assets/projects/proyecto-05-villas-vacacionales.webp", "out": "p05", "widths": [1280, 640], "crop": [0, 140, 2048, 1070]},
-    {"src": "assets/projects/proyecto-06.webp", "out": "p06", "widths": [960, 480]},
-    {"src": "assets/projects/proyecto-07.webp", "out": "p07", "widths": [1280, 640]},
-    {"src": "assets/projects/proyecto-08.webp", "out": "p08", "widths": [960, 480]},
-    {"src": "assets/projects/proyecto-09-boutique.webp", "out": "p09", "widths": [1280, 640], "crop": [0, 130, 1920, 1030]},
-    {"src": "assets/regional/villa-nocturna-ak.webp", "out": "sig-villas", "widths": [960, 480]},
-    {"src": "assets/regional/hero-limon-villa-tropical.webp", "out": "sig-boutique", "widths": [960, 480]},
-    {"src": "assets/reels/casa-campo-boutique-poster.jpg", "out": "sig-compact", "widths": [960, 480], "crop": [338, 0, 1264, 600]},
-    {"src": "assets/reels/condominio-moderno-poster.jpg", "out": "sig-multi", "widths": [960, 480], "crop": [300, 0, 1880, 800]},
-    {"src": "assets/akstudio-investment-interior.webp", "out": "interior", "widths": [960, 480]},
-    {"src": "assets/guanacaste-santacruz-beach.webp", "out": "reg-guanacaste", "widths": [960, 480]},
-    {"src": "assets/destinos/cahuita.webp", "out": "reg-limon", "widths": [960, 480]},
-    {"src": "assets/regional/pacifico-sur-uvita.webp", "out": "reg-puntarenas", "widths": [960, 480]},
-    {"src": "assets/destinos/santa_cruz.webp", "out": "zone-santa-cruz", "widths": [480]},
-    {"src": "assets/destinos/carrillo.webp", "out": "zone-carrillo", "widths": [480]},
-    {"src": "assets/destinos/liberia.webp", "out": "zone-liberia", "widths": [480]},
-    {"src": "assets/process-0.webp", "out": "step-01", "widths": [720], "alpha": true},
-    {"src": "assets/process-1.webp", "out": "step-02", "widths": [720], "alpha": true},
-    {"src": "assets/process-2.webp", "out": "step-03", "widths": [720], "alpha": true},
-    {"src": "assets/process-3.webp", "out": "step-04", "widths": [720], "alpha": true},
-    {"src": "assets/process-4.webp", "out": "step-05", "widths": [720], "alpha": true, "crop": [120, 504, 900, 1024]},
-    {"src": "assets/process-4.webp", "out": "step-06", "widths": [720], "alpha": true, "crop": [845, 150, 1536, 611]},
-    {"src": "assets/process-5.webp", "out": "step-07", "widths": [720], "alpha": true, "crop": [760, 507, 1536, 1024]},
-    {"src": "assets/process-5.webp", "out": "step-08", "widths": [720], "alpha": true, "crop": [430, 110, 1330, 710]}
-  ],
-  "reel_posters": "assets/reels/*-poster.jpg and the three reel stills -> reel-<name>-480.webp"
+ "_about": "Optimised derivatives used by the redesigned pages. Originals are never modified or deleted. 'crop' = [left, top, right, bottom] in source pixels (removes embedded promotional text/logos); 'alpha' keeps transparency. Regenerate with: python3 -I tools/media/build_derivatives.py",
+ "images": [
+  {
+   "src": "assets/opt-src-hero-frame.png",
+   "out": "hero-desktop",
+   "widths": [
+    1440,
+    960
+   ],
+   "q": 70,
+   "note": "frame 0 of hero-loft-video.mp4, top 615 px (watermark excluded)",
+   "crop": [
+    0,
+    0,
+    1440,
+    615
+   ]
+  },
+  {
+   "src": "assets/regional/hero-puntarenas-villa-mar.webp",
+   "out": "hero-mobile",
+   "widths": [
+    828,
+    540
+   ],
+   "q": 68,
+   "crop": [
+    560,
+    0,
+    1840,
+    1607
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-01.webp",
+   "out": "p01",
+   "widths": [
+    960,
+    480
+   ],
+   "crop": [
+    0,
+    140,
+    1080,
+    520
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-02.webp",
+   "out": "p02",
+   "widths": [
+    960,
+    480
+   ],
+   "crop": [
+    16,
+    405,
+    1080,
+    1000
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-03.webp",
+   "out": "p03",
+   "widths": [
+    960,
+    480
+   ],
+   "crop": [
+    0,
+    0,
+    1080,
+    600
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-04.webp",
+   "out": "p04",
+   "widths": [
+    960,
+    480
+   ],
+   "crop": [
+    0,
+    0,
+    1080,
+    520
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-05-villas-vacacionales.webp",
+   "out": "p05",
+   "widths": [
+    1280,
+    640
+   ],
+   "crop": [
+    0,
+    140,
+    2048,
+    1070
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-06.webp",
+   "out": "p06",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-07.webp",
+   "out": "p07",
+   "widths": [
+    1280,
+    640
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-08.webp",
+   "out": "p08",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/projects/proyecto-09-boutique.webp",
+   "out": "p09",
+   "widths": [
+    1280,
+    640
+   ],
+   "crop": [
+    0,
+    130,
+    1920,
+    1030
+   ]
+  },
+  {
+   "src": "assets/regional/villa-nocturna-ak.webp",
+   "out": "sig-villas",
+   "widths": [
+    720,
+    400
+   ],
+   "aspect": 0.8
+  },
+  {
+   "src": "assets/regional/hero-limon-villa-tropical.webp",
+   "out": "sig-boutique",
+   "widths": [
+    720,
+    400
+   ],
+   "aspect": 0.8
+  },
+  {
+   "src": "assets/reels/casa-campo-boutique-poster.jpg",
+   "out": "sig-compact",
+   "widths": [
+    720,
+    400
+   ],
+   "crop": [
+    338,
+    0,
+    1264,
+    600
+   ],
+   "aspect": 0.8
+  },
+  {
+   "src": "assets/reels/condominio-moderno-poster.jpg",
+   "out": "sig-multi",
+   "widths": [
+    720,
+    400
+   ],
+   "crop": [
+    300,
+    0,
+    1880,
+    800
+   ],
+   "aspect": 0.8
+  },
+  {
+   "src": "assets/akstudio-investment-interior.webp",
+   "out": "interior",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/guanacaste-santacruz-beach.webp",
+   "out": "reg-guanacaste",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/destinos/cahuita.webp",
+   "out": "reg-limon",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/regional/pacifico-sur-uvita.webp",
+   "out": "reg-puntarenas",
+   "widths": [
+    960,
+    480
+   ]
+  },
+  {
+   "src": "assets/destinos/santa_cruz.webp",
+   "out": "zone-santa-cruz",
+   "widths": [
+    480
+   ]
+  },
+  {
+   "src": "assets/destinos/carrillo.webp",
+   "out": "zone-carrillo",
+   "widths": [
+    480
+   ]
+  },
+  {
+   "src": "assets/destinos/liberia.webp",
+   "out": "zone-liberia",
+   "widths": [
+    480
+   ]
+  },
+  {
+   "src": "assets/process-0.webp",
+   "out": "step-01",
+   "widths": [
+    720
+   ],
+   "alpha": true
+  },
+  {
+   "src": "assets/process-1.webp",
+   "out": "step-02",
+   "widths": [
+    720
+   ],
+   "alpha": true
+  },
+  {
+   "src": "assets/process-2.webp",
+   "out": "step-03",
+   "widths": [
+    720
+   ],
+   "alpha": true
+  },
+  {
+   "src": "assets/process-3.webp",
+   "out": "step-04",
+   "widths": [
+    720
+   ],
+   "alpha": true
+  },
+  {
+   "src": "assets/process-4.webp",
+   "out": "step-05",
+   "widths": [
+    720
+   ],
+   "alpha": true,
+   "crop": [
+    120,
+    504,
+    900,
+    1024
+   ],
+   "inset": 0.0
+  },
+  {
+   "src": "assets/process-4.webp",
+   "out": "step-06",
+   "widths": [
+    720
+   ],
+   "alpha": true,
+   "crop": [
+    845,
+    150,
+    1536,
+    611
+   ],
+   "inset": 0.0
+  },
+  {
+   "src": "assets/process-5.webp",
+   "out": "step-07",
+   "widths": [
+    720
+   ],
+   "alpha": true,
+   "crop": [
+    760,
+    507,
+    1536,
+    1024
+   ],
+   "inset": 0.0
+  },
+  {
+   "src": "assets/process-5.webp",
+   "out": "step-08",
+   "widths": [
+    720
+   ],
+   "alpha": true,
+   "crop": [
+    700,
+    60,
+    1536,
+    520
+   ],
+   "inset": 0.0
+  },
+  {
+   "src": "assets/reels/render-cinematico-segunda-vista.webp",
+   "out": "reel-render-cinematico-segunda-vista",
+   "widths": [
+    480
+   ],
+   "crop": [
+    0,
+    240,
+    1920,
+    995
+   ],
+   "note": "logo and contact bar excluded"
+  },
+  {
+   "src": "assets/reels/modern-facade-interior.webp",
+   "out": "reel-modern-facade-interior",
+   "widths": [
+    480
+   ],
+   "crop": [
+    400,
+    240,
+    1090,
+    900
+   ],
+   "note": "logos and services text excluded"
+  },
+  {
+   "src": "assets/reels/mountain-home-photo.webp",
+   "out": "reel-mountain-home-photo",
+   "widths": [
+    480
+   ],
+   "crop": [
+    420,
+    0,
+    1920,
+    975
+   ],
+   "note": "logo and contact bar excluded"
+  }
+ ],
+ "reel_posters": "assets/reels/*-poster.jpg and the three reel stills -> reel-<name>-480.webp",
+ "video_thumbnails": {
+  "_about": "Clean 16:10 thumbnails extracted from the original reel videos (originals untouched): frame at fraction t of the duration, letterbox bars trimmed, then cropped to the box [x0,y0,x1,y1] (fractions of the trimmed frame) to exclude embedded logos/text, then centre-cropped to 16:10.",
+  "items": [
+   {
+    "video": "airbnb-playa-costa-rica.mp4",
+    "t": 0.6,
+    "box": [
+     0,
+     0,
+     0.74,
+     0.86
+    ]
+   },
+   {
+    "video": "casa-campo-boutique.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     1,
+     0.66
+    ]
+   },
+   {
+    "video": "casa-montana-ani09.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "video": "condominio-moderno.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     0.76,
+     0.86
+    ]
+   },
+   {
+    "video": "hotel-boutique-contemporaneo.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "video": "reel-cinematica.mp4",
+    "t": 0.6,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "video": "reel-fachada-lluvia.mp4",
+    "t": 0.6,
+    "box": [
+     0,
+     0,
+     1,
+     0.78
+    ]
+   },
+   {
+    "video": "reel-garage.mp4",
+    "t": 0.6,
+    "box": [
+     0.2,
+     0.16,
+     1,
+     1
+    ]
+   },
+   {
+    "video": "reel-piscina.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     0.8,
+     0.84
+    ]
+   },
+   {
+    "video": "residencia-moderna-ciudad.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "video": "villa-tropical-costa-rica.mp4",
+    "t": 0.3,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "logo": {
+  "src": "assets/akstudio-logo-transparent.png",
+  "out": "logo-trim.png",
+  "note": "transparent padding removed so the mark renders larger at the same header height"
+ }
 }

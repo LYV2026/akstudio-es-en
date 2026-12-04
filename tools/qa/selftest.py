@@ -131,7 +131,9 @@ with tempfile.TemporaryDirectory() as td:
     ok('production endpoint' in out, 'preview verification fails on a CRM/analytics endpoint in a script')
 
     # ------------------------------------------------------------ 5. publish directory
-    pub = td / 'pub'; shutil.copytree(REPO / 'site', pub)
+    arc = td / 'arc'; arc.mkdir()
+    subprocess.run(f'git archive 10fe075 site | tar -x -C {arc}', shell=True, cwd=REPO, check=True)
+    pub = arc / 'site'
     rc, out = run(PY + ['tools/release/verify_publish_dir.py', str(pub), '--baseline'])
     ok(rc == 0, 'publish check passes on the sanitized baseline')
     (pub / 'readme-claude-revision.md').write_text('x')
@@ -215,6 +217,12 @@ with tempfile.TemporaryDirectory() as td:
             ok('page-level horizontal scroll' in out, 'browser: fail on new horizontal overflow')
     finally:
         proc.terminate()
+
+    # ------------------------------------------------------------ portfolio status
+    reg = json.loads((REPO / 'docs/content/PORTFOLIO_STATUS.json').read_text())
+    reg['projects'][0]['status'] = 'built'; rp = td / 'pf.json'; rp.write_text(json.dumps(reg))
+    rc, out = run(PY + ['tools/qa/portfolio_status_check.py', '--register', str(rp)])
+    ok(rc == 1 and 'without owner confirmation' in out and 'register says built' in out, 'portfolio: built status without owner confirmation fails')
 
     # ------------------------------------------------------------ 8. mode report
     rc, out = run(PY + ['tools/qa/run_gates.py', '--site', str(mut), '--out', str(td / 'mode'), '--preview-out', str(td / 'mprev'), '--no-browser'])

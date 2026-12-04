@@ -56,6 +56,7 @@ MATRIX = [
     ('seo-i18n', 'canonical, hreflang, sitemap, robots, lang, titles; new pages auto-discovered', True, True),
     ('links', 'redirect destinations, internal link targets, anchors', True, True),
     ('content', 'content inventory vs change register (pages, languages, files, media, articles, tools, forms)', True, True),
+    ('portfolio', 'portfolio items match the status register; no built status without owner confirmation', True, True),
     ('browser', 'assets, links, forms, responsive, accessibility, performance on all discovered pages', True, True),
     ('preview-build', 'preview transformation (analytics/forms off, CSP, guard, noindex) + safe output dir', True, True),
     ('preview-isolation', 'runtime network isolation and form-submission blocking in Chromium', True, True),
@@ -96,6 +97,7 @@ def main():
         gate('seo-i18n', PY + ['tools/qa/seo_i18n_check.py', base, '--site', str(site)])
         gate('links', PY + ['tools/qa/links_check.py', base, '--site', str(site)])
         gate('content', PY + ['tools/qa/content_inventory.py', '--site', str(site)])
+        gate('portfolio', PY + ['tools/qa/portfolio_status_check.py', '--site', str(site)])
         if browser:
             gate('browser', ['node', 'tools/qa/browser_check.js', base, '--site', str(site), '--out', str(out)])
         ok, _ = gate('preview-build', PY + ['tools/preview/build_preview.py', str(site), str(preview)])

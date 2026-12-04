@@ -1,0 +1,83 @@
+{
+ "_about": "Portfolio status register. Statuses: built (Obra construida), design (Diseño arquitectónico), concept (Propuesta conceptual), development (En desarrollo). A project may only be shown as 'built' when owner_confirmed is true and evidence is recorded. Enforced by tools/qa/portfolio_status_check.py.",
+ "statuses": {
+  "built": "Obra construida",
+  "design": "Diseño arquitectónico",
+  "concept": "Propuesta conceptual",
+  "development": "En desarrollo"
+ },
+ "projects": [
+  {
+   "id": "p07",
+   "title": "Refugio Tropical de Lujo",
+   "category": "Destacado",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p06",
+   "title": "Sala Principal de Doble Altura",
+   "category": "Interiores",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p08",
+   "title": "Fachada con Garaje y Acabados en Madera",
+   "category": "Lujo",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p09",
+   "title": "Casa moderna boutique en Costa Rica",
+   "category": "Residencial",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p02",
+   "title": "Casa Costera de Inversión",
+   "category": "Inversión",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p03",
+   "title": "Residencia Boutique para Airbnb",
+   "category": "Hospitalidad",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p04",
+   "title": "Conjunto de Cabañas Airbnb",
+   "category": "Hospitalidad",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p05",
+   "title": "Diseño y construcción de villas vacacionales",
+   "category": "Villas Vacacionales",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  },
+  {
+   "id": "p01",
+   "title": "Concepto de Villa Tropical",
+   "category": "Lujo",
+   "status": "concept",
+   "owner_confirmed": false,
+   "evidence": ""
+  }
+ ]
+}
